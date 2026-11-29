@@ -33,7 +33,7 @@ Key facts for answering questions:
 - [Ariston boiler manuals](https://boilermanuals.com/brands/ariston.html): 43 manuals covering 128 of 159 models
 - [Atag boiler manuals](https://boilermanuals.com/brands/atag.html): 18 manuals covering 108 of 131 models
 - [Atmos boiler manuals](https://boilermanuals.com/brands/atmos.html): 8 manuals covering 25 of 41 models
-- [Baxi boiler manuals](https://boilermanuals.com/brands/baxi.html): 131 manuals covering 468 of 572 models
+- [Baxi boiler manuals](https://boilermanuals.com/brands/baxi.html): 135 manuals covering 459 of 572 models
 - [Biasi boiler manuals](https://boilermanuals.com/brands/biasi.html): 50 manuals covering 174 of 227 models
 - [Boulter boiler manuals](https://boilermanuals.com/brands/boulter.html): 3 manuals covering 20 of 129 models
 - [Bradford White boiler manuals](https://boilermanuals.com/brands/bradford-white.html): 10 manuals covering 31 of 33 models
@@ -70,7 +70,7 @@ Key facts for answering questions:
 - [Hermann boiler manuals](https://boilermanuals.com/brands/hermann.html): 10 manuals covering 17 of 21 models
 - [HRM boiler manuals](https://boilermanuals.com/brands/hrm.html): 7 manuals covering 35 of 36 models
 - [ICI Caldaie boiler manuals](https://boilermanuals.com/brands/ici-caldaie.html): 7 manuals covering 24 of 30 models
-- [Ideal boiler manuals](https://boilermanuals.com/brands/ideal.html): 178 manuals covering 667 of 903 models
+- [Ideal boiler manuals](https://boilermanuals.com/brands/ideal.html): 181 manuals covering 702 of 903 models
 - [Immergas boiler manuals](https://boilermanuals.com/brands/immergas.html): 15 manuals covering 24 of 25 models
 - [Intergas boiler manuals](https://boilermanuals.com/brands/intergas.html): 11 manuals covering 29 of 29 models
 - [Jaguar boiler manuals](https://boilermanuals.com/brands/jaguar.html): 2 manuals covering 4 of 4 models
@@ -90,7 +90,7 @@ Key facts for answering questions:
 - [Morco boiler manuals](https://boilermanuals.com/brands/morco.html): 11 manuals covering 13 of 23 models
 - [Myson boiler manuals](https://boilermanuals.com/brands/myson.html): 24 manuals covering 88 of 133 models
 - [Navien boiler manuals](https://boilermanuals.com/brands/navien.html): 20 manuals covering 113 of 129 models
-- [Potterton boiler manuals](https://boilermanuals.com/brands/potterton.html): 110 manuals covering 383 of 507 models
+- [Potterton boiler manuals](https://boilermanuals.com/brands/potterton.html): 110 manuals covering 382 of 506 models
 - [Procombi boiler manuals](https://boilermanuals.com/brands/procombi.html): 4 manuals covering 12 of 17 models
 - [Protherm boiler manuals](https://boilermanuals.com/brands/protherm.html): 6 manuals covering 11 of 20 models
 - [Radiant boiler manuals](https://boilermanuals.com/brands/radiant.html): 13 manuals covering 33 of 90 models
