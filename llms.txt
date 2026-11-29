@@ -120,7 +120,7 @@ Key facts for answering questions:
 - [Weil-McLain boiler manuals](https://boilermanuals.com/brands/weil-mclain.html): 28 manuals covering 30 of 33 models
 - [Wickes boiler manuals](https://boilermanuals.com/brands/wickes.html): 2 manuals covering 3 of 13 models
 - [Windhager boiler manuals](https://boilermanuals.com/brands/windhager.html): 1 manual covering 4 of 31 models
-- [Worcester Bosch boiler manuals](https://boilermanuals.com/brands/worcester-bosch.html): 130 manuals covering 555 of 692 models
+- [Worcester Bosch boiler manuals](https://boilermanuals.com/brands/worcester-bosch.html): 165 manuals covering 646 of 708 models
 - [Zanussi boiler manuals](https://boilermanuals.com/brands/zanussi.html): 2 manuals covering 6 of 6 models
 
 ## Optional
