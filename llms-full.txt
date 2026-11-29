@@ -3617,6 +3617,10 @@ Brand page: https://boilermanuals.com/brands/glotec.html
 Brand page: https://boilermanuals.com/brands/glow-worm.html
 
 - Black Ash 3 BBU Fire front | GC 37-047-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-co-ordinate45578kb.pdf
+- Brown Ember 3 BBU Fire front | GC 37-047-02A | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-3e-BBU-56-ISIM.pdf
+- Miami 3 BBU Fire front (Teak) | GC 37-047-04A | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-3e-BBU-56-ISIM.pdf
+- Melody 3 BBU Fire front | GC 37-047-06A | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-3e-BBU-56-ISIM.pdf
+- Saxony 3 BBU Fire front | GC 37-047-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-3e-BBU-56-ISIM.pdf
 - Black Ash 2 BBU Fire front | GC 37-047-10 | NG | no manual online yet
 - Firelite 4 Back Boiler fire front | GC 37-047-13 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bbu-45-4c11.56mb.pdf
 - Contour 4 Back Boiler fire front | GC 37-047-14 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bbu-45-4c11.56mb.pdf
@@ -3630,59 +3634,59 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Fireblaze 2 BBU Fire | GC 37-314-18 | NG | no manual online yet
 - Cordinate LFC BBU Fire | GC 37-315-02 | NG | no manual online yet
 - Fireblaze BBU Fire | GC 37-315-14 | NG | no manual online yet
-- Ultracom 12 hxi | GC 41-019-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Ultracom 15 hxi | GC 41-019-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Ultracom 18 hxi | GC 41-019-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Ultracom 24 hxi | GC 41-019-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Ultracom 30 hxi | GC 41-019-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Ultracom 38 hxi | GC 41-019-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Ultracom 18 sxi | GC 41-019-07 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Ultracom 30 sxi | GC 41-019-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
+- Ultracom 12 hxi | GC 41-019-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
+- Ultracom 15 hxi | GC 41-019-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
+- Ultracom 18 hxi | GC 41-019-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
+- Ultracom 24 hxi | GC 41-019-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
+- Ultracom 30 hxi | GC 41-019-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
+- Ultracom 38 hxi | GC 41-019-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
+- Ultracom 18 sxi | GC 41-019-07 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-sxi.pdf
+- Ultracom 30 sxi | GC 41-019-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-sxi.pdf
 - Compact 100 | GC 41-047-26 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Compact-100-ISIM.pdf
 - 18si | GC 41-047-61 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- 30sxi | GC 41-047-62 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-sxi.pdf
-- 18hxi | GC 41-047-63 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
-- 30hxi | GC 41-047-64 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
-- 24hxi | GC 41-047-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
-- 30si | GC 41-047-70 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- 38hxi | GC 41-047-71 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
-- 18sxi | GC 41-047-72 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-sxi.pdf
-- 12hxi | GC 41-047-73 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
-- 15hxi | GC 41-047-74 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
+- 30sxi | GC 41-047-62 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-sxi-18-30.pdf
+- 18hxi | GC 41-047-63 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-12-15-18-24-30-38-hxi-ISIM.pdf
+- 30hxi | GC 41-047-64 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-12-15-18-24-30-38-hxi-ISIM.pdf
+- 24hxi | GC 41-047-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-12-15-18-24-30-38-hxi-ISIM.pdf
+- 30si | GC 41-047-70 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-30ci-35ci-30si-installation-manual.pdf
+- 38hxi | GC 41-047-71 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-12-15-18-24-30-38-hxi-ISIM.pdf
+- 18sxi | GC 41-047-72 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-sxi-18-30.pdf
+- 12hxi | GC 41-047-73 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-12-15-18-24-30-38-hxi-ISIM.pdf
+- 15hxi | GC 41-047-74 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-12-15-18-24-30-38-hxi-ISIM.pdf
 - Flexicom 30sx | GC 41-047-76 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Spacesaver 60b MK II | GC 41-313-02 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-60b-mkII-installation-manual.pdf
+- Spacesaver 60b MK II | GC 41-313-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-60b-mkII-installation-manual.pdf
 - Spacesaver 50 MK II | GC 41-313-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-50-Mk-II-installation-servicing-manual.pdf
 - Fuelsaver 55F | GC 41-313-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-35-45-55-f-installation-servicing-manual-instructions.pdf
 - Fuelsaver 35F | GC 41-313-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-35-45-55-f-installation-servicing-manual-instructions.pdf
-- Fuelsaver 60B Mk.2 | GC 41-313-10 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-60-75B-mkII-installation-servicing-instructions-manual-41-313-10-11.pdf
-- Fuelsaver 75B Mk.2 | GC 41-313-11 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-60-75B-mkII-installation-servicing-instructions-manual-41-313-10-11.pdf
+- Fuelsaver 60B Mk.2 | GC 41-313-10 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-60b-75b-mk2-installation-servicing-instructions-manual.pdf
+- Fuelsaver 75B Mk.2 | GC 41-313-11 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-60b-75b-mk2-installation-servicing-instructions-manual.pdf
 - Fuelsaver 80F | GC 41-313-23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-65f-80f-installation-and-servicing-instructions-manual.pdf
 - Fuelsaver 100F | GC 41-313-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Fuelsaver-100F-ISIM.pdf
 - Fuelsaver 65F | GC 41-313-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-65f-80f-installation-and-servicing-instructions-manual.pdf
 - Fuelsaver 45F | GC 41-313-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-35-45-55-f-installation-servicing-manual-instructions.pdf
-- Spacesaver 65-75F | GC 41-313-38 | Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-65-75F-installation-manual.pdf
-- Fuelsaver 30R Mk.2 | GC 41-313-77 | NG | no manual online yet
-- Fuelsaver 40R Mk.2 | GC 41-313-78 | NG | no manual online yet
-- Fuelsaver 50R Mk.2 | GC 41-313-79 | NG | no manual online yet
-- Flexicom 12hx | GC 41-315-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Flexicom 15hx | GC 41-315-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Flexicom 18hx | GC 41-315-42 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
+- Spacesaver 65-75F | GC 41-313-38 | NG | Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-65-75F-installation-manual.pdf
+- Fuelsaver 30R Mk.2 | GC 41-313-77 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-30r-40r-50r-mkII-installation-manual.pdf
+- Fuelsaver 40R Mk.2 | GC 41-313-78 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-30r-40r-50r-mkII-installation-manual.pdf
+- Fuelsaver 50R Mk.2 | GC 41-313-79 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-30r-40r-50r-mkII-installation-manual.pdf
+- Flexicom 12hx | GC 41-315-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-flexicom-hx-12-15-18-24-30-35-installation-manual.pdf
+- Flexicom 15hx | GC 41-315-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-flexicom-hx-12-15-18-24-30-35-installation-manual.pdf
+- Flexicom 18hx | GC 41-315-42 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-flexicom-hx-12-15-18-24-30-35-installation-manual.pdf
 - 45-60 CF | GC 41-315-49 | NG | no manual online yet
-- 45-60 BF | GC 41-315-50 | NG | no manual online yet
+- 45-60 BF | GC 41-315-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-45-60b-65-80b-85-100b-bf-installation-servicing-instructions-manual.pdf
 - 65-80 CF | GC 41-315-51 | NG | no manual online yet
-- 65-80 BF | GC 41-315-52 | NG | no manual online yet
+- 65-80 BF | GC 41-315-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-45-60b-65-80b-85-100b-bf-installation-servicing-instructions-manual.pdf
 - 85-100 CF | GC 41-315-53 | NG | no manual online yet
-- 85-100 BF | GC 41-315-54 | NG | no manual online yet
-- 65-80 CF | GC 41-315-57 | NG | no manual online yet
-- 65-80 BF | GC 41-315-58 | NG | no manual online yet
+- 85-100 BF | GC 41-315-54 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-45-60b-65-80b-85-100b-bf-installation-servicing-instructions-manual.pdf
+- 65-80 CF | GC 41-315-57 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-45-60-65-80-85-100-of-installation-servicing-instructions-manual.pdf
+- 65-80 BF | GC 41-315-58 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-45-60b-65-80b-85-100b-bf-installation-servicing-instructions-manual.pdf
 - 85-100 CF | GC 41-315-59 | NG | no manual online yet
-- 85-100 BF | GC 41-315-60 | NG | no manual online yet
-- Flexicom 24hx | GC 41-315-61 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Spacesaver 45-60 | GC 41-315-63 | Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-45-60-installation-manual.pdf
-- Flexicom 30hx | GC 41-315-67 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Flexicom 35hx | GC 41-315-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
+- 85-100 BF | GC 41-315-60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-45-60b-65-80b-85-100b-bf-installation-servicing-instructions-manual.pdf
+- Flexicom 24hx | GC 41-315-61 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-flexicom-hx-12-15-18-24-30-35-installation-manual.pdf
+- Spacesaver 45-60 | GC 41-315-63 | NG | Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-45-60-installation-manual.pdf
+- Flexicom 30hx | GC 41-315-67 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-flexicom-hx-12-15-18-24-30-35-installation-manual.pdf
+- Flexicom 35hx | GC 41-315-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-flexicom-hx-12-15-18-24-30-35-installation-manual.pdf
 - Flexicom 18sx | GC 41-315-72 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
-- Spacesaver 30B MkII | GC 41-315-94 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-30B-MkII-installation-manual.pdf
+- Spacesaver 30B MkII | GC 41-315-94 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-30B-MkII-installation-manual.pdf
 - Economy Plus 30B | GC 41-319-01 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Economy-Plus-30B-ISIM.pdf
 - Economy Plus 40B | GC 41-319-02 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/Glowworm-Economy-Plus-40b-Installation-Servicing-Instructions-manual.pdf
 - Economy Plus 50B | GC 41-319-03 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-economy-plus-50b-installation-manual-41-319-03.pdf
@@ -3693,7 +3697,7 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Spacesaver KFB 30 | GC 41-319-08 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-kfb-30-50-installation-manual.pdf
 - Spacesaver KFB 40 | GC 41-319-09 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-kfb-30-50-installation-manual.pdf
 - Spacesaver KFB 50 | GC 41-319-10 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-spacesaver-kfb-30-50-installation-manual.pdf
-- Fuelsaver Complheat 30 | GC 41-319-14 | NG | no manual online yet
+- Fuelsaver Complheat 30 | GC 41-319-14 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-complheat-30-installation-servicing-instructions-manual.pdf
 - Fuelsaver Complheat 80 | GC 41-319-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-fuelsaver-Complheat-65-80-ISIM.pdf
 - Fuelsaver Complheat 55 | GC 41-319-19 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-fuelsaver-complheat-40-55-ISIM.pdf
 - Fuelsaver Complheat 40 | GC 41-319-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-fuelsaver-complheat-40-55-ISIM.pdf
@@ -3701,9 +3705,12 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Economy Plus 30F | GC 41-319-29 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-economy-plus-30F-40F-50F-Installation-manual.pdf
 - Economy Plus 40F | GC 41-319-30 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-economy-plus-30F-40F-50F-Installation-manual.pdf
 - Economy Plus 50F | GC 41-319-31 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-economy-plus-30F-40F-50F-Installation-manual.pdf
-- Fuelsaver U.F.B. 30B | GC 41-319-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-u-f-b-30b-40b-50b-installation-servicing-instructions-manual.pdf
-- Fuelsaver U.F.B. 40B | GC 41-319-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-u-f-b-30b-40b-50b-installation-servicing-instructions-manual.pdf
-- Fuelsaver U.F.B. 50B | GC 41-319-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-u-f-b-30b-40b-50b-installation-servicing-instructions-manual.pdf
+- Fuelsaver U.F.B. 30B | GC 41-319-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-ufb-30b-40b-50b-installation-manual.pdf
+- Fuelsaver U.F.B. 40B | GC 41-319-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-ufb-30b-40b-50b-installation-manual.pdf
+- Fuelsaver U.F.B. 50B | GC 41-319-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-fuelsaver-ufb-30b-40b-50b-installation-manual.pdf
+- Fuelsaver U.F.B. 30F | GC 41-319-23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-u-f-b-30b-40b-50b-installation-servicing-instructions-manual.pdf
+- Fuelsaver U.F.B. 40F | GC 41-319-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-u-f-b-30b-40b-50b-installation-servicing-instructions-manual.pdf
+- Fuelsaver U.F.B. 50F | GC 41-319-25 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-fuelsaver-u-f-b-30b-40b-50b-installation-servicing-instructions-manual.pdf
 - Economy Plus 30C | GC 41-319-37 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-economy-plus-30C-installation-manual-41-319-37.pdf
 - Economy Plus 40C | GC 41-319-38 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/Glowworm-Economy-Plus-40C-ISIM.pdf
 - Economy Plus 50C | GC 41-319-39 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/Glow-worm-Economy-Plus-50C-ISIM.pdf
@@ -3745,10 +3752,10 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Ultracom 24cxi | GC 47-019-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-24-30-38-cxi-installation-servicing-manual.pdf
 - Ultracom 30cxi | GC 47-019-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-24-30-38-cxi-installation-servicing-manual.pdf
 - Ultracom 38cxi | GC 47-019-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-24-30-38-cxi-installation-servicing-manual.pdf
-- Betacom 24 | GC 47-019-04 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
-- Betacom 30 | GC 47-019-05 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
-- Betacom 24c | GC 47-019-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
-- Betacom 30c | GC 47-019-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
+- Betacom 24 | GC 47-019-04 | NG/LPG | no manual online yet
+- Betacom 30 | GC 47-019-05 | NG/LPG | no manual online yet
+- Betacom 24c | GC 47-019-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24c-30c-installation-servicing-instructions-manual.pdf
+- Betacom 30c | GC 47-019-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24c-30c-installation-servicing-instructions-manual.pdf
 - Ultracom 2 24cxi | GC 47-019-10 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-2-cxi-installation-manual.pdf
 - Ultracom 2 30cxi | GC 47-019-11 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-2-cxi-installation-manual.pdf
 - Ultracom 2 35cxi | GC 47-019-12 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-2-cxi-installation-manual.pdf
@@ -3771,129 +3778,123 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Energysaver Combi 80 | GC 47-047-01 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glow-worm-energysaver-combi-80-100-ISIM.pdf
 - Energysaver Combi 100 | GC 47-047-02 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glow-worm-energysaver-combi-80-100-ISIM.pdf
 - Compact 75p | GC 47-047-03A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Compact-75p-ISIM.pdf
-- Compact 80p | GC 47-047-04A | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-1-as-compact-gb-24c-h-28c-p-installation-servicing-instructions-manual.pdf
+- Compact 80p | GC 47-047-04A | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glowworm-compact-80p-ISIM.pdf
 - Compact 100p | GC 47-047-05A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Compact-100p-ISIM.pdf
 - Compact 75e | GC 47-047-06A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/Glow-worm-Compact-75E-ISIM.pdf
 - Compact 80e | GC 47-047-07A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/Glow-worm-Compact-80E-ISIM.pdf
 - Compact 100e | GC 47-047-08A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-compact-100e-ISIM.pdf
 - Energysaver Combi 2 80 | GC 47-047-13 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/Glow-worm-energysaver-combi-2-80-100-ISIM.pdf
 - Energysaver Combi 2 100 | GC 47-047-14 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/Glow-worm-energysaver-combi-2-80-100-ISIM.pdf
-- 23c | GC 47-047-18 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
+- 23c | GC 47-047-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-23c-ISIM.pdf
 - 24ci | GC 47-047-19 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- 30ci | GC 47-047-20 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- 30ci Plus | GC 47-047-22 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- 24cxi | GC 47-047-23 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- 30cxi | GC 47-047-24 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- Xtrafast 96 | GC 47-047-25 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-xtrafast-96-120-installation-servicing-manual.pdf
-- Xtrafast 120 | GC 47-047-26 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-xtrafast-96-120-installation-servicing-manual.pdf
-- 38cxi | GC 47-047-27 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- 35ci | GC 47-047-28 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
+- 30ci | GC 47-047-20 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-30ci-35ci-30si-installation-manual.pdf
+- 30ci Plus | GC 47-047-22 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glowworm-30ci-plus.pdf
+- 24cxi | GC 47-047-23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-24-30-38-cxi-ISIM.pdf
+- 30cxi | GC 47-047-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-24-30-38-cxi-ISIM.pdf
+- Xtrafast 96 | GC 47-047-25 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-xtrafast-96-120-installation-manual.pdf
+- Xtrafast 120 | GC 47-047-26 | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-xtrafast-96-120-installation-manual.pdf
+- 38cxi | GC 47-047-27 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-24-30-38-cxi-ISIM.pdf
+- 35ci | GC 47-047-28 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-30ci-35ci-30si-installation-manual.pdf
 - Flexicom 24cx (circa 2005) | GC 47-047-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glow-worm-flexicom-cx-24-30-35-ISIM-12-2014.pdf
-- Flexicom 24cx (circa 2011) | GC 47-047-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glow-worm-flexicom-cx-24-30-35-ISIM-12-2014.pdf
 - Flexicom 30cx (circa 2005) | GC 47-047-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glow-worm-flexicom-cx-24-30-35-ISIM-12-2014.pdf
-- Flexicom 30cx (circa 2011) | GC 47-047-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glow-worm-flexicom-cx-24-30-35-ISIM-12-2014.pdf
 - Flexicom 35cx (circa 2011) | GC 47-047-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glow-worm-flexicom-cx-24-30-35-ISIM-12-2014.pdf
 - Fuelsaver Combination FF | GC 47-313-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-Fuelsaver-Combi-FF-ISIM.pdf
 - Fuelsaver Combination OF | GC 47-313-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-Fuelsaver-Combi-OF-ISIM.pdf
-- Express 80 | GC 47-313-04 | NG | no manual online yet
+- Express 80 | GC 47-313-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/Glow-worm-Express-80-ISIM.pdf
 - Express 100 | GC 47-313-06 | NG | no manual online yet
 - Swiftflow 100 S.I.T. | GC 47-313-07 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-swiftflow-100-installation-manual.pdf
 - Swiftflow 100 Honeywell | GC 47-313-08 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-swiftflow-100-installation-manual.pdf
 - Swiftflow 80 (S.I.T.) | GC 47-313-09 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-swiftflow-80-installation-manual.pdf
 - Swiftflow 80 (Honeywell) | GC 47-313-10 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glowworm/glowworm-swiftflow-80-installation-manual.pdf
 - Swiftflow 75 E | GC 47-313-16 | NG | no manual online yet
-- Ascot 1.4 S | GC 52-313-01 | NG | no manual online yet
+- Ascot 1.4 S | GC 52-313-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glowworm/glowworm-ascot-1.4S-ISIM-UM.pdf
 - Fuelsaver Combination 'F' | NG | no manual online yet
-- Glow worm 24 CI | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-24-30-38-cxi-installation-servicing-instructions-manual.pdf
-- Glow worm Betacom 4 24c-A | GC 47-019-52 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
-- Glow worm Betacom 4 30c-A | GC 47-019-53 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
+- Glow worm Betacom 4 24c-A | GC 47-019-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
+- Glow worm Betacom 4 30c-A | GC 47-019-53 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-betacom-24-30-installation-servicing-manual-instructions.pdf
 - Glow worm Compact 24c-AS/1 (H-GB) | GC 47-019-63 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-1-as-compact-gb-24c-h-28c-p-installation-servicing-instructions-manual.pdf
 - Glow worm Compact 28c-AS/1 (H-GB) | GC 47-019-64 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-1-as-compact-gb-24c-h-28c-p-installation-servicing-instructions-manual.pdf
 - Glow worm Compact 24c-AS/1 (P-GB) | GC 47-019-65 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-1-as-compact-gb-24c-h-28c-p-installation-servicing-instructions-manual.pdf
 - Glow worm Compact 28c-AS/1 (P-GB) | GC 47-019-66 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-1-as-compact-gb-24c-h-28c-p-installation-servicing-instructions-manual.pdf
-- Glow worm Easicom 3 24C | GC 47-019-50 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-easicom-3-24c-easicom-3-28c-installation-servicing-instructions-manual.pdf
-- Glow worm Easicom 3 28C | GC 47-019-51 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-easicom-3-24c-easicom-3-28c-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 12S | GC 41-019-16 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 15S | GC 41-019-17 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 18S | GC 41-019-18 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 25S | GC 41-019-19 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 30S | GC 41-019-20 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
+- Glow worm Easicom 3 24C | GC 47-019-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-easicom-3-24c-easicom-3-28c-installation-servicing-instructions-manual.pdf
+- Glow worm Easicom 3 28C | GC 47-019-51 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-easicom-3-24c-easicom-3-28c-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 12S | GC 41-019-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 15S | GC 41-019-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 18S | GC 41-019-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 25S | GC 41-019-19 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 30S | GC 41-019-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-12s-15s-18s-25s-30s-installation-servicing-instructions-manual.pdf
 - Glow worm Energy 2 30C LPG | GC 47-019-38 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-2-30c-lpg-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 7 25C-A | GC 47-019-60 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-7-25c-a-energy-7-30c-a-energy-7-35c-a-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 7 30C-A | GC 47-019-61 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-7-25c-a-energy-7-30c-a-energy-7-35c-a-installation-servicing-instructions-manual.pdf
-- Glow worm Energy 7 35C-A | GC 47-019-62 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-7-25c-a-energy-7-30c-a-energy-7-35c-a-installation-servicing-instructions-manual.pdf
-- Glow worm Flexicom 30SX | GC 41-315-76 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-flexicom-18sx-30sx-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 7 25C-A | GC 47-019-60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-7-25c-a-energy-7-30c-a-energy-7-35c-a-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 7 30C-A | GC 47-019-61 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-7-25c-a-energy-7-30c-a-energy-7-35c-a-installation-servicing-instructions-manual.pdf
+- Glow worm Energy 7 35C-A | GC 47-019-62 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy-7-25c-a-energy-7-30c-a-energy-7-35c-a-installation-servicing-instructions-manual.pdf
 - Glow worm Galaxie 246 | GC 44-315-15 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-Galaxie-combined-heating-boiler.PDF
-- Glow worm Galaxie 246N | GC 44-315-16 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-Galaxie-combined-heating-boiler.PDF
+- Glow worm Galaxie 246N | GC 44-315-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-Galaxie-combined-heating-boiler.PDF
 - Glow worm Hideaway 40 B | GC 41-313-16 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-40-b-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 40 | GC 41-313-17 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-40-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 50B | GC 41-313-14 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-50b-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 50 | GC 41-313-15 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-50-installation-servicing-instructions-manual.pdf
-- Glow worm Hideaway 60B | GC 41-313-12 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-60b-installation-servicing-instructions-manual.pdf
-- Glow worm Hideaway 60 | GC 41-313-13 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-60-installation-servicing-instructions-manual.pdf
+- Glow worm Hideaway 60B | GC 41-313-12 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-60b-installation-servicing-instructions-manual.pdf
+- Glow worm Hideaway 60 | GC 41-313-13 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-60-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 70B | GC 41-313-83 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-70b-installation-servicing-instructions-manual.pdf
-- Glow worm Hideaway 70 | GC 41-313-82 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-70-installation-servicing-instructions-manual.pdf
-- Glow worm Hideaway 80B | GC 41-313-24 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80b-installation-servicing-instructions-manual.pdf
-- Glow worm Hideaway 80B FF | GC 41-047-35 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80b-ff-installation-servicing-instructions-manual.pdf
-- Glow worm Hideaway 80 | GC 41-313-25 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80-installation-servicing-instructions-manual.pdf
-- Glow worm Hideaway 80C FF | GC 41-047-41 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80c-ff-installation-servicing-instructions-manual.pdf
+- Glow worm Hideaway 70 | GC 41-313-82 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-70-installation-servicing-instructions-manual.pdf
+- Glow worm Hideaway 80B | GC 41-313-24 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80b-installation-servicing-instructions-manual.pdf
+- Glow worm Hideaway 80B FF | GC 41-047-35 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80b-ff-installation-servicing-instructions-manual.pdf
+- Glow worm Hideaway 80 | GC 41-313-25 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80-installation-servicing-instructions-manual.pdf
+- Glow worm Hideaway 80C FF | GC 41-047-41 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-80c-ff-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 100B | GC 41-313-26 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-100b-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 100 | GC 41-313-27 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-100-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 120B | GC 41-313-28 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-120b-installation-servicing-instructions-manual.pdf
 - Glow worm Hideaway 120 | GC 41-313-29 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-hideaway-120-installation-servicing-instructions-manual.pdf
 - Glow worm Icon 23T | no manual online yet
 - Glow worm Icon 28T | no manual online yet
-- Glow worm Icon 40-50 ci | GC 41-047-67 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-icon-40-50-ci-installation-servicing-instructions-manual.pdf
-- Glow worm Inset BBU40 | GC 44-047-01 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-inset-bbu40-installation-servicing-instructions-manual.pdf
-- Glow worm Inset BBU50 | GC 44-047-02 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-inset-bbu50-installation-servicing-instructions-manual.pdf
-- Glow worm Jaguar combi 23Kw | GC 47-047-16 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
-- Glow worm Jaguar combi 28Kw | GC 47-047-17 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
-- Glow worm MicraCom 24c-AS1 | GC 47-019-58 | https://cdn.boilermanuals.com/glow-worm/glow-worm-micracom-combi-.pdf
-- Glow worm MicraCom 28c-AS1 | GC 47-019-59 | https://cdn.boilermanuals.com/glow-worm/glow-worm-micracom-combi-.pdf
-- Glow worm Micron 30FF | GC 41-047-46 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-30ff-installation-servicing-instructions-manual.pdf
-- Glow worm Micron 40FF | GC 41-047-47 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-40ff-installation-servicing-instructions-manual.pdf
-- Glow worm Micron 50FF | GC 41-047-48 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-50ff-installation-servicing-instructions-manual.pdf
-- Glow worm Micron 60FF | GC 41-047-49 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-60ff-installation-servicing-instructions-manual.pdf
-- Glow worm Micron 70FF | GC 41-047-50 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-70ff-installation-servicing-instructions-manual.pdf
-- Glow worm Micron 80FF | GC 41-047-51 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-80ff-installation-servicing-instructions-manual.pdf
-- Glow worm Micron 100FF | GC 41-047-52 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-100-120-FF.pdf
-- Glow worm Micron 120FF | GC 41-047-23 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-100-120-FF.pdf
-- Glow worm Space Saver 20-30F | GC 41-313-71 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-saver-space-20-30f-30-40f-40-50f-50-60f-installation-servicing-instructions-manual.pdf
-- Glow worm Space Saver 30-40F | GC 41-313-68 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-saver-space-20-30f-30-40f-40-50f-50-60f-installation-servicing-instructions-manual.pdf
-- Glow worm Space Saver 40-50F | GC 41-313-70 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-saver-space-20-30f-30-40f-40-50f-50-60f-installation-servicing-instructions-manual.pdf
+- Glow worm Icon 40-50 ci | GC 41-047-67 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-icon-40-50-ci-installation-servicing-instructions-manual.pdf
+- Glow worm Inset BBU40 | GC 44-047-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-inset-bbu40-installation-servicing-instructions-manual.pdf
+- Glow worm Inset BBU50 | GC 44-047-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-inset-bbu50-installation-servicing-instructions-manual.pdf
+- Glow worm Jaguar combi 23Kw | GC 47-047-16 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
+- Glow worm Jaguar combi 28Kw | GC 47-047-17 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
+- Glow worm MicraCom 24c-AS1 | GC 47-019-58 | NG | Manual: https://cdn.boilermanuals.com/glow-worm/glow-worm-micracom-combi-.pdf
+- Glow worm MicraCom 28c-AS1 | GC 47-019-59 | NG | Manual: https://cdn.boilermanuals.com/glow-worm/glow-worm-micracom-combi-.pdf
+- Glow worm Micron 30FF | GC 41-047-46 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-30ff-installation-servicing-instructions-manual.pdf
+- Glow worm Micron 40FF | GC 41-047-47 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-40ff-installation-servicing-instructions-manual.pdf
+- Glow worm Micron 50FF | GC 41-047-48 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-50ff-installation-servicing-instructions-manual.pdf
+- Glow worm Micron 60FF | GC 41-047-49 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-60ff-installation-servicing-instructions-manual.pdf
+- Glow worm Micron 70FF | GC 41-047-50 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-70ff-installation-servicing-instructions-manual.pdf
+- Glow worm Micron 80FF | GC 41-047-51 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-80ff-installation-servicing-instructions-manual.pdf
+- Glow worm Micron 100FF | GC 41-047-52 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-100-120-FF.pdf
+- Glow worm Micron 120FF | GC 41-047-23 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-micron-100-120-FF.pdf
+- Glow worm Space Saver 20-30F | GC 41-313-71 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-saver-space-20-30f-30-40f-40-50f-50-60f-installation-servicing-instructions-manual.pdf
+- Glow worm Space Saver 30-40F | GC 41-313-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-saver-space-20-30f-30-40f-40-50f-50-60f-installation-servicing-instructions-manual.pdf
+- Glow worm Space Saver 40-50F | GC 41-313-70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-saver-space-20-30f-30-40f-40-50f-50-60f-installation-servicing-instructions-manual.pdf
 - Glow worm Space Saver 50-60F | GC 41-313-69 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-saver-space-20-30f-30-40f-40-50f-50-60f-installation-servicing-instructions-manual.pdf
 - Glow worm Standalone | https://cdn.boilermanuals.com/glow-worm/glow-worm-standalone-system-installation.pdf
 - Glow worm Ultimate 30C | GC 47-044-48 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-c-157261.pdf
 - Glow worm Ultimate 35 C | GC 47-044-49 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-c-157261.pdf
-- Glow worm Ultimate 30BF | GC 41-319-51 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-30bf-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 30BF | GC 41-319-51 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-30bf-installation-servicing-instructions-manual.pdf
 - Glow worm Ultimate 30FF | GC 41-047-07 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-30ff-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 40BF | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-40bf-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 40BF | GC 41-319-52 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-40bf-installation-servicing-instructions-manual.pdf
 - Glow worm Ultimate 40CF | GC 41-319-48 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-40cf-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 40FF | GC 41-319-52 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-40ff-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 50BF | GC 41-319-53 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-50bf-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 50BF | GC 41-319-53 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-50bf-installation-servicing-instructions-manual.pdf
 - Glow worm Ultimate 50CF | GC 41-319-49 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-50cf-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 50FF | GC 41-047-55 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-50ff-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 60BF | GC 41-319-54 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-60bf-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 50FF | GC 41-047-55 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-50ff-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 60BF | GC 41-319-54 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-60bf-installation-servicing-instructions-manual.pdf
 - Glow worm Ultimate 60CF | GC 41-319-50 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-60cf-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 60FF | GC 41-047-56 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-60ff-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 60FF | GC 41-047-56 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-60ff-installation-servicing-instructions-manual.pdf
 - Glow worm Ultimate 70FF | GC 41-047-57 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-70ff-ultimate-80ff-installation-servicing-instructions-manual.pdf
 - Glow worm Ultimate 80FF | GC 41-047-58 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-70ff-ultimate-80ff-installation-servicing-instructions-manual.pdf
 - Glow worm Ultimate 70FF | GC 41-319-86 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-70ff-80ff.pdf
-- Glow worm Ultimate 80FF | GC 41-319-60 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-70ff-80ff.pdf
-- Glow worm Ultimate 100FF | GC 41-047-59 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-100ff-ultimate-120ff-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 120FF | GC 41-319-75 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-100ff-ultimate-120ff-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 3 30C | GC 47-019-55 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-30c-ultimate-3-35c-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 3 35C | GC 47-019-57 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-30c-ultimate-3-35c-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 3 25r-A (H-GB) | GC 41-019-52 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-25r-a-h-gb-installation-servicing-instructions-manual.pdf
-- Glow worm Ultimate 3 25s | GC 41-019-51 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-25s-installation-servicing-instructions-manual.pdf
-- Glow worm Ultracom 24cx | GC 47-019-06 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom-2-24cxi-30cxi-35cxi-installation-servicing-manual.pdf
-- Glow worm Ultracom 30cx | GC 47-019-07 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom-2-24cxi-30cxi-35cxi-installation-servicing-manual.pdf
-- Glow worm Ultracom2 12sxi | GC 41-019-12 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom2-12sxi-ultracom2-18sxi-ultracom2-30sxi-installation-servicing-instructions-manual.pdf
-- Glow worm Ultracom2 18sxi | GC 41-019-13 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom2-12sxi-ultracom2-18sxi-ultracom2-30sxi-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 80FF | GC 41-319-60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-70ff-80ff.pdf
+- Glow worm Ultimate 100FF | GC 41-047-59 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-100ff-ultimate-120ff-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 120FF | GC 41-319-75 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-100ff-ultimate-120ff-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 3 30C | GC 47-019-55 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-30c-ultimate-3-35c-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 3 35C | GC 47-019-57 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-30c-ultimate-3-35c-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 3 25r-A (H-GB) | GC 41-019-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-25r-a-h-gb-installation-servicing-instructions-manual.pdf
+- Glow worm Ultimate 3 25s | GC 41-019-51 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultimate-3-25s-installation-servicing-instructions-manual.pdf
+- Glow worm Ultracom 24cx | GC 47-019-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom-2-24cxi-30cxi-35cxi-installation-servicing-manual.pdf
+- Glow worm Ultracom 30cx | GC 47-019-07 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom-2-24cxi-30cxi-35cxi-installation-servicing-manual.pdf
+- Glow worm Ultracom2 12sxi | GC 41-019-12 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom2-12sxi-ultracom2-18sxi-ultracom2-30sxi-installation-servicing-instructions-manual.pdf
+- Glow worm Ultracom2 18sxi | GC 41-019-13 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom2-12sxi-ultracom2-18sxi-ultracom2-30sxi-installation-servicing-instructions-manual.pdf
 - Glow worm Ultracom2 30sxi | GC 41-019-14 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom2-12sxi-ultracom2-18sxi-ultracom2-30sxi-installation-servicing-instructions-manual.pdf
-- Glow worm Ultrapower 100sxi | GC 41-019-10 | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultrapower-100sxi-ultrapower-170sxi-installation-servicing-instructions-manual.pdf
-- Glow worm Ultrapower 170sxi | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultrapower-100sxi-ultrapower-170sxi-installation-servicing-instructions-manual.pdf
-- Glow worm Xtramax | GC 47-047-15 | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-xtrafast-96-120-installation-servicing-manual.pdf
+- Glow worm Ultrapower 170sxi | GC 41-019-10 | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultrapower-100sxi-ultrapower-170sxi-installation-servicing-instructions-manual.pdf
+- Glow worm Xtramax | GC 47-047-15 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-xtrafast-96-120-installation-servicing-manual.pdf
 - Glow-worm EASICOM 3 25r, GC 41-019-50, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-EASICOM-3-25r-ISIM.pdf
 - Glow-worm EASICOM 3 25s, GC 41-019-49, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-EASICOM-3-25s-ISIM.pdf
 - Glow-worm ENERGY 12r, GC 41-019-21, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-ENERGY-12r-15r-18r-25r-30r-ISIM.pdf
@@ -3917,6 +3918,7 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm HOME 35c, GC 47-019-31, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-HOME-25c-30c-35c-ISIM.pdf
 - Glow-worm Spacesaver 30brmk2, GC 41-313-53, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-30brmk2-40brmk2-ISIM.pdf
 - Glow-worm Spacesaver 40brmk2, GC 41-313-54, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-30brmk2-40brmk2-ISIM.pdf
+- Glow-worm Spacesaver 50brmk2, GC 41-313-55, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-30brmk2-40brmk2-ISIM.pdf
 - Glow-worm SUSTAIN 12r, GC 41-019-39, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-SUSTAIN-12r-15r-18r-ISIM.pdf
 - Glow-worm SUSTAIN 12s, GC 41-019-36, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-SUSTAIN-12s-15s-18s-ISIM.pdf
 - Glow-worm SUSTAIN 15r, GC 41-019-40, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-SUSTAIN-12r-15r-18r-ISIM.pdf
@@ -3937,22 +3939,18 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm Xtramax HE, GC 47-047-29, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Xtramax-HE-ISIM.pdf
 - Glow-worm Betacom2 24, PCDB 016815, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/betacom2-instn-serv.pdf
 - Glow-worm Betacom2 28, PCDB 016811, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/betacom2-instn-serv.pdf
-- Glow-worm MicraCom 24c-AS/1 (H-GB), PCDB 018688, Natural Gas | NG | https://cdn.boilermanuals.com/glow-worm/glow-worm-micracom-combi-.pdf
-- Glow-worm MicraCom 28c-AS/1 (H-GB), PCDB 018689, Natural Gas | NG | https://cdn.boilermanuals.com/glow-worm/glow-worm-micracom-combi-.pdf
 - Glow-worm Ultracom 12hxi, PCDB 015465, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
 - Glow-worm Ultracom 15hxi, PCDB 015463, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
 - Glow-worm Ultracom 18hxi, PCDB 015461, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
 - Glow-worm Ultracom 18sxi, PCDB 015459, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-sxi.pdf
 - Glow-worm Ultracom 24hxi, PCDB 015452, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
-- Glow-worm Ultracom 30hxi, PCDB 015444, LPG | LPG | User Instructions: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-hxi-user-manual.pdf
+- Glow-worm Ultracom 30hxi, PCDB 015444, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
 - Glow-worm Ultracom 30sxi, PCDB 015442, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-sxi.pdf
-- Glow-worm Ultracom 38hxi, PCDB 015436, LPG | LPG | User Instructions: https://cdn.boilermanuals.com/glowworm/glowworm-ultracom-hxi-user-manual.pdf
+- Glow-worm Ultracom 38hxi, PCDB 015436, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/ultracom-hxi-instn-157270.pdf
 - Glow-worm 105-120 105-120, GC 41-315-55, Natural Gas | NG | no manual online yet
 - Glow-worm 105-120B 105-120B, GC 41-315-56, Natural Gas | NG | no manual online yet
 - Glow-worm 24ci Plus, GC 47-047-21, Natural Gas | NG | no manual online yet
 - Glow-worm 30 ci / Glow-worm 30 si, GC 41-920-45, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF30eSB.pdf
-- Glow-worm 30sxi, GC 47-047-62, Natural Gas | NG | no manual online yet
-- Glow-worm 38hxi, GC 47-047-71, Natural Gas | NG | no manual online yet
 - Glow-worm 45, GC 44-315-27, Natural Gas | NG | no manual online yet
 - Glow-worm 56, GC 44-315-28, Natural Gas | NG | no manual online yet
 - Glow-worm Camelot 240/6, GC 37-314-07, Natural Gas | NG | no manual online yet
@@ -3960,8 +3958,11 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm Compact 60 System A, GC 41-047-27, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Compact-System-A-60-ISIM.pdf
 - Glow-worm Economy Plus 24B, GC 41-319-90, Natural Gas | NG | no manual online yet
 - Glow-worm Economy Plus 24F, GC 41-319-28, Natural Gas | NG | no manual online yet
-- Glow-worm Energy7 15s - A (H-GB), GC 47-019-54, Natural Gas | NG | no manual online yet
-- Glow-worm Energy7 25s - A (H-GB), GC 47-019-56, Natural Gas | NG | no manual online yet
+- Glow-worm Energy7 15s - A (H-GB), GC 41-019-54, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy7-system-installation-instructions-manual.pdf
+- Glow-worm Energy7 25s - A (H-GB), GC 41-019-56, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy7-system-installation-instructions-manual.pdf
+- Glow-worm Energy7 12s - A (H-GB), GC 41-019-53, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy7-system-installation-instructions-manual.pdf
+- Glow-worm Energy7 18s - A (H-GB), GC 41-019-55, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy7-system-installation-instructions-manual.pdf
+- Glow-worm Energy7 30s - A (H-GB), GC 41-019-57, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-energy7-system-installation-instructions-manual.pdf
 - Glow-worm Energysaver 80P, GC 41-319-85, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Energysaver-80P-ISIM.pdf
 - Glow-worm Fuelsaver 25-30, GC 41-315-80, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Fuelsaver-25-30-40-50-ISIM.pdf
 - Glow-worm Fuelsaver 25-30B, GC 41-315-79, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Fuelsaver-30B-40B-25-30-ISIM.pdf
@@ -3994,9 +3995,8 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm Hideaway 40, GC 44-313-17, Natural Gas | NG | no manual online yet
 - Glow-worm Hideaway 40B, GC 44-313-16, Natural Gas | NG | no manual online yet
 - Glow-worm Hideaway 40BFF / Glow-worm Hideaway 40CFF, GC 41-047-32, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Hideaway-40BFF-40CFF-50BFF-60BFF-ISIM.pdf
-- Glow-worm Hideaway 50, GC 44-313-15, Natural Gas | NG | no manual online yet
-- Glow-worm Hideaway 50B, GC 44-313-14, Natural Gas | NG | no manual online yet
 - Glow-worm Hideaway 50BFF, GC 41-047-33, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Hideaway-40BFF-40CFF-50BFF-60BFF-ISIM.pdf
+- Glow-worm Hideaway 40CFF, GC 41-047-38, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Hideaway-50CFF-60CFF-ISIM.pdf
 - Glow-worm Hideaway 50CFF, GC 41-047-39, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Hideaway-50CFF-60CFF-ISIM.pdf
 - Glow-worm Hideaway 60B, GC 44-313-12, Natural Gas | NG | no manual online yet
 - Glow-worm Hideaway 60BFF, GC 41-047-34, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Hideaway-40BFF-40CFF-50BFF-60BFF-ISIM.pdf
@@ -4030,35 +4030,35 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm Spacesaver 30-40rf, GC 41-313-87, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-30rf-40rf-50rf-60rf-20-30-40-50-ISIM.pdf
 - Glow-worm Spacesaver 30-40rfs, GC 41-313-92, Natural Gas | NG | no manual online yet
 - Glow-worm Spacesaver 30mk2, GC 41-313-07, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 30rmk2, GC 41-313-58, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 38, GC 41-315-44, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 38bf, GC 41-315-31, Natural Gas | NG | no manual online yet
+- Glow-worm Spacesaver 30rmk2, GC 41-313-58, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-30r-40r-50r-mk2-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 38, GC 41-315-44, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-38-of-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 38bf, GC 41-315-31, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-38bf-50bf-installation-servicing-instructions-manual.pdf
 - Glow-worm Spacesaver 40-50rf, GC 41-313-88, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-30rf-40rf-50rf-60rf-20-30-40-50-ISIM.pdf
 - Glow-worm Spacesaver 40-50rfs, GC 41-313-93, Natural Gas | NG | no manual online yet
 - Glow-worm Spacesaver 40bmk2, GC 41-315-88, Natural Gas | NG | no manual online yet
 - Glow-worm Spacesaver 40f, GC 41-313-37, Natural Gas | NG | no manual online yet
 - Glow-worm Spacesaver 40mk2, GC 41-315-89, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 40rmk2, GC 41-313-59, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 45-60b, GC 41-315-64, Natural Gas | NG | no manual online yet
+- Glow-worm Spacesaver 40rmk2, GC 41-313-59, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-30r-40r-50r-mk2-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 45-60b, GC 41-315-64, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-45-60b-installation-servicing-instructions-manual.pdf
 - Glow-worm Spacesaver 50-60rf, GC 41-313-89, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-30rf-40rf-50rf-60rf-20-30-40-50-ISIM.pdf
 - Glow-worm Spacesaver 50-60rfs, GC 41-313-94, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 50bf, GC 41-315-27, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 50bmk2, GC 41-315-71, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 50rmk2, GC 41-313-60, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 52, GC 41-315-45, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 60brmk2, GC 41-313-56, Natural Gas | NG | no manual online yet
+- Glow-worm Spacesaver 50bf, GC 41-315-27, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-38bf-50bf-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 50bmk2, GC 41-315-71, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-50b-mk2-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 50rmk2, GC 41-313-60, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-30r-40r-50r-mk2-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 52, GC 41-315-45, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-52-of-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 60brmk2, GC 41-313-56, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-60br-80br-mk2-installation-servicing-instructions-manual.pdf
 - Glow-worm Spacesaver 60f, GC 41-313-36, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 60mk2, GC 41-313-08, Natural Gas | NG | no manual online yet
+- Glow-worm Spacesaver 60mk2, GC 41-313-08, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-60-of-mk2-installation-servicing-instructions-manual.pdf
 - Glow-worm Spacesaver 60rmk2, GC 41-313-61, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 75, GC 41-315-46, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 75bf, GC 41-315-32, Natural Gas | NG | no manual online yet
+- Glow-worm Spacesaver 75, GC 41-315-46, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-75-of-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver 75bf, GC 41-315-32, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-75bf-installation-servicing-instructions-manual.pdf
 - Glow-worm Spacesaver 80bmk2, GC 41-313-05, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver 80brmk2, GC 41-313-57, Natural Gas | NG | no manual online yet
+- Glow-worm Spacesaver 80brmk2, GC 41-313-57, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-60br-80br-mk2-installation-servicing-instructions-manual.pdf
 - Glow-worm Spacesaver Complheat 60, GC 41-319-45, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-Complheat-60-70-ISIM.pdf
 - Glow-worm Spacesaver Complheat 70, GC 41-319-46, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Spacesaver-Complheat-60-70-ISIM.pdf
 - Glow-worm Spacesaver Kfb 20, GC 41-319-22, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver Kfb 60, GC 41-319-11, Natural Gas | NG | no manual online yet
-- Glow-worm Spacesaver Kfb 70, GC 41-319-12, Natural Gas | NG | no manual online yet
+- Glow-worm Spacesaver Kfb 60, GC 41-319-11, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-kfb-60-70-installation-servicing-instructions-manual.pdf
+- Glow-worm Spacesaver Kfb 70, GC 41-319-12, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-spacesaver-kfb-60-70-installation-servicing-instructions-manual.pdf
 - Glow-worm Suburban Suburban, GC 44-315-04, Natural Gas | NG | no manual online yet
 - Glow-worm Super 30, GC 41-315-77, Natural Gas | NG | no manual online yet
 - Glow-worm Super 30b, GC 41-315-78, Natural Gas | NG | no manual online yet
@@ -4066,9 +4066,9 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm Super 40b, GC 41-315-66, Natural Gas | NG | no manual online yet
 - Glow-worm Super 52, GC 41-315-47, Natural Gas | NG | no manual online yet
 - Glow-worm Super 52b, GC 41-315-48, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Super-52b-ISIM.pdf
-- Glow-worm SUSTAIN 25c, GC 47-109-32, Natural Gas | NG | no manual online yet
-- Glow-worm Swiftflow 120, GC 47-313-13, Natural Gas | NG | no manual online yet
-- Glow-worm Swiftflow 125e, GC 47-313-19, Natural Gas | NG | no manual online yet
+- Glow-worm SUSTAIN 25c, GC 47-019-32, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/Glow-worm-SUSTAIN-30c-35c-ISIM.pdf
+- Glow-worm Swiftflow 120, GC 47-313-13, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-swiftflow-120-installation-servicing-instructions-manual.pdf
+- Glow-worm Swiftflow 125e, GC 47-313-19, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-swiftflow-125e-installation-servicing-instructions-manual.pdf
 - Glow-worm Swiftflow 80e, GC 47-313-17, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/Glow-worm-Swiftflow-80e-ISIM.pdf
 - Glow-worm Ultimate 100 FF, GC 41-047-60, Natural Gas | NG | no manual online yet
 - Glow-worm Ultimate 100FF, GC 41-319-61, Natural Gas | NG | no manual online yet
@@ -4082,7 +4082,6 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm Ultrapower 100 SXI, GC 41-019-09, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultrapower-100sxi-ultrapower-170sxi-installation-servicing-instructions-manual.pdf
 - Glow-worm Xtrafast 120, GC 47-920-18, Natural Gas | NG | no manual online yet
 - Glow-worm Xtrafast 96, GC 47-920-15, Natural Gas | NG | no manual online yet
-- Glow-worm 56/3pp BBU, ID 44 O47 03A, PCDB 003998, Natural Gas | NG | no manual online yet
 - Glow-worm Economy Plus 100f, PCDB 001259, Natural Gas | NG | no manual online yet
 - Glow-worm Fuelsaver Economy Plus 24B, PCDB 001434, Natural Gas | NG | no manual online yet
 - Glow-worm Fuelsaver Economy Plus 24F, PCDB 001439, Natural Gas | NG | no manual online yet
@@ -4105,7 +4104,7 @@ Brand page: https://boilermanuals.com/brands/glow-worm.html
 - Glow-worm Ultimate 50FF/LP, PCDB 004042, LPG | LPG | no manual online yet
 - Glow-worm Ultimate 60FF/LP, PCDB 004041, LPG | LPG | no manual online yet
 - Glow-worm Ultimate 80FF/LP, PCDB 004040, LPG | LPG | no manual online yet
-- Glow-worm Ultracom 2 18sxi, PCDB 016324, LPG | LPG | no manual online yet
+- Glow-worm Ultracom 2 18sxi, PCDB 016324, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/glow-worm/glow-worm-ultracom2-12sxi-ultracom2-18sxi-ultracom2-30sxi-installation-servicing-instructions-manual.pdf
 - Glow-worm Ultrapower 170 SXI, PCDB 015382, LPG | LPG | no manual online yet
 
 ## Grandee boilers
@@ -7005,9 +7004,9 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Housewarmer Illusion | GC 37-590-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Housewarmer-Illusion-Stratton-Presence-ISIM.pdf
 - Housewarmer Stratton | GC 37-590-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Housewarmer-Illusion-Stratton-Presence-ISIM.pdf
 - Housewarmer Presence | GC 37-590-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Housewarmer-Illusion-Stratton-Presence-ISIM.pdf
-- Potterton Powermax HE 85 Litre | GC 41-389-15 | User Instructions: https://cdn.boilermanuals.com/potterton/Potterton-Powermax-HE-User-Manual.pdf
-- Potterton Powermax HE 115 Litre | GC 41-389-16 | User Instructions: https://cdn.boilermanuals.com/potterton/Potterton-Powermax-HE-User-Manual.pdf
-- Potterton Powermax HE 150 Litre | GC 41-389-17 | User Instructions: https://cdn.boilermanuals.com/potterton/Potterton-Powermax-HE-User-Manual.pdf
+- Potterton Powermax HE 85 Litre | GC 41-389-15 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-powermax-he-90-installation-servicing-instructions-manual.pdf
+- Potterton Powermax HE 115 Litre | GC 41-389-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-powermax-he-90-installation-servicing-instructions-manual.pdf
+- Potterton Powermax HE 150 Litre | GC 41-389-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-powermax-he-90-installation-servicing-instructions-manual.pdf
 - Kingfisher Mf RS 40 | GC 41-393-88 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTONKINGFISHER-Mf-RS40-100.pdf
 - Kingfisher Mf RS 50 | GC 41-393-95 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTONKINGFISHER-Mf-RS40-100.pdf
 - Kingfisher Mf RS 60 | GC 41-393-96 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTONKINGFISHER-Mf-RS40-100.pdf
@@ -7026,28 +7025,27 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Osprey 150 | GC 41-589-44 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POT225.pdf
 - Osprey 180 | GC 41-589-45 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POT225.pdf
 - Osprey 220 | GC 41-589-62 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POT225.pdf
-- Kingfisher Mf CFL 40 | GC 41-590-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf CFL 50 | GC 41-590-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf CFL 50 | GC 41-590-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf CFL 60 | GC 41-590-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf CFL 70 | GC 41-590-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf CFL 80 | GC 41-590-31 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf CFL 90 | GC 41-590-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf CFL 100 | GC 41-590-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf RSL 40 | GC 41-590-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf RSL 50 | GC 41-590-36 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf RSL 60 | GC 41-590-37 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf RSL 70 | GC 41-590-38 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf RSL 80 | GC 41-590-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf RSL 90 | GC 41-590-40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Kingfisher Mf RSL 100 | GC 41-590-41 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
+- Kingfisher Mf CFL 40 | GC 41-590-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf CFL 50 | GC 41-590-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf CFL 60 | GC 41-590-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf CFL 70 | GC 41-590-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf CFL 80 | GC 41-590-31 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf CFL 90 | GC 41-590-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf CFL 100 | GC 41-590-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf RSL 40 | GC 41-590-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf RSL 50 | GC 41-590-36 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf RSL 60 | GC 41-590-37 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf RSL 70 | GC 41-590-38 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf RSL 80 | GC 41-590-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf RSL 90 | GC 41-590-40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
+- Kingfisher Mf RSL 100 | GC 41-590-41 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
 - Potterton Suprima 30L | GC 41-590-42 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
 - Potterton Suprima 40L | GC 41-590-43 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
 - Potterton Suprima 50L | GC 41-590-44 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
 - Potterton Suprima 60L | GC 41-590-45 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
 - Potterton Suprima 70L | GC 41-590-46 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
 - Potterton Suprima 80L | GC 41-590-47 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
-- Potterton Suprima 100L | GC 41-590-48 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
+- Potterton Suprima 100L | GC 41-590-48 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-L-40l-50l-60l-70l-80l-100l-installation-manual.pdf
 - Osprey 2 CFL 125 | GC 41-590-54 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POT229.pdf
 - Osprey 2 CFL 150 | GC 41-590-55 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POT229.pdf
 - Osprey 2 CFL 180 | GC 41-590-56 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POT229.pdf
@@ -7066,9 +7064,9 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Gold H 15 | GC 41-592-12 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-H-15-18-24-installation-manual.pdf
 - Gold H 18 | GC 41-592-13 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-H-15-18-24-installation-manual.pdf
 - Gold H 24 | GC 41-592-14 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-H-15-18-24-installation-manual.pdf
-- Gold System 18HE a | GC 41-592-15 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-gold-system-18-24-28-erp-ISIM.pdf
-- Gold System 24HE a | GC 41-592-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-gold-system-18-24-28-erp-ISIM.pdf
-- Gold System 28HE a | GC 41-592-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-gold-system-18-24-28-erp-ISIM.pdf
+- Gold System 18HE a | GC 41-592-15 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-gold-system-a-boiler-installation-servicing-manual.pdf
+- Gold System 24HE a | GC 41-592-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-gold-system-a-boiler-installation-servicing-manual.pdf
+- Gold System 28HE a | GC 41-592-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-gold-system-a-boiler-installation-servicing-manual.pdf
 - Gold FSB 30 HE | GC 41-592-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-gold-fsb-30-he-ISIM.pdf
 - Gold 18 System ErP | GC 41-592-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-gold-system-18-24-28-erp-ISIM.pdf
 - Potterton Assure Heat 13 | GC 41-592-66 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-assure-heat-13-16-19-25-30-ISIM.pdf
@@ -7082,18 +7080,17 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Gold 15 Heat ErP | GC 41-592-51 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-gold-heat-15-18-24-ISIM.pdf
 - Gold 18 Heat ErP | GC 41-592-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-gold-heat-15-18-24-ISIM.pdf
 - Gold 24 Heat ErP | GC 41-592-53 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-gold-heat-15-18-24-ISIM.pdf
-- Potterton Apollo 25 | GC 47-393-38 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Apollo_Install.pdf
-- Potterton Apollo 30 | GC 47-393-37 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Apollo_Install.pdf
+- Potterton Apollo 25 | GC 47-393-38 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Apollo_Install.pdf
+- Potterton Apollo 30 | GC 47-393-37 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Apollo_Install.pdf
 - Potterton Arizona Evolution 1 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-arizona-evolution-1-installation-servicing-instructions-manual.pdf
 - Potterton Arizona 99-930Kw | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/potterton-arizona-99-930kw-installation-servicing-instructions-manual.pdf
-- Potterton Assure 25 Combi | GC 47-393-58 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_Combi_Manual_compressed.pdf
-- Potterton Assure 30 Combi | GC 47-393-59 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_Combi_Manual_compressed.pdf
-- Potterton Assure 36 Combi | GC 47-393-66 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_Combi_Installation.pdf
+- Potterton Assure 25 Combi | GC 47-393-58 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_Combi_Manual_compressed.pdf
+- Potterton Assure 30 Combi | GC 47-393-59 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_Combi_Manual_compressed.pdf
 - Potterton Assure 25 Combi LPG | GC 47-393-70 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_Combi_Installation.pdf
 - Potterton Assure 30 Combi LPG | GC 47-393-69 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_Combi_Installation.pdf
-- Potterton Assure 15 System | GC 47-592-54 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_System_Manual_compressed.pdf
-- Potterton Assure 18 System | GC 47-592-55 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_System_Manual_compressed.pdf
-- Potterton Combi 80 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Combi80.pdf
+- Potterton Assure 15 System | GC 41-592-54 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_System_Manual_compressed.pdf
+- Potterton Assure 18 System | GC 41-592-55 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Assure_System_Manual_compressed.pdf
+- Potterton Combi 80 | GC 47-393-03 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Combi80.pdf
 - Potterton Derwent HE | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/potterton-POTTERTON_DerwentHE.pdf
 - Potterton Diplomat 35/40 | https://cdn.boilermanuals.com/potterton/potterton-POTTERTON_Diplomat-35-921.pdf
 - Potterton Diplomat 41/48 | https://cdn.boilermanuals.com/potterton/potterton-POTTERTON_Diplomat-35-921.pdf
@@ -7110,37 +7107,41 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton Envoy System | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-system-installation-servicing-instructions-manual.pdf
 - Potterton Flamingo II | Installation & User: https://cdn.boilermanuals.com/potterton/POTTERTON-Flamingo2-RSCF20-30.pdf
 - Potterton Flamingo RS40 + RS50 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-FLAMINGO-RS40-RS50.pdf
-- Potterton Gold Combi 24 HE | GC 47-590-05 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-Combi-HE-Installation.pdf
-- Potterton Gold Combi 28 HE | GC 47-590-06 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-Combi-HE-Installation.pdf
-- Potterton Gold Combi 33 HE | GC 47-590-19 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-Combi-HE-Installation.pdf
-- Potterton Gold Combi 24 HE A | GC 47-393-18 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Gold_HEA_Install.pdf
-- Potterton Gold Combi 28 HE A | GC 47-393-19 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Gold_HEA_Install.pdf
-- Potterton Gold Combi 33 HE A | GC 47-393-20 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Gold_HEA_Install.pdf
-- Potterton Heatmax combi 24 | GC 47-393-27 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-heatmax-combi-24-heatmax-combi-28-heatmax-combi-33-installation-servicing-instructions-manual.pdf
-- Potterton Heatmax combi 28 | GC 47-393-28 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-heatmax-combi-24-heatmax-combi-28-heatmax-combi-33-installation-servicing-instructions-manual.pdf
-- Potterton Heatmax combi 33 | GC 47-393-29 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-heatmax-combi-24-heatmax-combi-28-heatmax-combi-33-installation-servicing-instructions-manual.pdf
+- Potterton Gold Combi 24 HE | GC 47-590-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-Combi-HE-Installation.pdf
+- Potterton Gold Combi 28 HE | GC 47-590-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-Combi-HE-Installation.pdf
+- Potterton Gold Combi 33 HE | GC 47-590-19 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Gold-Combi-HE-Installation.pdf
+- Potterton Gold Combi 24 HE A | GC 47-393-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Gold_HEA_Install.pdf
+- Potterton Gold Combi 28 HE A | GC 47-393-19 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Gold_HEA_Install.pdf
+- Potterton Gold Combi 33 HE A | GC 47-393-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Gold_HEA_Install.pdf
+- Potterton Heatmax combi 24 | GC 47-393-27 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-heatmax-combi-24-heatmax-combi-28-heatmax-combi-33-installation-servicing-instructions-manual.pdf
+- Potterton Heatmax combi 28 | GC 47-393-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-heatmax-combi-24-heatmax-combi-28-heatmax-combi-33-installation-servicing-instructions-manual.pdf
+- Potterton Heatmax combi 33 | GC 47-393-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-heatmax-combi-24-heatmax-combi-28-heatmax-combi-33-installation-servicing-instructions-manual.pdf
 - Potterton Kingfisher RSL 40-100 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
 - Potterton Kingfisher CFL 40-100 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
-- Potterton Kingfisher II CF 80 | Installation & User: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfisher2-CF80-100.pdf
-- Potterton Kingfisher II CF 100 | Installation & User: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfisher2-CF80-100.pdf
-- Potterton Kingfisher 2 RS 40 | GC 41-607-17 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher2-RS40-50B-Installation-Servicing-Instructions-Manual.pdf
-- Potterton Kingfisher 2 RS 50 | GC 41-607-18 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher2-RS40-50B-Installation-Servicing-Instructions-Manual.pdf
-- Potterton Kingfisher 2 RS 60 | GC 41-607-19 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Potterton Kingfisher 2 RS 80 | GC 41-607-20 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Potterton Kingfisher 2 RS 100 | GC 41-607-21 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
-- Potterton Lynx 2 | GC 47-590-08 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-lynx-2-installation-servicing-instructions-manual.pdf
-- Potterton Lynx Electronic | GC 47-590-02 | Installation: https://cdn.boilermanuals.com/potterton/POTTERTON-Lynx-ELECTRONIC.pdf
+- Potterton Kingfisher II CF 80 | GC 41-601-82 | Installation & User: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfisher2-CF80-100.pdf
+- Potterton Kingfisher II CF 100 | GC 41-601-83 | Installation & User: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfisher2-CF80-100.pdf
+- Potterton Kingfisher 2 RS 40 | GC 41-607-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher2-RS40-50B-Installation-Servicing-Instructions-Manual.pdf
+- Potterton Kingfisher 2 RS 50 | GC 41-607-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher2-RS40-50B-Installation-Servicing-Instructions-Manual.pdf
+- Potterton Kingfisher 2 RS 40 (Sealed System) | GC 41-607-44 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher2-RS40-50B-Installation-Servicing-Instructions-Manual.pdf
+- Potterton Kingfisher 2 RS 50 (Sealed System) | GC 41-607-45 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher2-RS40-50B-Installation-Servicing-Instructions-Manual.pdf
+- Potterton Kingfisher 2 RS 60 | GC 41-607-19 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
+- Potterton Kingfisher 2 RS 80 | GC 41-607-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
+- Potterton Kingfisher 2 RS 100 | GC 41-607-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
+- Potterton Kingfisher 2 RS 60 (Sealed System) | GC 41-607-46 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
+- Potterton Kingfisher 2 RS 80 (Sealed System) | GC 41-607-47 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
+- Potterton Kingfisher 2 RS 100 (Sealed System) | GC 41-607-48 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Kingfisher-2-RS60-RS80-RS100-installation-and-servicing-instructions-manual.pdf
+- Potterton Lynx 2 | GC 47-590-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-lynx-2-installation-servicing-instructions-manual.pdf
+- Potterton Lynx Electronic | GC 47-590-02 | NG | Installation: https://cdn.boilermanuals.com/potterton/POTTERTON-Lynx-ELECTRONIC.pdf
 - Potterton Mersey Super | GC 52-476-38 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-BAXI-MAIN-MERSEY-SUPER-GCNo.52-476-38.pdf
 - Potterton Netaheat 10-16 | Installation: https://cdn.boilermanuals.com/potterton/Potterton-Netaheat-10-16-16-22.pdf
 - Potterton Netaheat 16-22 | Installation: https://cdn.boilermanuals.com/potterton/Potterton-Netaheat-10-16-16-22.pdf
 - Potterton Netaheat Electronic | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-NetaheatElectronic.pdf
 - Potterton Netaheat MK II | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-netaheat-mk-ii-installation-servicing-instructions-manual.pdf
-- Potterton Performa 24 Eco HE | GC 47-393-11 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-performa-24-eco-he-installation-servicing-instructions-manual.pdf
-- Potterton Performa 24i HE | GC 47-393-12 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-POTTERTONperforma24iHE.pdf
-- Potterton Performa 30 HE | GC 47-393-13 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-performa-30-he-installation-servicing-instructions-manual.pdf
-- Potterton Performa 28i | GC 47-393-08 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-PERFORMA-28i-GCS-47-393-08.pdf
-- Potterton Powermax HE 90 | GC 41-389-18 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-powermax-he-90-installation-servicing-instructions-manual.pdf
-- Potterton Precision | GC 41-592-33 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Precision_Install.pdf
+- Potterton Performa 24 Eco HE | GC 47-393-11 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-performa-24-eco-he-installation-servicing-instructions-manual.pdf
+- Potterton Performa 24i HE | GC 47-393-12 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-POTTERTONperforma24iHE.pdf
+- Potterton Performa 30 HE | GC 47-393-13 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-performa-30-he-installation-servicing-instructions-manual.pdf
+- Potterton Performa 28i | GC 47-393-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-PERFORMA-28i-GCS-47-393-08.pdf
+- Potterton Precision | GC 41-592-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Precision_Install.pdf
 - Potterton Prima 30 B | GC 41-605-94 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-b-prima-30-40-50-60-installation-servicing-instructions-manual.pdf
 - Potterton Prima 40 B | GC 41-605-95 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-b-prima-30-40-50-60-installation-servicing-instructions-manual.pdf
 - Potterton Prima 50 B | GC 41-605-96 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-b-prima-30-40-50-60-installation-servicing-instructions-manual.pdf
@@ -7176,65 +7177,60 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton Profile Prima 60e | GC 41-605-73 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-prima-profile-30e-40e-50e-60e-80e-100e-installation-servicing-instructions-manual.pdf
 - Potterton Profile Prima 80e | GC 41-605-74 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-prima-profile-30e-40e-50e-60e-80e-100e-installation-servicing-instructions-manual.pdf
 - Potterton Profile Prima 100e | GC 41-605-75 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-prima-profile-30e-40e-50e-60e-80e-100e-installation-servicing-instructions-manual.pdf
-- Potterton Profile 40eL | GC 41-509-50 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Profile-40eL-80eL.pdf
-- Potterton Profile 50eL | GC 41-509-51 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Profile-40eL-80eL.pdf
-- Potterton Profile 60eL | GC 41-509-52 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Profile-40eL-80eL.pdf
-- Potterton Profile 80eL | GC 41-509-53 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Profile-40eL-80eL.pdf
-- Potterton Promax Combi 24 | GC 47-393-47 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-combi-24-promax-combi-28-promax-combi-33-installation-servicing-instructions-manual.pdf
-- Potterton Promax Combi 28 | GC 47-393-48 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-combi-24-promax-combi-28-promax-combi-33-installation-servicing-instructions-manual.pdf
-- Potterton Promax Combi 33 | GC 47-393-49 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-combi-24-promax-combi-28-promax-combi-33-installation-servicing-instructions-manual.pdf
-- Potterton Promax Combi 24 HE Plus | GC 47-393-17 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus24-33.pdf
+- Potterton Promax Combi 24 | GC 47-393-47 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-combi-24-promax-combi-28-promax-combi-33-installation-servicing-instructions-manual.pdf
+- Potterton Promax Combi 28 | GC 47-393-48 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-combi-24-promax-combi-28-promax-combi-33-installation-servicing-instructions-manual.pdf
+- Potterton Promax Combi 33 | GC 47-393-49 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-combi-24-promax-combi-28-promax-combi-33-installation-servicing-instructions-manual.pdf
+- Potterton Promax Combi 24 HE Plus | GC 47-393-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus24-33.pdf
 - Potterton Promax Combi 28 HE Plus | GC 47-590-04 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus24-33.pdf
-- Potterton Promax Combi 33 HE Plus | GC 47-590-03 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus24-33.pdf
-- Potterton Promax FSB 30 HE | GC 41-595-39 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-FSB-Install.pdf
-- Potterton Promax HE Store 90 Litre | GC 41-601-24 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromaxHEStoreInstallation.pdf
-- Potterton Promax HE Store 115 Litre | GC 41-591-76 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromaxHEStoreInstallation.pdf
-- Potterton Promax HE Store 150 Litre | GC 41-591-77 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromaxHEStoreInstallation.pdf
-- Potterton Promax 15/2 HE Plus | GC 41-605-52 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-HeatOnlyHEInstallation.pdf
-- Potterton Promax 24/2 HE Plus | GC 41-601-17 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-HeatOnlyHEInstallation.pdf
-- Potterton Promax 30/2 HE Plus | GC 41-601-22 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-HeatOnlyHEInstallation.pdf
-- Potterton Promax 12 SL | GC 41-591-79 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
-- Potterton Promax 15 SL | GC 41-591-87 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
-- Potterton Promax 18 SL | GC 41-591-80 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
-- Potterton Promax 24 SL | GC 41-591-88 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
+- Potterton Promax Combi 33 HE Plus | GC 47-590-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus24-33.pdf
+- Potterton Promax FSB 30 HE | GC 41-595-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-FSB-Install.pdf
+- Potterton Promax HE Store 90 Litre | GC 41-601-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromaxHEStoreInstallation.pdf
+- Potterton Promax HE Store 115 Litre | GC 41-591-76 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromaxHEStoreInstallation.pdf
+- Potterton Promax HE Store 150 Litre | GC 41-591-77 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromaxHEStoreInstallation.pdf
+- Potterton Promax 15/2 HE Plus | GC 41-605-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-HeatOnlyHEInstallation.pdf
+- Potterton Promax 24/2 HE Plus | GC 41-601-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-HeatOnlyHEInstallation.pdf
+- Potterton Promax 30/2 HE Plus | GC 41-601-22 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-HeatOnlyHEInstallation.pdf
+- Potterton Promax 12 SL | GC 41-591-79 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
+- Potterton Promax 15 SL | GC 41-591-87 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
+- Potterton Promax 18 SL | GC 41-591-80 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
+- Potterton Promax 24 SL | GC 41-591-88 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
 - Potterton Promax 30 SL | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonPromax-SLRangeInstallation.pdf
-- Potterton Promax SL 12 Heat ErP | GC 41-592-34 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
-- Potterton Promax SL 15 Heat ErP | GC 41-592-35 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
-- Potterton Promax SL 18 Heat ErP | GC 41-592-36 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
-- Potterton Promax SL 24 Heat ErP | GC 41-592-37 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
-- Potterton Promax 12 System Erp | GC 41-591-89 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
-- Potterton Promax 15 System Erp | GC 41-592-42 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
-- Potterton Promax 18 System Erp | GC 41-592-43 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
-- Potterton Promax 24 System Erp | GC 41-592-44 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
-- Potterton Promax 32 System Erp | GC 41-592-45 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
-- Potterton Promax System 12 HE Plus | GC 41-591-90 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
-- Potterton Promax System 15 HE Plus | GC 41-591-91 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
-- Potterton Promax System 18 HE Plus | GC 41-591-92 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
-- Potterton Promax System 24 HE Plus | GC 41-601-21 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
-- Potterton Promax System 30 HE Plus | GC 41-591-93 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
-- Potterton Promax System HE | GC 41-590-69 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-POTTERTONPromaxSystemHE.pdf
+- Potterton Promax SL 12 Heat ErP | GC 41-592-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
+- Potterton Promax SL 15 Heat ErP | GC 41-592-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
+- Potterton Promax SL 18 Heat ErP | GC 41-592-36 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
+- Potterton Promax SL 24 Heat ErP | GC 41-592-37 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_SL__Installation_Guide_2016.pdf
+- Potterton Promax 12 System Erp | GC 41-592-42 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
+- Potterton Promax 15 System Erp | GC 41-592-43 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
+- Potterton Promax 18 System Erp | GC 41-592-44 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
+- Potterton Promax 24 System Erp | GC 41-592-45 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
+- Potterton Promax System 12 HE Plus | GC 41-591-90 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
+- Potterton Promax System 15 HE Plus | GC 41-591-91 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
+- Potterton Promax System 18 HE Plus | GC 41-591-92 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
+- Potterton Promax System 24 HE Plus | GC 41-601-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
+- Potterton Promax System 32 HE Plus | GC 41-591-93 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-PromaxSystemHEplusInstallation.pdf
+- Potterton Promax System HE | GC 41-590-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-POTTERTONPromaxSystemHE.pdf
 - Potterton Promax Ultra 24 Combi Erp | GC 47-393-54 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax_ultra-combi_compressed.pdf
 - Potterton Promax Ultra 28 Combi Erp | GC 47-393-55 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax_ultra-combi_compressed.pdf
 - Potterton Promax Ultra 33 Combi Erp | GC 47-393-56 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax_ultra-combi_compressed.pdf
 - Potterton Promax Ultra 40 Combi Erp | GC 47-393-57 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax_ultra-combi_compressed.pdf
-- Potterton Promax 15 HE | GC 41-590-58 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-15-24-Installation.pdf
-- Potterton Promax 24 HE | GC 41-590-62 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-15-24-Installation.pdf
+- Potterton Promax 15 HE | GC 41-590-58 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-15-24-Installation.pdf
+- Potterton Promax 24 HE | GC 41-590-62 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-15-24-Installation.pdf
 - Potterton Puma 80 | GC 47-590-10 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-PUMA80GCNo.47-590-10.pdf
 - Potterton Puma 80e | GC 47-590-11 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-PUMA80GCNo.47-590-10.pdf
 - Potterton Puma Saver | GC 47-393-01 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-PUMA80GCNo.47-590-10.pdf
 - Potterton Puma 100 | GC 47-590-12 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-PUMA100eGCNo.47-590-13.pdf
 - Potterton Puma 100e | GC 47-590-13 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-PUMA100eGCNo.47-590-13.pdf
 - Potterton Puma Flowsure + | GC 47-590-18 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-POTTERTON.PUMAFLOWSHAREPLUSGCNo.47-590-18.pdf
-- Potterton Sirus FS 50/70 | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/potterton-Sirius-FS-installation-guide.pdf
-- Potterton Sirus WH 50/60/70 | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/potterton-Sirius-WH-50-60-70-Installation-Guide.pdf
-- Potterton Sirus FS400 + FS525 | https://cdn.boilermanuals.com/potterton/potterton-sirus-fs400-fs525-installation-servicing-instructions-manual.pdf
-- Potterton Sirus Three WH 130-150 | https://cdn.boilermanuals.com/potterton/potterton-Sirius_Three_WH-130.PDF
-- Potterton Suprima 30 HE | GC 41-075-35 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
-- Potterton Suprima 40 HE | GC 41-075-36 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
-- Potterton Suprima 50 HE | GC 41-075-37 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
-- Potterton Suprima 60 HE | GC 41-075-38 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
-- Potterton Suprima 70 HE | GC 41-075-39 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
-- Potterton Suprima 80 HE | GC 41-075-40 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
+- Potterton Sirius FS 50/70 | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/potterton-Sirius-FS-installation-guide.pdf
+- Potterton Sirius WH 50/60/70 | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/potterton-Sirius-WH-50-60-70-Installation-Guide.pdf
+- Potterton Sirius FS400 + FS525 | Manual: https://cdn.boilermanuals.com/potterton/potterton-sirus-fs400-fs525-installation-servicing-instructions-manual.pdf
+- Potterton Sirius Three WH 130-150 | Manual: https://cdn.boilermanuals.com/potterton/potterton-Sirius_Three_WH-130.PDF
+- Potterton Suprima 30 HE | GC 41-075-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
+- Potterton Suprima 40 HE | GC 41-075-36 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
+- Potterton Suprima 50 HE | GC 41-075-37 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
+- Potterton Suprima 60 HE | GC 41-075-38 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
+- Potterton Suprima 70 HE | GC 41-075-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
+- Potterton Suprima 80 HE | GC 41-075-40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-PottertonSuprima30-80HEInstallation.pdf
 - Potterton Suprima 30 | GC 41-607-75 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-SUPRIMA30GCNo.41-607-75.pdf
 - Potterton Suprima 40 | GC 41-607-76 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-SUPRIMA30GCNo.41-607-75.pdf
 - Potterton Suprima 50 | GC 41-607-77 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-SUPRIMA30GCNo.41-607-75.pdf
@@ -7243,21 +7239,26 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton Suprima 80 | GC 41-607-80 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-SUPRIMA30GCNo.41-607-75.pdf
 - Potterton Suprima 100 | GC 41-607-82 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-SUPRIMA100GCNo.41-607-82.pdf
 - Potterton Suprima 30-60 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-suprima-30-60-installation-servicing-instructions-manual.pdf
-- Potterton Titanium 24 Combi ErP | GC 47-393-50 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
-- Potterton Titanium 28 Combi ErP | GC 47-393-51 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
-- Potterton Titanium 33 Combi ErP | GC 47-393-52 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
-- Potterton Titanium 40 Combi ErP | GC 47-393-53 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
-- Potterton Ultra 12 Heat | GC 41-592-56 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
-- Potterton Ultra 15 Heat | GC 41-592-57 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
-- Potterton Ultra 18 Heat | GC 41-592-58 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
-- Potterton Ultra 21 Heat | GC 41-592-59 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
-- Potterton Ultra 24 Heat | GC 41-592-60 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
+- Potterton Titanium 24 Combi ErP | GC 47-393-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
+- Potterton Titanium 28 Combi ErP | GC 47-393-51 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
+- Potterton Titanium 33 Combi ErP | GC 47-393-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
+- Potterton Titanium 40 Combi ErP | GC 47-393-53 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Titanium-Combi-installation-and-servicing-manual.pdf
+- Potterton Ultra 12 Heat | GC 41-592-56 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
+- Potterton Ultra 15 Heat | GC 41-592-57 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
+- Potterton Ultra 18 Heat | GC 41-592-58 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
+- Potterton Ultra 21 Heat | GC 41-592-59 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
+- Potterton Ultra 24 Heat | GC 41-592-60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_Heat_compressed.pdf
 - Potterton Ultra 12 System | GC 41-592-71 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_System_compressed.pdf
 - Potterton Ultra 15 System | GC 41-592-72 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_System_compressed.pdf
 - Potterton Ultra 18 System | GC 41-592-73 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_System_compressed.pdf
 - Potterton Ultra 24 System | GC 41-592-74 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_System_compressed.pdf
 - Potterton Ultra 28 System | GC 41-592-75 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Potterton_Ultra_System_compressed.pdf
 - Potterton Ultra 30 | GC 41-494-78 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
+- Potterton Ultra DV 30 | GC 41-494-73 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
+- Potterton Ultra DV 40 | GC 41-494-74 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
+- Potterton Ultra DV 50 | GC 41-494-75 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
+- Potterton Ultra DV 60 | GC 41-494-76 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
+- Potterton Ultra DV 80 | GC 41-494-77 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
 - Potterton Ultra 40 | GC 41-494-79 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
 - Potterton Ultra 50 | GC 41-494-80 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
 - Potterton Ultra 60 | GC 41-494-81 | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-ultra-30-40-50-60-80-installation-servicing-instructions-manual.pdf
@@ -7311,6 +7312,9 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton International Heating Kingfisher 2 cf40, GC 41-607-07, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-kingfisher-2-CF40-CF50-CF60-installation-servicing-manual.pdf
 - Potterton International Heating Kingfisher 2 cf50, GC 41-607-08, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-kingfisher-2-CF40-CF50-CF60-installation-servicing-manual.pdf
 - Potterton International Heating Kingfisher 2 cf60, GC 41-607-09, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-kingfisher-2-CF40-CF50-CF60-installation-servicing-manual.pdf
+- Potterton Kingfisher 2 CF40 (Sealed System) | GC 41-607-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-kingfisher-2-CF40-CF50-CF60-installation-servicing-manual.pdf
+- Potterton Kingfisher 2 CF50 (Sealed System) | GC 41-607-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-kingfisher-2-CF40-CF50-CF60-installation-servicing-manual.pdf
+- Potterton Kingfisher 2 CF60 (Sealed System) | GC 41-607-36 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-kingfisher-2-CF40-CF50-CF60-installation-servicing-manual.pdf
 - Potterton Myson Flamingo 2 rs20/30, GC 41-605-15, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/potterton/POTTERTON-Flamingo2-RSCF20-30.pdf
 - Potterton Myson Flamingo rs35/50, GC 41-605-58, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-flamingo-RS-20-35-installation-manual.pdf
 - Potterton Myson Flamingo rs40, GC 41-601-25, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-FLAMINGO-RS40-RS50.pdf
@@ -7319,26 +7323,24 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton Myson Heating Marathon 60c, GC 41-789-88, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-marathon-60-70-80-100-B-ISIM.pdf
 - Potterton Myson Heating Marathon 70c, GC 41-789-89, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-marathon-60-70-80-100-B-ISIM.pdf
 - Potterton Myson Heating Marathon 80c, GC 41-789-90, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-marathon-60-70-80-100-B-ISIM.pdf
-- Potterton Myson Heating Olympic 20/35cf, GC 41-789-42, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/myson/Myson-Olympic20-50B.pdf
-- Potterton Myson Heating Olympic 38/50cf, GC 41-789-43, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/myson/Myson-Olympic20-50B.pdf
+- Potterton Myson Heating Olympic 20/35cf, GC 41-789-42, Natural Gas | NG | no manual online yet
+- Potterton Myson Heating Olympic 38/50cf, GC 41-789-43, Natural Gas | NG | no manual online yet
 - Potterton Promax 24 Store ErP 115i Cylinder Assembly, GC 41-592-48, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-24-Store-ErP-Cylinder-Assembly-90i-115i-150i-ISIM.pdf
 - Potterton Promax 24 Store ErP 150i Cylinder Assembly, GC 41-592-49, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-24-Store-ErP-Cylinder-Assembly-90i-115i-150i-ISIM.pdf
 - Potterton Promax 24 Store ErP 90i Cylinder Assembly, GC 41-592-47, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-24-Store-ErP-Cylinder-Assembly-90i-115i-150i-ISIM.pdf
 - Potterton Promax Combi 24 HE Plus A, GC 47-393-21, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus-A-24-28-33-ISIM.pdf
-- Potterton Promax Combi 24 HE Plus LPG, GC 47-393-24, LPG | LPG | https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-24-HE-Plus-ISIM.pdf
+- Potterton Promax Combi 24 HE Plus LPG, GC 47-393-24, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-combi-24-he-plus-lpg-installation-and-service-manual.pdf
 - Potterton Promax Combi 28 HE Plus A, GC 47-393-22, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus-A-24-28-33-ISIM.pdf
 - Potterton Promax Combi 33 HE Plus A, GC 47-393-23, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-Combi-HE-Plus-A-24-28-33-ISIM.pdf
-- Potterton Promax System 12 HE Plus A, GC 41-591-99, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Promax-System-HE-Plus-A-12-15-18-24-32-ISIM.pdf
-- Potterton Promax System 15 HE Plus A, GC 41-592-01, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Promax-System-HE-Plus-A-12-15-18-24-32-ISIM.pdf
-- Potterton Promax System 18 HE Plus A, GC 41-592-02, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Promax-System-HE-Plus-A-12-15-18-24-32-ISIM.pdf
-- Potterton Promax System 24 HE Plus A, GC 41-592-03, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Promax-System-HE-Plus-A-12-15-18-24-32-ISIM.pdf
+- Potterton Promax System 12 HE Plus A, GC 41-591-99, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-system-he-plus-a-12-15-18-24-32-installation-and-service-manual.pdf
+- Potterton Promax System 15 HE Plus A, GC 41-592-01, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-system-he-plus-a-12-15-18-24-32-installation-and-service-manual.pdf
+- Potterton Promax System 18 HE Plus A, GC 41-592-02, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-system-he-plus-a-12-15-18-24-32-installation-and-service-manual.pdf
+- Potterton Promax System 24 HE Plus A, GC 41-592-03, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-system-he-plus-a-12-15-18-24-32-installation-and-service-manual.pdf
 - Potterton Promax System 24 HE Plus LPG, GC 41-592-11, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Promax-System-24-HE-Plus-ISIM.pdf
-- Potterton Promax System 32 HE Plus A, GC 41-592-04, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Promax-System-HE-Plus-A-12-15-18-24-32-ISIM.pdf
+- Potterton Promax System 32 HE Plus A, GC 41-592-04, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-promax-system-he-plus-a-12-15-18-24-32-installation-and-service-manual.pdf
 - Potterton Paramount 40 Natural Gas, PCDB 009984, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/Potterton-Paramount-40-60-Install.pdf
 - Potterton Paramount 60 Natural Gas, PCDB 009983, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/potterton/Potterton-Paramount-40-60-Install.pdf
 - Potterton ASSURE 12 SYSTEM, GC 41-594-12, Natural Gas | NG | no manual online yet
-- Potterton Assure 15 System, GC 41-592-54, Natural Gas | NG | no manual online yet
-- Potterton Assure 18 System, GC 41-592-55, Natural Gas | NG | no manual online yet
 - Potterton ASSURE 18 SYSTEM LPG, GC 41-592-96, LPG | LPG | no manual online yet
 - Potterton ASSURE 24 SYSTEM, GC 41-594-13, Natural Gas | NG | no manual online yet
 - Potterton ASSURE 24 SYSTEM LPG, GC 41-594-16, LPG | LPG | no manual online yet
@@ -7377,8 +7379,8 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton International Heating Netaheat Electronic 10/16, GC 41-601-67, Natural Gas | NG | no manual online yet
 - Potterton International Heating Netaheat Electronic 16/22e, GC 41-601-63, Natural Gas | NG | no manual online yet
 - Potterton International Heating Netaheat Electronic 6/10, GC 41-601-68, Natural Gas | NG | no manual online yet
-- Potterton International Heating Netaheat mk2f10-16bf, GC 41-601-34, Natural Gas | NG | no manual online yet
-- Potterton International Heating Netaheat mk2f16-22bf, GC 41-601-35, Natural Gas | NG | no manual online yet
+- Potterton International Heating Netaheat mk2f10-16bf, GC 41-601-34, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-netaheat-mk-ii-installation-servicing-instructions-manual.pdf
+- Potterton International Heating Netaheat mk2f16-22bf, GC 41-601-35, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-netaheat-mk-ii-installation-servicing-instructions-manual.pdf
 - Potterton International Heating Rs70/21 rs70/21, GC 41-595-01, Natural Gas | NG | no manual online yet
 - Potterton International Heating Rs90/26 rs90/26, GC 41-595-32, Natural Gas | NG | no manual online yet
 - Potterton International Heating Tattler rs46, GC 41-601-09, Natural Gas | NG | no manual online yet
@@ -7387,7 +7389,7 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton Myson C80 c80/23, GC 41-595-05, Natural Gas | NG | no manual online yet
 - Potterton Myson C95 c95/28, GC 41-595-67, Natural Gas | NG | no manual online yet
 - Potterton Myson Fireside 52, GC 44-590-06, Natural Gas | NG | no manual online yet
-- Potterton Myson Flamingo 2 cf20/30, GC 41-605-16, Natural Gas | NG | no manual online yet
+- Potterton Myson Flamingo 2 cf20/30, GC 41-605-16, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Flamingo2-RSCF20-30.pdf
 - Potterton Myson Flamingo 2 cf50, GC 41-605-14, Natural Gas | NG | no manual online yet
 - Potterton Myson Flamingo 2 rs40, GC 41-605-12, Natural Gas | NG | no manual online yet
 - Potterton Myson Flamingo 2 rs50, GC 41-605-13, Natural Gas | NG | no manual online yet
@@ -7453,37 +7455,36 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton Promax 32 System ErP, GC 41-592-46, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-Promax_System_installation_and_servicing_manual1.pdf
 - Potterton Promax SL 30 Heat ErP, GC 41-592-38, Natural Gas | NG | no manual online yet
 - Potterton Suprima 120L, GC 41-590-49, Natural Gas | NG | no manual online yet
-- Potterton Titanium 12 Heat, GC 41-592-61, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-Heat-12-15-18-24-30-ISIM.pdf
-- Potterton Titanium 15 Heat, GC 41-592-62, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-Heat-12-15-18-24-30-ISIM.pdf
-- Potterton Titanium 18 Heat, GC 41-592-63, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-Heat-12-15-18-24-30-ISIM.pdf
-- Potterton Titanium 24, GC 47-393-39, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
-- Potterton Titanium 24 Heat, GC 41-592-64, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-Heat-12-15-18-24-30-ISIM.pdf
-- Potterton Titanium 28, GC 47-393-40, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
-- Potterton Titanium 30 Heat, GC 41-592-65, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-Heat-12-15-18-24-30-ISIM.pdf
-- Potterton Titanium 33, GC 47-393-41, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
-- Potterton Titanium 40, GC 47-393-42, Natural Gas | NG | https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
+- Potterton Titanium 12 Heat, GC 41-592-61, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-titanium-heat-12-15-18-24-30-installation-and-service-manual.pdf
+- Potterton Titanium 15 Heat, GC 41-592-62, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-titanium-heat-12-15-18-24-30-installation-and-service-manual.pdf
+- Potterton Titanium 18 Heat, GC 41-592-63, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-titanium-heat-12-15-18-24-30-installation-and-service-manual.pdf
+- Potterton Titanium 24, GC 47-393-39, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
+- Potterton Titanium 24 Heat, GC 41-592-64, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-titanium-heat-12-15-18-24-30-installation-and-service-manual.pdf
+- Potterton Titanium 28, GC 47-393-40, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
+- Potterton Titanium 30 Heat, GC 41-592-65, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-titanium-heat-12-15-18-24-30-installation-and-service-manual.pdf
+- Potterton Titanium 33, GC 47-393-41, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
+- Potterton Titanium 40, GC 47-393-42, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Titanium-24-28-33-40-ISIM.pdf
 - Potterton International Heating BOA 148, PCDB 000711, Oil | Oil | no manual online yet
 - Potterton International Heating BOA 68, PCDB 000710, Oil | Oil | no manual online yet
 - Potterton International Heating Kingfisher 2 cf220, PCDB 000642, Natural Gas | NG | no manual online yet
 - Potterton International Heating KOA 60/18 SN, PCDB 000714, Oil | Oil | no manual online yet
 - Potterton International Heating KOA 75/22 SN, PCDB 000715, Oil | Oil | no manual online yet
 - Potterton International Heating KOA 90/26 SN, PCDB 000716, Oil | Oil | no manual online yet
-- Potterton Kingfisher MF RSL50, PCDB 008566, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/POTTERTON-Kingfishe-MF-RSL.pdf
 - Potterton Myson British Gas 30F2, PCDB 001973, Natural Gas | NG | no manual online yet
 - Potterton Myson British Gas 40F2, PCDB 001974, Natural Gas | NG | no manual online yet
 - Potterton Myson British Gas 50F2, PCDB 001975, Natural Gas | NG | no manual online yet
 - Potterton Myson British Gas 60F2, PCDB 001976, Natural Gas | NG | no manual online yet
 - Potterton Myson British Gas 80F2, PCDB 001977, Natural Gas | NG | no manual online yet
 - Potterton Myson Combi 100, PCDB 001949, Natural Gas | NG | no manual online yet
-- Potterton Myson Envoy 30 System, PCDB 002062, Natural Gas | NG | no manual online yet
-- Potterton Myson Envoy 40 System, PCDB 002063, Natural Gas | NG | no manual online yet
-- Potterton Myson Envoy 50 System, PCDB 002064, Natural Gas | NG | no manual online yet
-- Potterton Myson Envoy 60 System, PCDB 002065, Natural Gas | NG | no manual online yet
-- Potterton Myson Envoy 80 Flowsure, PCDB 002067, Natural Gas | NG | no manual online yet
-- Potterton Myson Envoy 80 Flowsure plus, PCDB 002068, Natural Gas | NG | no manual online yet
-- Potterton Myson Envoy 80 System, PCDB 002066, Natural Gas | NG | no manual online yet
-- Potterton Myson Housewarmer 45, PCDB 001996, Natural Gas | NG | no manual online yet
-- Potterton Myson Housewarmer 55, PCDB 001997, Natural Gas | NG | no manual online yet
+- Potterton Myson Envoy 30 System, PCDB 002062, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-system-installation-servicing-instructions-manual.pdf
+- Potterton Myson Envoy 40 System, PCDB 002063, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-system-installation-servicing-instructions-manual.pdf
+- Potterton Myson Envoy 50 System, PCDB 002064, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-system-installation-servicing-instructions-manual.pdf
+- Potterton Myson Envoy 60 System, PCDB 002065, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-system-installation-servicing-instructions-manual.pdf
+- Potterton Myson Envoy 80 Flowsure, PCDB 002067, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-flowsure-installation-servicing-instructions-manual.pdf
+- Potterton Myson Envoy 80 Flowsure plus, PCDB 002068, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-flowsure-installation-servicing-instructions-manual.pdf
+- Potterton Myson Envoy 80 System, PCDB 002066, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-envoy-system-installation-servicing-instructions-manual.pdf
+- Potterton Myson Housewarmer 45, PCDB 001996, Natural Gas | GC 44-590-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Housewarmer-45-55-installation-servicing-manual.pdf
+- Potterton Myson Housewarmer 55, PCDB 001997, Natural Gas | GC 44-590-19 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-Housewarmer-45-55-installation-servicing-manual.pdf
 - Potterton Myson Puma 100 Security, PCDB 002050, Natural Gas | NG | no manual online yet
 - Potterton Myson Puma 100e Security, PCDB 002051, Natural Gas | NG | no manual online yet
 - Potterton Myson Puma 100ec, PCDB 002052, Natural Gas | NG | no manual online yet
