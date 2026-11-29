@@ -1115,14 +1115,14 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Bermuda C5W (Mahogany) - Renewal | GC 37-075-09A | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bermuda-fires-pw5-delux-C5-and-C5W-installation-servicing-instructions-manual.pdf
 - Baxi Bermuda PW5 DeLuxe - Renewal | GC 37-075-10A | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bermuda-fires-pw5-delux-C5-and-C5W-installation-servicing-instructions-manual.pdf
 - Baxi Bermuda C5W (Mahogany) [LPG] | GC 37-075-17 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bermuda-fires-pw5-delux-C5-and-C5W-installation-servicing-instructions-manual.pdf
-- Baxi Bermuda Inset 3 KS Super | GC 37-075-54 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda Inset 3 FS Super | GC 37-075-55 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda Inset 3 BS Super | GC 37-075-56 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda Inset 3 TS Super | GC 37-075-57 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda Inset 3 BB Super | GC 37-075-62 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda Inset 3 CB Super | GC 37-075-63 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda Inset 3 SC Super | GC 37-075-64 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda Inset 3 BC Super | GC 37-075-65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
+- Baxi Bermuda Inset 3 KS Super | GC 37-075-54 | NG | no manual online yet
+- Baxi Bermuda Inset 3 FS Super | GC 37-075-55 | NG | no manual online yet
+- Baxi Bermuda Inset 3 BS Super | GC 37-075-56 | NG | no manual online yet
+- Baxi Bermuda Inset 3 TS Super | GC 37-075-57 | NG | no manual online yet
+- Baxi Bermuda Inset 3 BB Super | GC 37-075-62 | NG | no manual online yet
+- Baxi Bermuda Inset 3 CB Super | GC 37-075-63 | NG | no manual online yet
+- Baxi Bermuda Inset 3 SC Super | GC 37-075-64 | NG | no manual online yet
+- Baxi Bermuda Inset 3 BC Super | GC 37-075-65 | NG | no manual online yet
 - Baxi Bermuda PW3 Fire | GC 37-077-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-C3-C3W-PW3-Deluxe-Renewal-Installation-Servicing-Instructions-Manual.pdf
 - Baxi Bermuda C3 Fire | GC 37-077-10 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-C3-C3W-PW3-Deluxe-Renewal-Installation-Servicing-Instructions-Manual.pdf
 - Baxi Bermuda VP Fire Front | GC 37-077-17 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-BAX086.pdf
@@ -1130,7 +1130,7 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Bermuda C3W | GC 37-077-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-C3-C3W-PW3-Deluxe-Renewal-Installation-Servicing-Instructions-Manual.pdf
 - Baxi PW3 DeLuxe | GC 37-077-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-552BBU.pdf
 - Baxi Bermuda GF3 Super | GC 37-077-59 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda SL3 | GC 37-077-60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-553.pdf
+- Baxi Bermuda SL3 | GC 37-077-60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-bermuda-sl3-fireside-unit-ISIM.pdf
 - Baxi Bermuda LFE5 Super | GC 37-077-61 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
 - Baxi Bermuda VP 3 | GC 37-077-62 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-bermuda-SP3-VP3-Renewal-ISIM.pdf
 - Baxi Bermuda SP 3 | GC 37-077-63 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-bermuda-SP3-VP3-Renewal-ISIM.pdf
@@ -1196,17 +1196,17 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Megaflo System 24 HE A | GC 41-075-57 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-megaflo-system-15-18-24-28-32-he-a-range-ISIM.pdf
 - Baxi Megaflo System 28 HE A | GC 41-075-58 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-megaflo-system-15-18-24-28-32-he-a-range-ISIM.pdf
 - Baxi Megaflo System 32 HE A | GC 41-075-59 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-megaflo-system-15-18-24-28-32-he-a-range-ISIM.pdf
-- Baxi Solo 12 HE A | GC 41-075-65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-12-15-18-24-30-HE-Installation-Servicing-Instructions-Manual.pdf
-- Baxi Solo 15 HE A | GC 41-075-66 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-12-15-18-24-30-HE-Installation-Servicing-Instructions-Manual.pdf
-- Baxi Solo 18 HE A | GC 41-075-67 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-12-15-18-24-30-HE-Installation-Servicing-Instructions-Manual.pdf
-- Baxi Solo 24 HE A | GC 41-075-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-12-15-18-24-30-HE-Installation-Servicing-Instructions-Manual.pdf
-- Baxi Solo 30 HE A | GC 41-075-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-12-15-18-24-30-HE-Installation-Servicing-Instructions-Manual.pdf
-- Baxi Megaflo 2 System 12 Compact GA | GC 41-075-70 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi41-075-70megaflo-ga-installation-instructions-1-26.pdf
-- Baxi Megaflo 2 System 15 Compact GA | GC 41-075-71 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi41-075-70megaflo-ga-installation-instructions-1-26.pdf
-- Baxi Megaflo 2 System 18 Compact GA | GC 41-075-72 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi41-075-70megaflo-ga-installation-instructions-1-26.pdf
-- Baxi Megaflo 2 System 24 Compact GA | GC 41-075-73 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi41-075-70megaflo-ga-installation-instructions-1-26.pdf
-- Baxi Megaflo 2 System 28 Compact GA | GC 41-075-74 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi41-075-70megaflo-ga-installation-instructions-1-26.pdf
-- Baxi Megaflo 2 System 32 Compact GA | GC 41-075-75 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi41-075-70megaflo-ga-installation-instructions-1-26.pdf
+- Baxi Solo 12 HE A | GC 41-075-65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-solo-he-a-installation-service-instructions-manual.pdf
+- Baxi Solo 15 HE A | GC 41-075-66 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-solo-he-a-installation-service-instructions-manual.pdf
+- Baxi Solo 18 HE A | GC 41-075-67 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-solo-he-a-installation-service-instructions-manual.pdf
+- Baxi Solo 24 HE A | GC 41-075-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-solo-he-a-installation-service-instructions-manual.pdf
+- Baxi Solo 30 HE A | GC 41-075-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-solo-he-a-installation-service-instructions-manual.pdf
+- Baxi Megaflo 2 System 12 Compact GA | GC 41-075-70 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-megaflo-2-system-compact-ga-12-32-installation-servicing-instructions-manual.pdf
+- Baxi Megaflo 2 System 15 Compact GA | GC 41-075-71 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-megaflo-2-system-compact-ga-12-32-installation-servicing-instructions-manual.pdf
+- Baxi Megaflo 2 System 18 Compact GA | GC 41-075-72 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-megaflo-2-system-compact-ga-12-32-installation-servicing-instructions-manual.pdf
+- Baxi Megaflo 2 System 24 Compact GA | GC 41-075-73 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-megaflo-2-system-compact-ga-12-32-installation-servicing-instructions-manual.pdf
+- Baxi Megaflo 2 System 28 Compact GA | GC 41-075-74 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-megaflo-2-system-compact-ga-12-32-installation-servicing-instructions-manual.pdf
+- Baxi Megaflo 2 System 32 Compact GA | GC 41-075-75 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-megaflo-2-system-compact-ga-12-32-installation-servicing-instructions-manual.pdf
 - Baxi WM 381 RS | GC 41-077-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-wm-281-381-532-rs-ISIM.pdf
 - Baxi WM 532 RS | GC 41-077-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-wm-281-381-532-rs-ISIM.pdf
 - Baxi WM 281 RS | GC 41-077-07 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-wm-281-381-532-rs-ISIM.pdf
@@ -1242,10 +1242,10 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Solo 2 50PF | GC 41-077-73 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-solo-2-30-40-50-60-70-80-pf-ISIM.pdf
 - Baxi Solo 2 60PF | GC 41-077-74 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-solo-2-30-40-50-60-70-80-pf-ISIM.pdf
 - Baxi Solo 2 80PF | GC 41-077-75 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-solo-2-30-40-50-60-70-80-pf-ISIM.pdf
-- Baxi Solo 2 30RS | GC 41-077-76 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-20-30-40-50-60-4-RS-ISIM.pdf
-- Baxi Solo 2 40RS | GC 41-077-77 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-20-30-40-50-60-4-RS-ISIM.pdf
-- Baxi Solo 2 50RS | GC 41-077-78 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-20-30-40-50-60-4-RS-ISIM.pdf
-- Baxi Solo 2 60RS | GC 41-077-79 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-20-30-40-50-60-4-RS-ISIM.pdf
+- Baxi Solo 2 30RS | GC 41-077-76 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-2-RS-30-40-50-60-RS-ISIM.pdf
+- Baxi Solo 2 40RS | GC 41-077-77 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-2-RS-30-40-50-60-RS-ISIM.pdf
+- Baxi Solo 2 50RS | GC 41-077-78 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-2-RS-30-40-50-60-RS-ISIM.pdf
+- Baxi Solo 2 60RS | GC 41-077-79 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Solo-2-RS-30-40-50-60-RS-ISIM.pdf
 - Baxi Boston 2 40 OF | GC 41-077-80 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/BOSTON-2-OF.pdf
 - Baxi Boston 2 50 OF | GC 41-077-81 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/BOSTON-2-OF.pdf
 - Baxi Boston 2 60 OF | GC 41-077-82 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/BOSTON-2-OF.pdf
@@ -1279,12 +1279,12 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Megaflo 24 System ErP | GC 41-470-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-megaflo-15-18-24-28-32-system-erp-ISIM.pdf
 - Baxi Megaflo 28 System ErP | GC 41-470-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-megaflo-15-18-24-28-32-system-erp-ISIM.pdf
 - Baxi Megaflo 32 System ErP | GC 41-470-22 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-megaflo-15-18-24-28-32-system-erp-ISIM.pdf
-- Baxi EcoBlue 12 System ErP | GC 41-470-23 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
-- Baxi EcoBlue 15 System ErP | GC 41-470-24 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
-- Baxi EcoBlue 18 System ErP | GC 41-470-25 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
-- Baxi EcoBlue 24 System ErP | GC 41-470-26 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
-- Baxi EcoBlue 28 System ErP | GC 41-470-27 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
-- Baxi EcoBlue 32 System ErP | GC 41-470-28 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual-2015.pdf
+- Baxi EcoBlue 12 System ErP | GC 41-470-23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
+- Baxi EcoBlue 15 System ErP | GC 41-470-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
+- Baxi EcoBlue 18 System ErP | GC 41-470-25 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
+- Baxi EcoBlue 24 System ErP | GC 41-470-26 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
+- Baxi EcoBlue 28 System ErP | GC 41-470-27 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual.pdf
+- Baxi EcoBlue 32 System ErP | GC 41-470-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-ecoblue-system-12-15-18-24-28-32-installation-service-instructions-manual-2015.pdf
 - Baxi EcoBlue 12 Heat ErP | GC 41-470-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-12-15-18-21-24-heat-erp-ISIM.pdf
 - Baxi EcoBlue 15 Heat ErP | GC 41-470-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-12-15-18-21-24-heat-erp-ISIM.pdf
 - Baxi EcoBlue 18 Heat ErP | GC 41-470-31 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-12-15-18-21-24-heat-erp-ISIM.pdf
@@ -1298,7 +1298,7 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi MainEco 15 Heat Erp | GC 41-470-40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-MainEco-Heat-Erp-15-18-24-ISIM.pdf
 - Baxi MainEco 18 Heat Erp | GC 41-470-41 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-MainEco-Heat-Erp-15-18-24-ISIM.pdf
 - Baxi MainEco 24 Heat Erp | GC 41-470-42 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-MainEco-Heat-Erp-15-18-24-ISIM.pdf
-- Baxi EcoBlue Advance 21 Heat ErP | GC 41-470-55 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-advance-heat-13-16-19-21-25-30-Erp-ISIM.pdf
+- Baxi EcoBlue Advance 21 Heat ErP | GC 41-470-55 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-advance-heat-13-16-19-21-25-30-Erp-ISIM.pdf
 - Baxi 800 System 2 18kw | GC 41-470-99 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800-system-2-18kw-24kw-30kw-isim.pdf
 - Baxi 600 System 2 15kw | GC 41-884-01 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-b-basic-system-2-600-800-assure-500-isim.pdf
 - Baxi 600 System 2 18kw | GC 41-884-02 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-b-basic-system-2-600-800-assure-500-isim.pdf
@@ -1312,9 +1312,9 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Assure 500 System 2 18kw | GC 41-844-05 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-b-basic-system-2-600-800-assure-500-isim.pdf
 - Baxi Assure 500 System 2 24kw | GC 41-844-06 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-b-basic-system-2-600-800-assure-500-isim.pdf
 - Baxi Bermuda Inset 2 Boiler 50/4 BBU | GC 44-075-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-bermuda-inset-2-boiler-50-4-bbu-ISIM.pdf
-- Baxi Bermuda 50/4 E Inset 2 BBU | GC 44-075-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
-- Baxi Bermuda 51/5 | GC 44-075-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-553.pdf
-- Baxi Bermuda Inset 3 Back Boiler Unit 50/5 | GC 44-075-07 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Bermuda-Inset-3-Super-Installation-Servicing-Manual.pdf
+- Baxi Bermuda 50/4 E Inset 2 BBU | GC 44-075-03 | NG | no manual online yet
+- Baxi Bermuda 51/5 | GC 44-075-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-bermuda-51-5-boiler-ISIM.pdf
+- Baxi Bermuda Inset 3 Back Boiler Unit 50/5 | GC 44-075-07 | NG | no manual online yet
 - Baxi Bermuda Inset 3 50/6 | GC 44-075-08 | NG | no manual online yet
 - Baxi Bermuda HE 15 | GC 44-075-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/bbu-he-installation-instructions.pdf
 - Baxi Bermuda 675PW | GC 44-077-43 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-BAX309.pdf
@@ -1341,18 +1341,18 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi 80e Combi | GC 47-075-06 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-combi-80e-105e-installation-and-servicing-instructions-manual.pdf
 - Baxi Combi 80 Maxflue | GC 47-075-07 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Combi80Maxflue.pdf
 - Baxi 105e Combi | GC 47-075-08 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-combi-80e-105e-installation-and-servicing-instructions-manual.pdf
-- Baxi Instant 105e | GC 47-075-09 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-instant-80-105-he-ISIM.pdf
+- Baxi Instant 105e | GC 47-075-09 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-instant-80e-105e-ISIM.pdf
 - Baxi Maxflow Combi FS | GC 47-075-10 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Maxiflow-Combi-FS.pdf
-- Baxi Instant 80e | GC 47-075-13 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-instant-80-105-he-ISIM.pdf
+- Baxi Instant 80e | GC 47-075-13 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-instant-80e-105e-ISIM.pdf
 - Baxi Combi 133 HE Plus | GC 47-075-14 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/BAX195.pdf
 - Baxi Combi 100 HE Plus | GC 47-075-15 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/BAX195.pdf
 - Baxi Combi 80 HE Plus | GC 47-075-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/BAX195.pdf
 - Baxi Instant 80 HE Combi | GC 47-075-17 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-instant-80-105-he-ISIM.pdf
 - Baxi 105 HE Combi | GC 47-075-18 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-combi-105-he-installation-and-servicing-instructions-manual.pdf
 - Baxi Instant 105 HE Combi | GC 47-075-19 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-instant-80-105-he-ISIM.pdf
-- Baxi Platinum Combi 24 HE | GC 47-075-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Platinum-combi-40.pdf
-- Baxi Platinum Combi 28 HE | GC 47-075-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Platinum-combi-40.pdf
-- Baxi Platinum Combi 33 HE | GC 47-075-22 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Platinum-combi-40.pdf
+- Baxi Platinum Combi 24 HE | GC 47-075-20 | NG | no manual online yet
+- Baxi Platinum Combi 28 HE | GC 47-075-21 | NG | no manual online yet
+- Baxi Platinum Combi 33 HE | GC 47-075-22 | NG | no manual online yet
 - Baxi Duo-tec Combi 24 HE | GC 47-075-23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-duo-tec-combi-he-24-28-33-40-Installation-servicing-instructions-manual-july-2007.pdf
 - Baxi Duo-tec Combi 33 HE | GC 47-075-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-duo-tec-combi-he-24-28-33-40-Installation-servicing-instructions-manual-july-2007.pdf
 - Baxi Duo-tec Combi 28 HE | GC 47-075-25 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-duo-tec-combi-he-24-28-33-40-Installation-servicing-instructions-manual-july-2007.pdf
@@ -1415,7 +1415,7 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi EcoBlue Advance 24 Combi ErPD | GC 47-077-14 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-advance-combi-24-28-33-40-ISIM.pdf
 - Baxi EcoBlue Advance 28 Combi ErPD | GC 47-077-15 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-advance-combi-24-28-33-40-ISIM.pdf
 - Baxi EcoBlue Advance 33 Combi ErPD | GC 47-077-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-advance-combi-24-28-33-40-ISIM.pdf
-- Baxi EcoBlue Advance 24 Combi ErPD | GC 47-077-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-advance-combi-24-28-33-40-ISIM.pdf
+- Baxi EcoBlue Advance 40 Combi ErPD | GC 47-077-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-ecoblue-advance-combi-24-28-33-40-ISIM.pdf
 - Baxi Combi 224 | GC 47-077-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-224-228-424-428-ISIM.pdf
 - Baxi Combi 228 | GC 47-077-22 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-224-228-424-428-ISIM.pdf
 - Baxi Combi 424 | GC 47-077-23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-combi-224-228-424-428-ISIM.pdf
@@ -1429,9 +1429,9 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Fault codes Error 168 | https://cdn.boilermanuals.com/baxi/baxi-Error-168.pdf
 - Baxi Fault codes GA Range | Fault Finding: https://cdn.boilermanuals.com/baxi/baxi-GA-Range.pdf
 - Baxi Fault codes HE-A Range | Fault Finding: https://cdn.boilermanuals.com/baxi/baxi-HE-A-Range-3.pdf
-- Baxi Assure Combi 25 | GC 47-077-42 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
-- Baxi Assure Combi 30 | GC 47-077-43 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
-- Baxi Assure Combi 36 | GC 47-077-44 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
+- Baxi Assure Combi 25 | GC 47-077-42 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
+- Baxi Assure Combi 30 | GC 47-077-43 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
+- Baxi Assure Combi 36 | GC 47-077-44 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
 - Baxi Assure Combi 25 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
 - Baxi Assure Combi 30 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
 - Baxi Assure Combi 36 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-assure-combi-25-30-36-installation-servicing-instructions-manual.pdf
@@ -1439,10 +1439,10 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Avanta plus combi | Installation: https://cdn.boilermanuals.com/baxi/baxi-Baxi_Avanta_Installer_Range_Guide.pdf
 - Baxi Avanta plus system | Installation: https://cdn.boilermanuals.com/baxi/baxi-Baxi_Avanta_Installer_Range_Guide.pdf
 - Baxi Avanta Heat | Installation: https://cdn.boilermanuals.com/baxi/baxi-Baxi_Avanta_Installer_Range_Guide.pdf
-- Baxi BBU 45/4 | GC 44-047-06 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bbu-45-4c11.56mb.pdf
-- Baxi BBU 54/4 | GC 44-047-05 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bbu-54-4-c11.56mb.pdf
-- Baxi 124 Combi | GC 47-077-25 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_100_Combi_Installation_and_Service_Manual.pdf
-- Baxi 128 Combi | GC 47-077-26 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_100_Combi_Installation_and_Service_Manual.pdf
+- Baxi BBU 45/4 | GC 44-047-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bbu-45-4c11.56mb.pdf
+- Baxi BBU 54/4 | GC 44-047-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bbu-54-4-c11.56mb.pdf
+- Baxi 124 Combi | GC 47-077-25 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_100_Combi_Installation_and_Service_Manual.pdf
+- Baxi 128 Combi | GC 47-077-26 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_100_Combi_Installation_and_Service_Manual.pdf
 - Baxi 224 Combi 2 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-200-combi-2-installation-manual.pdf
 - Baxi 228 Combi 2 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-200-combi-2-installation-manual.pdf
 - Baxi 224 Combi 2 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-200-combi-2-installation-manual.pdf
@@ -1453,37 +1453,37 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi 424-2.1 Combi 2.1 | GC 47-077-74 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi400-comni-2-1.pdf
 - Baxi 430-2.1 Combi 2.1 | GC 47-077-75 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi400-comni-2-1.pdf
 - Baxi 436-2.1 Combi 2.1 | GC 47-077-76 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi400-comni-2-1.pdf
-- Baxi 624 Combi | GC 47-077-28 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_600_combi_installation_and_service_manual.pdf
-- Baxi 630 Combi | GC 47-077-29 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_600_combi_installation_and_service_manual.pdf
-- Baxi 636 Combi | GC 47-077-30 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-636-combi-636-combi-lpg-installation-servicing-instructions-manual.pdf
+- Baxi 624 Combi | GC 47-077-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_600_combi_installation_and_service_manual.pdf
+- Baxi 630 Combi | GC 47-077-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_600_combi_installation_and_service_manual.pdf
+- Baxi 636 Combi | GC 47-077-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-636-combi-636-combi-lpg-installation-servicing-instructions-manual.pdf
 - Baxi 636 Combi LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-636-combi-636-combi-lpg-installation-servicing-instructions-manual.pdf
-- Baxi 624 Combi 2 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_Combi_2_install.pdf
-- Baxi 630 Combi 2 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_Combi_2_install.pdf
-- Baxi 636 Combi 2 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_Combi_2_install.pdf
-- Baxi 824 Combi 2 | GC 47-077-63 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800-combi-2-install.pdf
-- Baxi 830 Combi 2 | GC 47-077-64 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800-combi-2-install.pdf
-- Baxi 836 Combi 2 | GC 47-077-65 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800-combi-2-install.pdf
-- Baxi Bermuda 552 | GC 44-077-50 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-552BBU.pdf
-- Baxi Bermuda 552 | GC 44-077-50 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-552BBU.pdf
+- Baxi 624 Combi 2 | GC 47-077-55 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_Combi_2_install.pdf
+- Baxi 630 Combi 2 | GC 47-077-56 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_Combi_2_install.pdf
+- Baxi 636 Combi 2 | GC 47-077-57 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_Combi_2_install.pdf
+- Baxi 824 Combi 2 | GC 47-077-63 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800-combi-2-install.pdf
+- Baxi 830 Combi 2 | GC 47-077-64 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800-combi-2-install.pdf
+- Baxi 836 Combi 2 | GC 47-077-65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800-combi-2-install.pdf
+- Baxi Bermuda 552 | GC 44-077-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-552BBU.pdf
+- Baxi Bermuda 552 | GC 44-077-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-552BBU.pdf
 - Baxi Bermuda 553 Propane | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Bermuda-553.pdf
 - Baxi Duo-tec 28 LPG Combi | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Duo-tec-Combi-ErP-Installation-and-Servicing-Manual.pdf
-- Baxi 412 Heat Erp | GC 41-470-50 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
-- Baxi 415 Heat Erp | GC 41-470-51 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
-- Baxi 418 Heat Erp | GC 41-470-52 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
-- Baxi 424 Heat Erp | GC 41-470-53 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
-- Baxi 430 Heat Erp | GC 41-470-54 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
-- Baxi Heat 613 | GC 41-470-66 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
-- Baxi Heat 616 | GC 41-470-67 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
-- Baxi Heat 619 | GC 41-470-68 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
-- Baxi Heat 625 | GC 41-470-69 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
-- Baxi Heat 630 | GC 41-470-70 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
-- Baxi Heat 816 | GC 41-470-77 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_800_Heat.pdf
-- Baxi Heat 825 | GC 41-470-78 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_800_Heat.pdf
-- Baxi Heat 830 | GC 41-470-79 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_800_Heat.pdf
+- Baxi 412 Heat Erp | GC 41-470-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
+- Baxi 415 Heat Erp | GC 41-470-51 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
+- Baxi 418 Heat Erp | GC 41-470-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
+- Baxi 424 Heat Erp | GC 41-470-53 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
+- Baxi 430 Heat Erp | GC 41-470-54 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_400_Heat.pdf
+- Baxi Heat 613 | GC 41-470-66 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
+- Baxi Heat 616 | GC 41-470-67 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
+- Baxi Heat 619 | GC 41-470-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
+- Baxi Heat 625 | GC 41-470-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
+- Baxi Heat 630 | GC 41-470-70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_HE-600.pdf
+- Baxi Heat 816 | GC 41-470-77 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_800_Heat.pdf
+- Baxi Heat 825 | GC 41-470-78 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_800_Heat.pdf
+- Baxi Heat 830 | GC 41-470-79 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_800_Heat.pdf
 - Baxi Luna 310 Fi | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-bax-310fi.pdf
 - Baxi Luna 3 Comfort troubleshooting guide | Fault Finding: https://cdn.boilermanuals.com/baxi/baxi-Luna3TS-1.pdf
 - Baxi Platinum + 40 Combi | GC 47-077-41 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Platinum-combi-40.pdf
-- Baxi Platinum + 32 System | GC 41-470-95 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-platinum-sys-30.pdf
+- Baxi Platinum + 32 System | GC 41-470-95 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-platinum-sys-30.pdf
 - Baxi Powermax 135 | GC 41-389-01 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Range-Powermax-135-All.pdf
 - Baxi Powermax 135C | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Range-Powermax-135-All.pdf
 - Baxi Powermax 135P | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Range-Powermax-135-All.pdf
@@ -1496,16 +1496,16 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi Powermax SS140CP | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Range-Powermax-140-155x-All-current.pdf
 - Baxi Powermax SS155xP | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Range-Powermax-140-155x-All-current.pdf
 - Baxi Powermax SS155xCP | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Range-Powermax-140-155x-All-current.pdf
-- Baxi Solo 12 HE A | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-solo-he-a-installation-service-instructions-manual.pdf
-- Baxi System 615 | GC 41-470-56 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
-- Baxi System 618 | GC 41-470-57 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
-- Baxi System 624 | GC 41-470-59 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
+- Baxi Solo 12 HE A | GC 41-075-65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-solo-he-a-installation-service-instructions-manual.pdf
+- Baxi System 615 | GC 41-470-56 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
+- Baxi System 618 | GC 41-470-57 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
+- Baxi System 624 | GC 41-470-59 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
 - Baxi System 624 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
 - Baxi 615 System 2 | GC 47-077-55 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_System_2_install.pdf
 - Baxi 618 System 2 | GC 47-077-56 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_System_2_install.pdf
 - Baxi 624 System 2 | GC 47-077-57 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-Baxi_600_System_2_install.pdf
-- Baxi System 818 | GC 41-470-73 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800_System.pdf
-- Baxi System 824 | GC 41-470-74 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800_System.pdf
+- Baxi System 818 | GC 41-470-73 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800_System.pdf
+- Baxi System 824 | GC 41-470-74 | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-800_System.pdf
 - Baxi 624 COMBI LPG 24, GC 47-077-33, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-636-combi-636-combi-lpg-installation-servicing-instructions-manual.pdf
 - Baxi 630 COMBI LPG 30, GC 47-077-32, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-636-combi-636-combi-lpg-installation-servicing-instructions-manual.pdf
 - Baxi 636 COMBI LPG, GC 47-077-31, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-636-combi-636-combi-lpg-installation-servicing-instructions-manual.pdf
@@ -1546,20 +1546,20 @@ Brand page: https://boilermanuals.com/brands/baxi.html
 - Baxi 818 System | GC 41-470-73 | no manual online yet
 - Baxi 824 System | GC 41-470-74 | no manual online yet
 - Baxi 100 HE, GC 47-590-62, Natural Gas | NG | no manual online yet
-- Baxi 424 COMBI 2, GC 47-077-51, Natural Gas | NG | no manual online yet
-- Baxi 430 COMBI 2, GC 47-077-52, Natural Gas | NG | no manual online yet
-- Baxi 624 SYSTEM 24 LPG, GC 41-470-64, LPG | LPG | no manual online yet
+- Baxi 424 COMBI 2, GC 47-077-51, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-400-combi-2-installation-manual.pdf
+- Baxi 430 COMBI 2, GC 47-077-52, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-400-combi-2-installation-manual.pdf
+- Baxi 624 SYSTEM 24 LPG, GC 41-470-64, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/baxi/baxi-baxi_SY-600.pdf
 - Baxi ASSURE 12 SYSTEM, GC 41-470-85, Natural Gas | NG | no manual online yet
-- Baxi ASSURE 13 HEAT, GC 41-470-80, Natural Gas | NG | https://cdn.boilermanuals.com/baxi/Baxi-ASSURE-HEAT-13-16-19-25-30-ISIM.pdf
+- Baxi ASSURE 13 HEAT, GC 41-470-80, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/baxi/baxi-assure-heat-13-16-19-25-30-installation-and-service-manual.pdf
 - Baxi ASSURE 15 SYSTEM, GC 41-470-86, Natural Gas | NG | no manual online yet
-- Baxi ASSURE 16 HEAT, GC 41-470-81, Natural Gas | NG | https://cdn.boilermanuals.com/baxi/Baxi-ASSURE-HEAT-13-16-19-25-30-ISIM.pdf
+- Baxi ASSURE 16 HEAT, GC 41-470-81, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/baxi/baxi-assure-heat-13-16-19-25-30-installation-and-service-manual.pdf
 - Baxi ASSURE 18 SYSTEM, GC 41-479-87, Natural Gas | NG | no manual online yet
 - Baxi ASSURE 18 SYSTEM LPG, GC 41-479-92, LPG | LPG | no manual online yet
-- Baxi ASSURE 19 HEAT, GC 41-470-82, Natural Gas | NG | https://cdn.boilermanuals.com/baxi/Baxi-ASSURE-HEAT-13-16-19-25-30-ISIM.pdf
+- Baxi ASSURE 19 HEAT, GC 41-470-82, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/baxi/baxi-assure-heat-13-16-19-25-30-installation-and-service-manual.pdf
 - Baxi ASSURE 24 SYSTEM, GC 41-470-88, Natural Gas | NG | no manual online yet
 - Baxi ASSURE 24 SYSTEM LPG, GC 41-470-93, LPG | LPG | no manual online yet
-- Baxi ASSURE 25 HEAT, GC 41-470-83, Natural Gas | NG | https://cdn.boilermanuals.com/baxi/Baxi-ASSURE-HEAT-13-16-19-25-30-ISIM.pdf
-- Baxi ASSURE 30 HEAT, GC 41-470-84, Natural Gas | NG | https://cdn.boilermanuals.com/baxi/Baxi-ASSURE-HEAT-13-16-19-25-30-ISIM.pdf
+- Baxi ASSURE 25 HEAT, GC 41-470-83, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/baxi/baxi-assure-heat-13-16-19-25-30-installation-and-service-manual.pdf
+- Baxi ASSURE 30 HEAT, GC 41-470-84, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/baxi/baxi-assure-heat-13-16-19-25-30-installation-and-service-manual.pdf
 - Baxi Avanta 28c Exclusive, GC 47-288-03, Natural Gas | NG | no manual online yet
 - Baxi Avanta 35c Exclusive / Baxi Avanta 39c Exclusive, GC 47-288-05, Natural Gas | NG | no manual online yet
 - Baxi Avanta Plus 24c Combi, GC 47-288-01, Natural Gas | NG | no manual online yet
@@ -4859,11 +4859,11 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Mexico Super CF 3/100P [LPG] | GC 41-349-24 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-60P-3-140P-Instructions-Installation-Service-Manual.pdf
 - Ideal Mexico Super CF 3/125P [LPG] | GC 41-349-25 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-60P-3-140P-Instructions-Installation-Service-Manual.pdf
 - Ideal Mexico Super CF 3/140P [LPG] | GC 41-349-26 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-60P-3-140P-Instructions-Installation-Service-Manual.pdf
-- Ideal Mexico Super RS 3/40 | GC 41-349-27 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-40-to-3-80-Instructions-Installation-Service-Manual.pdf
-- Ideal Mexico Super RS 3/50 | GC 41-349-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-40-to-3-80-Instructions-Installation-Service-Manual.pdf
-- Ideal Mexico Super RS 3/60 | GC 41-349-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-40-to-3-80-Instructions-Installation-Service-Manual.pdf
-- Ideal Mexico Super RS 3/70 | GC 41-349-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-40-to-3-80-Instructions-Installation-Service-Manual.pdf
-- Ideal Mexico Super RS 3/80 | GC 41-349-31 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-CF-3-40-to-3-80-Instructions-Installation-Service-Manual.pdf
+- Ideal Mexico Super RS 3/40 | GC 41-349-27 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mexico-super-rs3-50-installation-servicing-instructions-manual.pdf
+- Ideal Mexico Super RS 3/50 | GC 41-349-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mexico-super-rs3-50-installation-servicing-instructions-manual.pdf
+- Ideal Mexico Super RS 3/60 | GC 41-349-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mexico-super-rs3-50-installation-servicing-instructions-manual.pdf
+- Ideal Mexico Super RS 3/70 | GC 41-349-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mexico-super-rs3-50-installation-servicing-instructions-manual.pdf
+- Ideal Mexico Super RS 3/80 | GC 41-349-31 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mexico-super-rs3-50-installation-servicing-instructions-manual.pdf
 - Ideal Mexico Super RS 3/100 | GC 41-349-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-RS3-100-125-installation-servicing-instructions-manual.pdf
 - Ideal Mexico Super RS 3/125 | GC 41-349-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-RS3-100-125-installation-servicing-instructions-manual.pdf
 - Ideal Mexico Super RS 3/60P [LPG] | GC 41-349-34 | LPG | https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-RS-3-60P-LPG.pdf
@@ -4876,7 +4876,7 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Minimiser SE 70 | GC 41-349-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-minimiser-se-30-40-50-60-70-80-installation-servicing-instructions-manual.pdf
 - Ideal Minimiser SE 80 | GC 41-349-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-minimiser-se-30-40-50-60-70-80-installation-servicing-instructions-manual.pdf
 - Ideal Systemiser SE | GC 41-349-70 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/Ideal-systemiser-se-ISIM.pdf
-- Ideal Classic FF 2 100 | GC 41-349-71 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-NF-30-40-50-60-70-80-ISIM.pdf
+- Ideal Classic FF 2 100 | GC 41-349-71 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-LXFF-230-280-FF-230-2-ISIM.pdf
 - Ideal Mexico Super 40FF | GC 41-349-78 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-mexico-super-40-50-60-70-80-ff-ISIM.pdf
 - Ideal Mexico Super 50FF | GC 41-349-79 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-mexico-super-40-50-60-70-80-ff-ISIM.pdf
 - Ideal Mexico Super 60FF | GC 41-349-80 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-mexico-super-40-50-60-70-80-ff-ISIM.pdf
@@ -4899,12 +4899,12 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Henrad WH LX 60FF | GC 41-349-97 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Henrad-WH-30FF.pdf
 - Ideal Henrad WH LX 70FF | GC 41-349-98 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Henrad-WH-30FF.pdf
 - Ideal Henrad WH LX 80FF | GC 41-349-99 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Henrad-WH-30FF.pdf
-- Ideal Classic FF 230 | GC 41-387-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-NF-30-40-50-60-70-80-ISIM.pdf
-- Ideal Classic FF 240 | GC 41-387-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-NF-30-40-50-60-70-80-ISIM.pdf
-- Ideal Classic FF 250 | GC 41-387-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-NF-30-40-50-60-70-80-ISIM.pdf
-- Ideal Classic FF 260 | GC 41-387-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-NF-30-40-50-60-70-80-ISIM.pdf
-- Ideal Classic FF 270 | GC 41-387-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-NF-30-40-50-60-70-80-ISIM.pdf
-- Ideal Classic FF 280 | GC 41-387-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-NF-30-40-50-60-70-80-ISIM.pdf
+- Ideal Classic FF 230 | GC 41-387-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-LXFF-230-280-FF-230-2-ISIM.pdf
+- Ideal Classic FF 240 | GC 41-387-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-LXFF-230-280-FF-230-2-ISIM.pdf
+- Ideal Classic FF 250 | GC 41-387-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-LXFF-230-280-FF-230-2-ISIM.pdf
+- Ideal Classic FF 260 | GC 41-387-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-LXFF-230-280-FF-230-2-ISIM.pdf
+- Ideal Classic FF 270 | GC 41-387-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-LXFF-230-280-FF-230-2-ISIM.pdf
+- Ideal Classic FF 280 | GC 41-387-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-LXFF-230-280-FF-230-2-ISIM.pdf
 - Ideal Classic FF 250P [LPG] Prefix > TD | GC 41-387-07 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-250P-LPG-Prefix-TD.pdf
 - Ideal Classic FF 260P [LPG] Prefix > TD | GC 41-387-08 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-250P-LPG-Prefix-TD.pdf
 - Ideal Classic FF 275P [LPG] Prefix > TD | GC 41-387-09 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-250P-LPG-Prefix-TD.pdf
@@ -4970,10 +4970,10 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Classic FF 360 | GC 41-391-97 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-classic-ff-330-340-350-360-370-380-3100-installation-servicing-instructions-manual.pdf
 - Ideal Classic FF 370 | GC 41-391-98 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-classic-ff-330-340-350-360-370-380-3100-installation-servicing-instructions-manual.pdf
 - Ideal Classic FF 380 | GC 41-391-99 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-classic-ff-330-340-350-360-370-380-3100-installation-servicing-instructions-manual.pdf
-- Ideal Classic FF 330 Slimline | GC 41-392-02 | NG | https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
-- Ideal Classic FF 340 Slimline | GC 41-392-03 | NG | https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
-- Ideal Classic FF 350 Slimline | GC 41-392-04 | NG | https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
-- Ideal Classic FF 360 Slimline | GC 41-392-05 | NG | https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
+- Ideal Classic FF 330 Slimline | GC 41-392-02 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
+- Ideal Classic FF 340 Slimline | GC 41-392-03 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
+- Ideal Classic FF 350 Slimline | GC 41-392-04 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
+- Ideal Classic FF 360 Slimline | GC 41-392-05 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-330-Slimline.pdf
 - Ideal Classic FF 350P [LPG] | GC 41-392-06 | LPG | https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-350P-LPG.pdf
 - Ideal Classic FF 360P [LPG] | GC 41-392-07 | LPG | https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-350P-LPG.pdf
 - Ideal Classic FF 380P [LPG] | GC 41-392-08 | LPG | https://cdn.boilermanuals.com/ideal/Ideal-Classic-FF-350P-LPG.pdf
@@ -5052,12 +5052,12 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Icos HE 12 | GC 41-397-95 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-icos-he12-he15-he18-he24-ISIM.pdf
 - Ideal Evo H 12 (Original Flue) | GC 41-397-96 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-203323-inst.pdf
 - Ideal Evo H 12 (V3 Flue system) | GC 41-397-96 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-203323-inst.pdf
-- Ideal imax W45 | GC 41-397-97 | NG | no manual online yet
-- Ideal imax W60 | GC 41-397-98 | NG | no manual online yet
-- Ideal imax W80 | GC 41-397-99 | NG | no manual online yet
-- Ideal imax W45P | GC 41-399-01 | LPG | no manual online yet
-- Ideal imax W60P | GC 41-399-02 | LPG | no manual online yet
-- Ideal imax W80P | GC 41-399-03 | LPG | no manual online yet
+- Ideal imax W45 | GC 41-397-97 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
+- Ideal imax W60 | GC 41-397-98 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
+- Ideal imax W80 | GC 41-397-99 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
+- Ideal imax W45P | GC 41-399-01 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
+- Ideal imax W60P | GC 41-399-02 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
+- Ideal imax W80P | GC 41-399-03 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
 - Ideal Icos HE 30 | GC 41-399-10 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-202414-inst.pdf
 - Ideal Icos HE 36 | GC 41-399-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-202414-inst.pdf
 - Ideal E Type RS 50 | GC 41-399-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-E-Type-RS-35-50-60-80-ISIM.pdf
@@ -5144,10 +5144,10 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Elan2 CF 30 (SIT) | GC 41-415-73 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-SIT-GV-4141573.pdf
 - Ideal Elan2 CF 40 (Honeywell) | GC 41-415-74 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-Honeywell-GV-4141573.pdf
 - Ideal Elan2 CF 40 (SIT) | GC 41-415-74 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-SIT-GV-4141573.pdf
-- Ideal Elan2 CF 50 (Honeywell) | GC 41-415-75 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-SIT-GV-4141573.pdf
+- Ideal Elan2 CF 50 (Honeywell) | GC 41-415-75 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-Honeywell-GV-4141573.pdf
 - Ideal Elan2 CF 50 (SIT) | GC 41-415-75 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-SIT-GV-4141573.pdf
-- Ideal Elan2 CF 60 (SIT) | GC 41-415-75 | NG | no manual online yet
-- Ideal Elan2 CF 60 (Honeywell) | GC 41-415-76 | NG | no manual online yet
+- Ideal Elan2 CF 60 (SIT) | GC 41-415-76 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-SIT-GV-4141573.pdf
+- Ideal Elan2 CF 60 (Honeywell) | GC 41-415-76 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-CF-30-Honeywell-GV-4141573.pdf
 - Ideal Elan 2 RS30 | GC 41-415-77 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/IDE374.pdf
 - Ideal Elan 2 RS40 | GC 41-415-78 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/IDE374.pdf
 - Ideal Elan 2 RS50 | GC 41-415-79 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/IDE374.pdf
@@ -5214,7 +5214,7 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Mexico HE15 | GC 41-429-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-mexico.pdf
 - Ideal Turbo 2 24 | GC 41-429-44 | NG | no manual online yet
 - Ideal Mexico Super 2 RS40 | GC 41-429-48 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-2-RS40-RS60-ISIM.pdf
-- Ideal Mexico Super 2 RS50 | GC 41-429-49 | NG | no manual online yet
+- Ideal Mexico Super 2 RS50 | GC 41-429-49 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-2-RS40-RS60-ISIM.pdf
 - Ideal Mexico Super 2 RS60 | GC 41-429-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Mexico-Super-2-RS40-RS60-ISIM.pdf
 - Ideal Elan 2 RS230 | GC 41-429-51 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-RS230-RS240-RS250-RS260-RS275-ISIM.pdf
 - Ideal Elan 2 RS240 | GC 41-429-52 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Elan-2-RS230-RS240-RS250-RS260-RS275-ISIM.pdf
@@ -5259,10 +5259,10 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Logic System 18 | GC 41-750-25 | NG | https://cdn.boilermanuals.com/ideal/Ideal-logic-system-15-18-24-30-ISIM.pdf
 - Ideal Logic System 24 | GC 41-750-26 | NG | https://cdn.boilermanuals.com/ideal/Ideal-logic-system-15-18-24-30-ISIM.pdf
 - Ideal Logic System 30 | GC 41-750-27 | NG | https://cdn.boilermanuals.com/ideal/Ideal-logic-system-15-18-24-30-ISIM.pdf
-- Ideal Logic + System 15 | GC 41-750-29 | NG | https://cdn.boilermanuals.com/ideal/Ideal-logic-system-15-18-24-30-ISIM.pdf
-- Ideal Logic + System 18 | GC 41-750-30 | NG | https://cdn.boilermanuals.com/ideal/Ideal-logic-system-15-18-24-30-ISIM.pdf
-- Ideal Logic + System 24 | GC 41-750-31 | NG | https://cdn.boilermanuals.com/ideal/Ideal-logic-system-15-18-24-30-ISIM.pdf
-- Ideal Logic + System 30 | GC 41-750-32 | NG | https://cdn.boilermanuals.com/ideal/Ideal-logic-system-15-18-24-30-ISIM.pdf
+- Ideal Logic + System 15 | GC 41-750-29 | NG | no manual online yet
+- Ideal Logic + System 18 | GC 41-750-30 | NG | no manual online yet
+- Ideal Logic + System 24 | GC 41-750-31 | NG | no manual online yet
+- Ideal Logic + System 30 | GC 41-750-32 | NG | no manual online yet
 - Ideal Evomax 30 | GC 41-750-33A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/Evomax-Installation-Manual.pdf
 - Ideal Evomax 40 | GC 41-750-34A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/Evomax-Installation-Manual.pdf
 - Ideal Evomax 60 | GC 41-750-35A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/Evomax-Installation-Manual.pdf
@@ -5292,23 +5292,23 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Concord CX 100 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
 - Ideal Concord CX 110 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
 - Ideal Concord CX 120 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
-- Ideal Concord CXA 40/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 50/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 60/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 70/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 80/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 90/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 100/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 110/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
-- Ideal Concord CXA 120/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
+- Ideal Concord CXA 40/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 50/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 60/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 70/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 80/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 90/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 100/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 110/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
+- Ideal Concord CXA 120/H | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40H-50H-60H-70H-80H-90H-100H-110H-120H-ISIM.pdf
 - Ideal Concord CXC 48-116 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXC-48-70-94-116-ISIM.pdf
-- Ideal Concord CXD 40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
-- Ideal Concord CXD 50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
-- Ideal Concord CXD 60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
-- Ideal Concord CXD 70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
-- Ideal Concord CXD 80 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
-- Ideal Concord CXD 90 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
-- Ideal Concord CXD 100 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CX-40-50-60-70-8-90-100-ISIM.pdf
+- Ideal Concord CXD 40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD 50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD 60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD 70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD 80 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD 90 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD 100 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
 - Ideal Elan 2 RS40P [LPG] | LPG | no manual online yet
 - Ideal Elan 2 RS50P [LPG] | LPG | no manual online yet
 - Ideal Elan 2 RS60P [LPG] | LPG | no manual online yet
@@ -5343,50 +5343,50 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal W2000 45 NFP | LPG | no manual online yet
 - Ideal W2000 60 NFP | LPG | no manual online yet
 - Last updated: 20/09/22 | no manual online yet
-- Ideal Atlantic combi C24 | GC 47-349-81 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-atlantic-combi-c24-atlantic-combi-c30-atlantic-combi-c35-installation-servicing-instructions-manual.pdf
-- Ideal Atlantic combi C30 | GC 47-349-82 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-atlantic-combi-c24-atlantic-combi-c30-atlantic-combi-c35-installation-servicing-instructions-manual.pdf
-- Ideal Atlantic combi C35 | GC 47-349-83 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-atlantic-combi-c24-atlantic-combi-c30-atlantic-combi-c35-installation-servicing-instructions-manual.pdf
+- Ideal Atlantic combi C24 | GC 47-349-81 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-atlantic-combi-c24-atlantic-combi-c30-atlantic-combi-c35-installation-servicing-instructions-manual.pdf
+- Ideal Atlantic combi C30 | GC 47-349-82 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-atlantic-combi-c24-atlantic-combi-c30-atlantic-combi-c35-installation-servicing-instructions-manual.pdf
+- Ideal Atlantic combi C35 | GC 47-349-83 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-atlantic-combi-c24-atlantic-combi-c30-atlantic-combi-c35-installation-servicing-instructions-manual.pdf
 - Ideal Boxer C24 | GC 47-348-22 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-boxer-c24-boxer-c28-imax-w-60-installation-servicing-instructions-manual.pdf
 - Ideal Boxer C28 | GC 47-348-23 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-boxer-c24-boxer-c28-imax-w-60-installation-servicing-instructions-manual.pdf
 - Ideal British Gas 125 RD2 | GC 41-387-58 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-125-rd2-installation-servicing-instructions-manual.pdf
 - Ideal British Gas 125 RD2 | GC 41-387-59 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-125-rd2-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 3100 RD1 | GC 41-392-25 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 330 RD1 | GC 41-392-13 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 340 RD1 | GC 41-392-16 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 350 RD1 | GC 41-392-17 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 360 RD1 | GC 41-392-20 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 370 RD1 | GC 41-392-21 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 380 RD1 | GC 41-392-24 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 3100 RD1 | GC 41-392-25 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 330 RD1 | GC 41-392-13 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 340 RD1 | GC 41-392-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 350 RD1 | GC 41-392-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 360 RD1 | GC 41-392-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 370 RD1 | GC 41-392-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 380 RD1 | GC 41-392-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd1-3100-330-340-350-360-370-380-installation-servicing-instructions-manual.pdf
 - Ideal British Gas 40 RD2 | GC 41-387-53 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd2-40-50-60-70-80-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 4100 RD2 | GC 41-392-72 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-4100-rd2-british-gas-4125-rd2-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 4125 RD2 | GC 41-392-73 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-4100-rd2-british-gas-4125-rd2-installation-servicing-instructions-manual.pdf
-- Ideal British Gas 440 RD2 | GC 41-392-34 | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
-- Ideal British Gas 450 RD2 | GC 41-392-34 | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
-- Ideal British Gas 460 RD2 | GC 41-392-35 | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
-- Ideal British Gas 470 RD2 | GC 41-392-36 | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
-- Ideal British Gas 480 RD2 | GC 41-392-37 | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
+- Ideal British Gas 4100 RD2 | GC 41-392-72 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-4100-rd2-british-gas-4125-rd2-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 4125 RD2 | GC 41-392-73 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-4100-rd2-british-gas-4125-rd2-installation-servicing-instructions-manual.pdf
+- Ideal British Gas 440 RD2 | GC 41-392-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
+- Ideal British Gas 450 RD2 | GC 41-392-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
+- Ideal British Gas 460 RD2 | GC 41-392-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
+- Ideal British Gas 470 RD2 | GC 41-392-36 | NG | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
+- Ideal British Gas 480 RD2 | GC 41-392-37 | NG | Installation & Servicing: https://cdn.boilermanuals.com/british-gas/157655.pdf
 - Ideal British Gas 50 RD2 | GC 41-387-54 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd2-40-50-60-70-80-installation-servicing-instructions-manual.pdf
 - Ideal British Gas 60 RD2 | GC 41-387-55 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd2-40-50-60-70-80-installation-servicing-instructions-manual.pdf
 - Ideal British Gas 70 RD2 | GC 41-387-56 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd2-40-50-60-70-80-installation-servicing-instructions-manual.pdf
 - Ideal British Gas 80 RD2 | GC 41-387-57 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd2-40-50-60-70-80-installation-servicing-instructions-manual.pdf
-- Ideal British Gas RD 109 | GC 41-397-56 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
-- Ideal British Gas RD 112 | GC 41-397-57 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
-- Ideal British Gas RD 115 | GC 41-397-58 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
-- Ideal British Gas RD 118 | GC 41-397-59 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
-- Ideal British Gas RD 121 | GC 41-397-60 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
-- Ideal British Gas RD 124 | GC 41-397-61 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
-- Ideal British Gas RD 130 | GC 41-397-62 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
-- Ideal C80FF | GC 47-348-05 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80ff-c95ff-installation-servicing-instructions-manual.pdf
-- Ideal C95FF | GC 47-348-06 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80ff-c95ff-installation-servicing-instructions-manual.pdf
+- Ideal British Gas RD 109 | GC 41-397-56 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
+- Ideal British Gas RD 112 | GC 41-397-57 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
+- Ideal British Gas RD 115 | GC 41-397-58 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
+- Ideal British Gas RD 118 | GC 41-397-59 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
+- Ideal British Gas RD 121 | GC 41-397-60 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
+- Ideal British Gas RD 124 | GC 41-397-61 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
+- Ideal British Gas RD 130 | GC 41-397-62 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-british-gas-rd-109-112-115-118-121-124-130-installation-servicing-instructions-manual.pdf
+- Ideal C80FF | GC 47-348-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80ff-c95ff-installation-servicing-instructions-manual.pdf
+- Ideal C95FF | GC 47-348-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80ff-c95ff-installation-servicing-instructions-manual.pdf
 - Ideal Classic Combi FF280 | GC 47-415-08 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-classic-combi-ff280-installation-servicing-instructions-manual.pdf
 - Ideal Classic NF 50 P | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-classic-nf-50-p-classic-nf-60-p-classic-nf-80-p-installation-servicing-instructions-manual.pdf
 - Ideal Classic NF 60 P | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-classic-nf-50-p-classic-nf-60-p-classic-nf-80-p-installation-servicing-instructions-manual.pdf
 - Ideal Classic NF 80 P | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-classic-nf-50-p-classic-nf-60-p-classic-nf-80-p-installation-servicing-instructions-manual.pdf
 - Ideal Classic RS 50 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-classic-rs-50-lpg-classic-rs-60-lpg-installation-servicing-instructions-manual.pdf
 - Ideal Classic RS 60 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-classic-rs-50-lpg-classic-rs-60-lpg-installation-servicing-instructions-manual.pdf
-- Ideal Combi i 24 | GC 47-348-82 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-iCombi-i24-i30-i35-ISIM-UM.pdf
-- Ideal Combi i 30 | GC 47-348-83 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-iCombi-i24-i30-i35-ISIM-UM.pdf
-- Ideal Combi i 35 | GC 47-348-84 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-iCombi-i24-i30-i35-ISIM-UM.pdf
+- Ideal Combi i 24 | GC 47-348-82 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-iCombi-i24-i30-i35-ISIM-UM.pdf
+- Ideal Combi i 30 | GC 47-348-83 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-iCombi-i24-i30-i35-ISIM-UM.pdf
+- Ideal Combi i 35 | GC 47-348-84 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-iCombi-i24-i30-i35-ISIM-UM.pdf
 - Ideal Concord CXD 40-100 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
 - Ideal Concord CXDi 110-180 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Installation-Concord-CXDi-110-180-Installation-Guide-155664.pdf
 - Ideal Concord CXDi 110/H-180/H | https://cdn.boilermanuals.com/ideal/ideal-Installation-Concord-CXDi-110H-180H-Installation-Guide-157295.pdf
@@ -5396,126 +5396,126 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal E-Type CF 60 N | GC 41-409-14 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-cf-e-n-type-35-50-60-80-installation-servicing-instructions-manual.pdf
 - Ideal E-Type CF 80 N | GC 41-409-15 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-cf-e-n-type-35-50-60-80-installation-servicing-instructions-manual.pdf
 - Ideal EVO HEC22/24 | GC 47-348-32 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-evo-hec22-24-evo-hec22-30-evo-hec22-35-installation-servicing-instructions-manual.pdf
-- Ideal EVO HEC22/30 | GC 47-348-33 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-evo-hec22-24-evo-hec22-30-evo-hec22-35-installation-servicing-instructions-manual.pdf
+- Ideal EVO HEC22/30 | GC 47-348-33 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-evo-hec22-24-evo-hec22-30-evo-hec22-35-installation-servicing-instructions-manual.pdf
 - Ideal EVO HEC22/35 | GC 47-348-34 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-evo-hec22-24-evo-hec22-30-evo-hec22-35-installation-servicing-instructions-manual.pdf
-- Ideal Esprit eco 24 | GC 47-348-91 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-esprit-eco-24-esprit-eco-30-installation-servicing-instructions-manual.pdf
-- Ideal Esprit eco 30 | GC 47-348-92 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-esprit-eco-24-esprit-eco-30-installation-servicing-instructions-manual.pdf
+- Ideal Esprit eco 24 | GC 47-348-91 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-esprit-eco-24-esprit-eco-30-installation-servicing-instructions-manual.pdf
+- Ideal Esprit eco 30 | GC 47-348-92 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-esprit-eco-24-esprit-eco-30-installation-servicing-instructions-manual.pdf
 - Ideal Elise HE 24 | GC 41-399-78 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-elise-he-24-installation-servicing-instructions-manual.pdf
-- Ideal Esprit HE 24 | GC 47-348-46 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-esprit-he-24-esprit-he-30-esprit-he-35-installation-servicing-instructions-manual.pdf
-- Ideal Esprit HE 30 | GC 47-348-47 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-esprit-he-24-esprit-he-30-esprit-he-35-installation-servicing-instructions-manual.pdf
-- Ideal Esprit HE 35 | GC 47-348-48 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-esprit-he-24-esprit-he-30-esprit-he-35-installation-servicing-instructions-manual.pdf
+- Ideal Esprit HE 24 | GC 47-348-46 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-esprit-he-24-esprit-he-30-esprit-he-35-installation-servicing-instructions-manual.pdf
+- Ideal Esprit HE 30 | GC 47-348-47 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-esprit-he-24-esprit-he-30-esprit-he-35-installation-servicing-instructions-manual.pdf
+- Ideal Esprit HE 35 | GC 47-348-48 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-esprit-he-24-esprit-he-30-esprit-he-35-installation-servicing-instructions-manual.pdf
 - Ideal Europa 224 | GC 47-348-26 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-europa-224-europa-228-europa-232-installation-servicing-instructions-manual.pdf
 - Ideal Europa 228 | GC 47-348-27 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-europa-224-europa-228-europa-232-installation-servicing-instructions-manual.pdf
 - Ideal Europa 232 | GC 47-348-28 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-europa-224-europa-228-europa-232-installation-servicing-instructions-manual.pdf
 - Ideal Europa 24 | GC 47-348-20 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-europa-24-europa-28-installation-servicing-instructions-manual.pdf
 - Ideal Europa 28 | GC 47-348-21 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-europa-24-europa-28-installation-servicing-instructions-manual.pdf
-- Ideal Exclusive 24 | GC 47-349-41 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Ideal_Exclusive_Installation_Servicing.pdf
-- Ideal Exclusive 30 | GC 47-349-42 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Ideal_Exclusive_Installation_Servicing.pdf
-- Ideal Exclusive 35 | GC 47-349-43 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Ideal_Exclusive_Installation_Servicing.pdf
-- Ideal Excel HE 24 | GC 47-348-35 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-excel-he-24-excel-he-28-excel-he-32-installation-servicing-instructions-manual.pdf
-- Ideal Excel HE 28 | GC 47-348-36 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-excel-he-24-excel-he-28-excel-he-32-installation-servicing-instructions-manual.pdf
-- Ideal Excel HE 32 | GC 47-348-37 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-excel-he-24-excel-he-28-excel-he-32-installation-servicing-instructions-manual.pdf
+- Ideal Exclusive 24 | GC 47-349-41 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Ideal_Exclusive_Installation_Servicing.pdf
+- Ideal Exclusive 30 | GC 47-349-42 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Ideal_Exclusive_Installation_Servicing.pdf
+- Ideal Exclusive 35 | GC 47-349-43 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Ideal_Exclusive_Installation_Servicing.pdf
+- Ideal Excel HE 24 | GC 47-348-35 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-excel-he-24-excel-he-28-excel-he-32-installation-servicing-instructions-manual.pdf
+- Ideal Excel HE 28 | GC 47-348-36 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-excel-he-24-excel-he-28-excel-he-32-installation-servicing-instructions-manual.pdf
+- Ideal Excel HE 32 | GC 47-348-37 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-excel-he-24-excel-he-28-excel-he-32-installation-servicing-instructions-manual.pdf
 - Ideal Hendrad CC 100 FF | GC 47-348-12 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-hendrad-cc-100-ff-hendrad-cc-120-ff-hendrad-cc-80-ff-installation-servicing-instructions-manual.pdf
 - Ideal Hendrad CC 120 FF | GC 47-348-13 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-hendrad-cc-100-ff-hendrad-cc-120-ff-hendrad-cc-80-ff-installation-servicing-instructions-manual.pdf
 - Ideal Hendrad CC 80 FF | GC 47-348-11 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-hendrad-cc-100-ff-hendrad-cc-120-ff-hendrad-cc-80-ff-installation-servicing-instructions-manual.pdf
 - Ideal Hendred SEC 80 FF | GC 47-348-10 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-hendred-sec-80-ff-installation-servicing-instructions-manual.pdf
-- Ideal iMini 24 | GC 47-348-77 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-i-mini-2430-serial-code-aaa-previous-installation-and-servicing.pdf
-- Ideal iMini 30 | GC 47-348-78 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-i-mini-2430-serial-code-aaa-previous-installation-and-servicing.pdf
-- Ideal Instinct 24 | GC 47-349-09 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-200548_inst.pdf
+- Ideal iMini 24 | GC 47-348-77 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-i-mini-2430-serial-code-aaa-previous-installation-and-servicing.pdf
+- Ideal iMini 30 | GC 47-348-78 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-i-mini-2430-serial-code-aaa-previous-installation-and-servicing.pdf
+- Ideal Instinct 24 | GC 47-349-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-200548_inst.pdf
 - Ideal Instinct 30 | GC 47-394-10 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-200548_inst.pdf
-- Ideal Instinct 35 | GC 47-349-11 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-200548_inst.pdf
-- Ideal Isar HE 24 | GC 47-348-31 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-he-24-isar-he-30-isar-he-35-installation-servicing-instructions-manual.pdf
-- Ideal Isar HE 30 | GC 47-348-30 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-he-24-isar-he-30-isar-he-35-installation-servicing-instructions-manual.pdf
-- Ideal Isar HE 35 | GC 47-348-29 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-he-24-isar-he-30-isar-he-35-installation-servicing-instructions-manual.pdf
-- Ideal Isar m 30100 | GC 47-348-15 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-m-30100-installation-servicing-instructions-manual.pdf
+- Ideal Instinct 35 | GC 47-349-11 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-200548_inst.pdf
+- Ideal Isar HE 24 | GC 47-348-31 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-he-24-isar-he-30-isar-he-35-installation-servicing-instructions-manual.pdf
+- Ideal Isar HE 30 | GC 47-348-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-he-24-isar-he-30-isar-he-35-installation-servicing-instructions-manual.pdf
+- Ideal Isar HE 35 | GC 47-348-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-he-24-isar-he-30-isar-he-35-installation-servicing-instructions-manual.pdf
+- Ideal Isar m 30100 | GC 47-348-15 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-isar-m-30100-installation-servicing-instructions-manual.pdf
 - Ideal Imax W 45 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
 - Ideal Imax W 45P | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
-- Ideal Imax W 60 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-boxer-c24-boxer-c28-imax-w-60-installation-servicing-instructions-manual.pdf
+- Ideal Imax W 60 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
 - Ideal Imax W 60P | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
 - Ideal Imax W 80 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
 - Ideal Imax W 80P | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-imax-w-45-45p-60p-80-80p-installation-servicing-instructions-manual.pdf
-- Ideal Independent + Combi C24 | GC 47-348-85 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-Installation-Manual.pdf
-- Ideal Independent + Combi C30 | GC 47-348-86 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-Installation-Manual.pdf
-- Ideal Independent + Combi C35 | GC 47-348-87 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-Installation-Manual.pdf
-- Ideal Independent C24 | GC 47-348-68 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-C24-C30-C35-Installation-Manual.pdf
-- Ideal Independent C30 | GC 47-348-69 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-C24-C30-C35-Installation-Manual.pdf
-- Ideal Independent C35 | GC 47-348-70 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-C24-C30-C35-Installation-Manual.pdf
-- Ideal Logic + Combi 24 | GC 47-348-65 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-combi-24-logic-combi-30-logic-combi-35-installation-servicing-instructions-manual.pdf
-- Ideal Logic + Combi 30 | GC 47-348-66 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-combi-24-logic-combi-30-logic-combi-35-installation-servicing-instructions-manual.pdf
-- Ideal Logic + Combi 35 | GC 47-348-67 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-combi-24-logic-combi-30-logic-combi-35-installation-servicing-instructions-manual.pdf
+- Ideal Independent + Combi C24 | GC 47-348-85 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-Installation-Manual.pdf
+- Ideal Independent + Combi C30 | GC 47-348-86 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-Installation-Manual.pdf
+- Ideal Independent + Combi C35 | GC 47-348-87 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-Installation-Manual.pdf
+- Ideal Independent C24 | GC 47-348-68 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-C24-C30-C35-Installation-Manual.pdf
+- Ideal Independent C30 | GC 47-348-69 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-C24-C30-C35-Installation-Manual.pdf
+- Ideal Independent C35 | GC 47-348-70 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-Independent-C24-C30-C35-Installation-Manual.pdf
+- Ideal Logic + Combi 24 | GC 47-348-65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-combi-24-logic-combi-30-logic-combi-35-installation-servicing-instructions-manual.pdf
+- Ideal Logic + Combi 30 | GC 47-348-66 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-combi-24-logic-combi-30-logic-combi-35-installation-servicing-instructions-manual.pdf
+- Ideal Logic + Combi 35 | GC 47-348-67 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-combi-24-logic-combi-30-logic-combi-35-installation-servicing-instructions-manual.pdf
 - Ideal Logic Combi C24 | GC 47-349-18 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-C24-C30-C35-Installation-Servicing-Instructions.pdf
 - Ideal Logic Combi C30 | GC 47-349-19 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-C24-C30-C35-Installation-Servicing-Instructions.pdf
-- Ideal Logic Combi C35 | GC 47-349-20 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-C24-C30-C35-Installation-Servicing-Instructions.pdf
-- Ideal Logic Code Combi 26 | GC 47-348-74 | https://cdn.boilermanuals.com/ideal/Ideal-logic-code-combi-26-33-38-ISIM.pdf
-- Ideal Logic Code Combi 33 | GC 47-348-75 | https://cdn.boilermanuals.com/ideal/Ideal-logic-code-combi-26-33-38-ISIM.pdf
-- Ideal Logic Code Combi 38 | GC 47-348-76 | https://cdn.boilermanuals.com/ideal/Ideal-logic-code-combi-26-33-38-ISIM.pdf
-- Ideal Logic-Combi ES 24 | GC 47-349-01 | https://cdn.boilermanuals.com/ideal/Ideal-logic-combi-es-24-30-35-ISIM.pdf
-- Ideal Logic-Combi ES 30 | GC 47-349-02 | https://cdn.boilermanuals.com/ideal/Ideal-logic-combi-es-24-30-35-ISIM.pdf
-- Ideal Logic-Combi ES 35 | GC 47-349-03 | https://cdn.boilermanuals.com/ideal/Ideal-logic-combi-es-24-30-35-ISIM.pdf
-- Ideal Logic Combi 24 | GC 47-348-56 | https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-24-30-35-Installation-Servicing-Instructions-Manual.pdf
-- Ideal Logic Combi 30 | GC 47-348-57 | https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-24-30-35-Installation-Servicing-Instructions-Manual.pdf
-- Ideal Logic Combi 35 | GC 47-348-58 | https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-24-30-35-Installation-Servicing-Instructions-Manual.pdf
+- Ideal Logic Combi C35 | GC 47-349-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-C24-C30-C35-Installation-Servicing-Instructions.pdf
+- Ideal Logic Code Combi 26 | GC 47-348-74 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-logic-code-combi-26-33-38-ISIM.pdf
+- Ideal Logic Code Combi 33 | GC 47-348-75 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-logic-code-combi-26-33-38-ISIM.pdf
+- Ideal Logic Code Combi 38 | GC 47-348-76 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-logic-code-combi-26-33-38-ISIM.pdf
+- Ideal Logic-Combi ES 24 | GC 47-349-01 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-logic-combi-es-24-30-35-ISIM.pdf
+- Ideal Logic-Combi ES 30 | GC 47-349-02 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-logic-combi-es-24-30-35-ISIM.pdf
+- Ideal Logic-Combi ES 35 | GC 47-349-03 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-logic-combi-es-24-30-35-ISIM.pdf
+- Ideal Logic Combi 24 | GC 47-348-56 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-24-30-35-Installation-Servicing-Instructions-Manual.pdf
+- Ideal Logic Combi 30 | GC 47-348-57 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-24-30-35-Installation-Servicing-Instructions-Manual.pdf
+- Ideal Logic Combi 35 | GC 47-348-58 | NG | Manual: https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-24-30-35-Installation-Servicing-Instructions-Manual.pdf
 - Ideal Logic Combi² C24 | https://cdn.boilermanuals.com/ideal/Ideal-Logic-Combi-24-30-35-Installation-Servicing-Instructions-Manual.pdf
-- Ideal Logic Combi² C30 | GC 47-349-93 | https://cdn.boilermanuals.com/ideal/ideal-logic-2-combi-installation.pdf
-- Ideal Logic Combi² C35 | GC 47-349-94 | https://cdn.boilermanuals.com/ideal/ideal-logic-2-combi-installation.pdf
-- Ideal Logic Heat² H12 | GC 41-860-10 | https://cdn.boilermanuals.com/ideal/ideal-logic-heat-2-installation.pdf
-- Ideal Logic Heat² H15 | GC 41-860-11 | https://cdn.boilermanuals.com/ideal/ideal-logic-heat-2-installation.pdf
+- Ideal Logic Combi² C24 | GC 47-349-93 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-2-combi-installation.pdf
+- Ideal Logic Combi² C30 | GC 47-349-94 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-2-combi-installation.pdf
+- Ideal Logic Heat² H12 | GC 41-860-10 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-heat-2-installation.pdf
+- Ideal Logic Heat² H15 | GC 41-860-11 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-heat-2-installation.pdf
 - Ideal Logic Heat² H18 | GC 41-860-12 | https://cdn.boilermanuals.com/ideal/ideal-logic-heat-2-installation.pdf
 - Ideal Logic Heat² H24 | GC 41-860-13 | https://cdn.boilermanuals.com/ideal/ideal-logic-heat-2-installation.pdf
 - Ideal Logic Heat² H30 | GC 41-860-14 | https://cdn.boilermanuals.com/ideal/ideal-logic-heat-2-installation.pdf
-- Ideal Logic MAX Combi C24 | GC 47-349-56 | https://cdn.boilermanuals.com/ideal/ideal-Logic-Max-Combi-Inst.pdf
-- Ideal Logic MAX Combi C30 | GC 47-349-57 | https://cdn.boilermanuals.com/ideal/ideal-Logic-Max-Combi-Inst.pdf
-- Ideal Logic MAX Combi C35 | GC 47-349-58 | https://cdn.boilermanuals.com/ideal/ideal-Logic-Max-Combi-Inst.pdf
-- Ideal Logic MAX Combi² C24 | GC 47-387-03 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-max-combi-2-installation-and-servicing-guide.pdf
-- Ideal Logic MAX Combi² C30 | GC 47-387-04 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-max-combi-2-installation-and-servicing-guide.pdf
-- Ideal Logic MAX Combi² C35 | GC 47-387-05 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-max-combi-2-installation-and-servicing-guide.pdf
-- Ideal Logic MAX Heat H12 | GC 41-796-17 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
-- Ideal Logic MAX Heat H15 | GC 41-796-18 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
-- Ideal Logic MAX Heat H18 | GC 41-796-19 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
+- Ideal Logic MAX Combi C24 | GC 47-349-56 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-Logic-Max-Combi-Inst.pdf
+- Ideal Logic MAX Combi C30 | GC 47-349-57 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-Logic-Max-Combi-Inst.pdf
+- Ideal Logic MAX Combi C35 | GC 47-349-58 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-Logic-Max-Combi-Inst.pdf
+- Ideal Logic MAX Combi² C24 | GC 47-387-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-max-combi-2-installation-and-servicing-guide.pdf
+- Ideal Logic MAX Combi² C30 | GC 47-387-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-max-combi-2-installation-and-servicing-guide.pdf
+- Ideal Logic MAX Combi² C35 | GC 47-387-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-max-combi-2-installation-and-servicing-guide.pdf
+- Ideal Logic MAX Heat H12 | GC 41-796-17 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
+- Ideal Logic MAX Heat H15 | GC 41-796-18 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
+- Ideal Logic MAX Heat H18 | GC 41-796-19 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
 - Ideal Logic MAX Heat H24 | GC 41-796-20 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
 - Ideal Logic MAX Heat H30 | GC 41-796-21 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-inst.pdf
-- Ideal Logic Max Heat² H12 | GC 41-860-25 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-2-installation.pdf
-- Ideal Logic Max Heat² H15 | GC 41-860-26 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-2-installation.pdf
+- Ideal Logic Max Heat² H12 | GC 41-860-25 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-2-installation.pdf
+- Ideal Logic Max Heat² H15 | GC 41-860-26 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-2-installation.pdf
 - Ideal Logic Max Heat² H18 | GC 41-860-27 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-2-installation.pdf
 - Ideal Logic Max Heat² H24 | GC 41-860-28 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-2-installation.pdf
 - Ideal Logic Max Heat² H30 | GC 41-860-29 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-heat-2-installation.pdf
-- Ideal Logic MAX System S15 | GC 41-796-13 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-inst.pdf
-- Ideal Logic MAX System S18 | GC 41-796-14 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-inst.pdf
-- Ideal Logic MAX System S24 | GC 41-796-15 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-inst.pdf
+- Ideal Logic MAX System S15 | GC 41-796-13 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-inst.pdf
+- Ideal Logic MAX System S18 | GC 41-796-14 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-inst.pdf
+- Ideal Logic MAX System S24 | GC 41-796-15 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-inst.pdf
 - Ideal Logic MAX System S30 | GC 41-796-16 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-inst.pdf
-- Ideal Logic MAX System² S15 | GC 41-796-97 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-2-installation.pdf
+- Ideal Logic MAX System² S15 | GC 41-796-97 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-2-installation.pdf
 - Ideal Logic MAX System² S18 | GC 41-796-98 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-2-installation.pdf
 - Ideal Logic MAX System² S24 | GC 41-796-99 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-2-installation.pdf
 - Ideal Logic MAX System² S30 | GC 41-860-01 | https://cdn.boilermanuals.com/ideal/ideal-logic-max-system-2-installation.pdf
-- Ideal Logic System² S15 | GC 41-796-85 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-2-installation.pdf
+- Ideal Logic System² S15 | GC 41-796-85 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-system-2-installation.pdf
 - Ideal Logic System² S18 | GC 41-796-86 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-2-installation.pdf
-- Ideal Logic System² S24 | GC 41-796-87 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-2-installation.pdf
+- Ideal Logic System² S24 | GC 41-796-87 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-system-2-installation.pdf
 - Ideal Logic System² S30 | GC 41-796-88 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-2-installation.pdf
 - Ideal Logic + System S15 | GC 41-750-65 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15-s18-s24-s30-installation-servicing-instructions-manual.pdf
-- Ideal Logic + System S18 | GC 41-750-66 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15-s18-s24-s30-installation-servicing-instructions-manual.pdf
-- Ideal Logic + System S24 | GC 41-750-67 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15-s18-s24-s30-installation-servicing-instructions-manual.pdf
+- Ideal Logic + System S18 | GC 41-750-66 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15-s18-s24-s30-installation-servicing-instructions-manual.pdf
+- Ideal Logic + System S24 | GC 41-750-67 | NG | Manual: https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15-s18-s24-s30-installation-servicing-instructions-manual.pdf
 - Ideal Logic + System S30 | GC 41-750-68 | https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15-s18-s24-s30-installation-servicing-instructions-manual.pdf
 - Ideal Mexico Slimline 2 RS 50 | GC 41-387-22 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Mexico-Slimline-2-RS-40-50-IS-1995.pdf
 - Ideal Mexico Super CF4125 | GC 41-329-86 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mexico-super-cf4125-installation-servicing-instructions-manual.pdf
 - Ideal Mexico Super RS3/50 | GC 41-349-06 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mexico-super-rs3-50-installation-servicing-instructions-manual.pdf
 - Ideal Mini C24 | GC 47-348-18 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mini-c24-mini-c28-mini-c32-installation-servicing-instructions-manual.pdf
-- Ideal Mini C28 | GC 47-348-98 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mini-c24-mini-c28-mini-c32-installation-servicing-instructions-manual.pdf
+- Ideal Mini C28 | GC 47-348-19 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mini-c24-mini-c28-mini-c32-installation-servicing-instructions-manual.pdf
 - Ideal Mini C32 | GC 47-348-25 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mini-c24-mini-c28-mini-c32-installation-servicing-instructions-manual.pdf
 - Ideal Mini HE C24 | GC 47-348-38 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mini-he-c24-mini-he-c28-installation-servicing-instructions-manual.pdf
 - Ideal Mini HE C28 | GC 47-348-39 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-mini-he-c24-mini-he-c28-installation-servicing-instructions-manual.pdf
-- Ideal Morco 3 GB24 | https://cdn.boilermanuals.com/ideal/ideal-morco-3-gb24-morco-3-gb30-installation-servicing-instructions-manual.pdf
-- Ideal Morco 3 GB30 | https://cdn.boilermanuals.com/ideal/ideal-morco-3-gb24-morco-3-gb30-installation-servicing-instructions-manual.pdf
+- Ideal Morco 3 GB24 | LPG | Manual: https://cdn.boilermanuals.com/ideal/ideal-morco-3-gb24-morco-3-gb30-installation-servicing-instructions-manual.pdf
+- Ideal Morco 3 GB30 | LPG | Manual: https://cdn.boilermanuals.com/ideal/ideal-morco-3-gb24-morco-3-gb30-installation-servicing-instructions-manual.pdf
 - Ideal Optia FF100 | GC 41-392-01 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-ff100-installation-servicing-instructions-manual.pdf
-- Ideal Optia HE12 | GC 41-421-71 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
-- Ideal Optia HE15 | GC 41-421-72 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
-- Ideal Optia HE18 | GC 41-421-96 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
-- Ideal Optia HE9 | GC 41-421-70 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
-- Ideal Response 100 | GC 47-348-04 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-response-100-response-120-response-80-installation-servicing-instructions-manual.pdf
-- Ideal Response 120 | GC 47-348-01 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-response-100-response-120-response-80-installation-servicing-instructions-manual.pdf
-- Ideal Response 80 | GC 47-348-02 | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-response-100-response-120-response-80-installation-servicing-instructions-manual.pdf
-- Ideal Vogue Combination C26 | GC 47-348-99 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-vogue-combi-c26-c32-c40-ISIM.pdf
-- Ideal Vogue Combination C32 | GC 47-348-98 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-vogue-combi-c26-c32-c40-ISIM.pdf
-- Ideal Vogue Combination C40 | GC 47-348-97 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-vogue-combi-c26-c32-c40-ISIM.pdf
+- Ideal Optia HE12 | GC 41-421-71 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
+- Ideal Optia HE15 | GC 41-421-72 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
+- Ideal Optia HE18 | GC 41-421-96 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
+- Ideal Optia HE9 | GC 41-421-70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-optia-he12-he15-he18-he9-installation-servicing-instructions-manual.pdf
+- Ideal Response 100 | GC 47-348-04 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-response-100-response-120-response-80-installation-servicing-instructions-manual.pdf
+- Ideal Response 120 | GC 47-348-01 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-response-100-response-120-response-80-installation-servicing-instructions-manual.pdf
+- Ideal Response 80 | GC 47-348-02 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ideal/ideal-response-100-response-120-response-80-installation-servicing-instructions-manual.pdf
+- Ideal Vogue Combination C26 | GC 47-348-99 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-vogue-combi-c26-c32-c40-ISIM.pdf
+- Ideal Vogue Combination C32 | GC 47-348-98 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-vogue-combi-c26-c32-c40-ISIM.pdf
+- Ideal Vogue Combination C40 | GC 47-348-97 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-vogue-combi-c26-c32-c40-ISIM.pdf
 - Ideal Vogue Combi GEN 2 C26 | GC 47-349-38 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Installation-Vogue-Combi-Gen2.pdf
 - Ideal Vogue Combi GEN 2 C32 | GC 47-349-39 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Installation-Vogue-Combi-Gen2.pdf
 - Ideal Vogue Combi GEN 2 C40 | GC 47-349-40 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-Installation-Vogue-Combi-Gen2.pdf
@@ -5526,10 +5526,10 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Vogue Max System 18 | GC 41-796-23 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-vogue-max-sys-inst.pdf
 - Ideal Vogue Max System 26 | GC 41-796-24 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-vogue-max-sys-inst.pdf
 - Ideal Vogue Max System 32 | GC 41-796-25 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-vogue-max-sys-inst.pdf
-- Ideal Vogue System S15 | GC 41-750-56 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
-- Ideal Vogue System S18 | GC 41-750-55 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
-- Ideal Vogue System S26 | GC 41-750-54 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
-- Ideal Vogue System S32 | GC 41-750-53 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
+- Ideal Vogue System S15 | GC 41-750-56 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
+- Ideal Vogue System S18 | GC 41-750-55 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
+- Ideal Vogue System S26 | GC 41-750-54 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
+- Ideal Vogue System S32 | GC 41-750-53 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-System-installation.pdf
 - Ideal W2000 RS30 | GC 41-415-87 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-w2000-installation.pdf
 - Ideal W2000 RS40 | GC 41-421-20 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-w2000-installation.pdf
 - Ideal W2000 RS50 | GC 41-415-88 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-w2000-installation.pdf
@@ -5655,7 +5655,7 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal icos HE15, GC 47-397-83, Natural Gas | NG | no manual online yet
 - Ideal icos HE18, GC 47-397-84, Natural Gas | NG | no manual online yet
 - Ideal icos HE24, GC 47-397-85, Natural Gas | NG | no manual online yet
-- Ideal Independent System 18, GC 47-750-49, Natural Gas | NG | no manual online yet
+- Ideal Independent System 18, GC 41-750-49, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Independent-System-15-24-30-ISIM.pdf
 - Ideal isar HE30, GC 41-348-30, Natural Gas | NG | no manual online yet
 - Ideal LOGIC COMBI C24IE, GC 47-349-44, Natural Gas | NG | no manual online yet
 - Ideal LOGIC COMBI C30IE, GC 47-349-45, Natural Gas | NG | no manual online yet
@@ -5680,10 +5680,10 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal LOGIC MAX SYSTEM S18IE, GC 41-796-62, Natural Gas | NG | no manual online yet
 - Ideal LOGIC MAX SYSTEM S24IE, GC 41-796-63, Natural Gas | NG | no manual online yet
 - Ideal LOGIC MAX SYSTEM S30IE / Ideal LOGIC MAX SYSTEM S30P IE, GC 41-796-64, Natural Gas / LPG | NG/LPG | no manual online yet
-- Ideal LOGIC SYSTEM s15IE, GC 41-750-73, Natural Gas | NG | no manual online yet
-- Ideal LOGIC SYSTEM s18IE, GC 41-750-74, Natural Gas | NG | no manual online yet
-- Ideal LOGIC SYSTEM s24IE / Ideal LOGIC SYSTEM S24P IE, GC 41-750-75, Natural Gas / LPG | NG/LPG | no manual online yet
-- Ideal LOGIC SYSTEM s30IE / Ideal LOGIC SYSTEM S30P IE, GC 41-750-76, Natural Gas / LPG | NG/LPG | no manual online yet
+- Ideal LOGIC SYSTEM s15IE, GC 41-750-73, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15ie-s18ie-s24ie-s30ie-installation-and-servicing-manual.pdf
+- Ideal LOGIC SYSTEM s18IE, GC 41-750-74, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15ie-s18ie-s24ie-s30ie-installation-and-servicing-manual.pdf
+- Ideal LOGIC SYSTEM s24IE / Ideal LOGIC SYSTEM S24P IE, GC 41-750-75, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15ie-s18ie-s24ie-s30ie-installation-and-servicing-manual.pdf
+- Ideal LOGIC SYSTEM s30IE / Ideal LOGIC SYSTEM S30P IE, GC 41-750-76, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-logic-system-s15ie-s18ie-s24ie-s30ie-installation-and-servicing-manual.pdf
 - Ideal Mini HE C32 / Ideal mini HE C32, GC 47-348-41, Natural Gas / LPG | NG/LPG | no manual online yet
 - Ideal Project Heat 15 / Ideal VOGUE MAX SYSTEM 15IE / Ideal VOGUE MAX SYSTEM 15P IE, GC 41-750-57, Natural Gas / LPG | NG/LPG | no manual online yet
 - Ideal Project Heat 24 / Ideal VOGUE MAX SYSTEM 18IE / Ideal VOGUE MAX SYSTEM 18P IE, GC 41-750-58, Natural Gas / LPG | NG/LPG | no manual online yet
@@ -5703,26 +5703,26 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Evo HE 16 HE16, PCDB 010016, Natural Gas | NG | no manual online yet
 - Evo HE 19 HE19, PCDB 010017, Natural Gas | NG | no manual online yet
 - Evo HE 22 HE22, PCDB 010018, Natural Gas | NG | no manual online yet
-- Evo HE C22/24 HE C 22/24, PCDB 010019, Natural Gas | NG | no manual online yet
+- Evo HE C22/24 HE C 22/24, PCDB 010019, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-evo-hec22-24-evo-hec22-30-evo-hec22-35-installation-servicing-instructions-manual.pdf
 - Ideal Classic 35, ID 86CM68, PCDB 018372, Natural Gas | NG | no manual online yet
-- Ideal Concord CXA40, ID P.I.No 87/AP/80, PCDB 008167, Natural Gas | NG | no manual online yet
-- Ideal Concord CXA50, ID P.I.No 87/AP/80, PCDB 008166, Natural Gas | NG | no manual online yet
-- Ideal Concord CXA60, ID P.I.No 87/AP/80, PCDB 008165, Natural Gas | NG | no manual online yet
-- Ideal Concord CXC48, ID P.I.No 87/AQ/340, PCDB 005977, Natural Gas | NG | no manual online yet
-- Ideal Concord CXC70, ID P.I.No 87/AQ/340, PCDB 005978, Natural Gas | NG | no manual online yet
-- Ideal Concord CXD40, ID P.I.No 87/AQ/103, PCDB 005957, Natural Gas | NG | no manual online yet
-- Ideal Concord CXD50, ID P.I.No 87/AQ/103, PCDB 005958, Natural Gas | NG | no manual online yet
-- Ideal Concord CXD60, ID P.I.No 87/AQ/103, PCDB 005959, Natural Gas | NG | no manual online yet
-- Ideal Concord CXS 50/H, ID PI No. 87AQ103, PCDB 008907, Natural Gas | NG | no manual online yet
-- Ideal Concord CXS 60/H, ID PI No. 87AQ103, PCDB 008908, Natural Gas | NG | no manual online yet
-- Ideal Concord CXS40, ID P.I.No 87/AQ/103, PCDB 008158, Natural Gas | NG | no manual online yet
-- Ideal Concord CXS50, ID P.I.No 87/AQ/103, PCDB 008157, Natural Gas | NG | no manual online yet
-- Ideal Concord CXS60, ID P.I.No 87/AQ/103, PCDB 008156, Natural Gas | NG | no manual online yet
-- Ideal Concord CXSD 50/H, ID PI No. 87AQ103, PCDB 008916, Natural Gas | NG | no manual online yet
-- Ideal Concord CXSD 60/H, ID PI No. 87AQ103, PCDB 008917, Natural Gas | NG | no manual online yet
-- Ideal Concord CXSD40, ID P.I.No 87/AQ/103, PCDB 008149, Natural Gas | NG | no manual online yet
-- Ideal Concord CXSD50, ID P.I.No 87/AQ/103, PCDB 008148, Natural Gas | NG | no manual online yet
-- Ideal Concord CXSD60, ID P.I.No 87/AQ/103, PCDB 008147, Natural Gas | NG | no manual online yet
+- Ideal Concord CXA40, ID P.I.No 87/AP/80, PCDB 008167, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
+- Ideal Concord CXA50, ID P.I.No 87/AP/80, PCDB 008166, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
+- Ideal Concord CXA60, ID P.I.No 87/AP/80, PCDB 008165, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-concord-CXA-40-50-60-70-80-90-100-110-120-ISIM.pdf
+- Ideal Concord CXC48, ID P.I.No 87/AQ/340, PCDB 005977, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXC-48-70-94-116-ISIM.pdf
+- Ideal Concord CXC70, ID P.I.No 87/AQ/340, PCDB 005978, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXC-48-70-94-116-ISIM.pdf
+- Ideal Concord CXD40, ID P.I.No 87/AQ/103, PCDB 005957, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD50, ID P.I.No 87/AQ/103, PCDB 005958, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXD60, ID P.I.No 87/AQ/103, PCDB 005959, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-concord-cxd-40-100-installation-servicing-instructions-manual.pdf
+- Ideal Concord CXS 50/H, ID PI No. 87AQ103, PCDB 008907, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXS-40-H-ISIM.pdf
+- Ideal Concord CXS 60/H, ID PI No. 87AQ103, PCDB 008908, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXS-40-H-ISIM.pdf
+- Ideal Concord CXS40, ID P.I.No 87/AQ/103, PCDB 008158, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXS-40-H-ISIM.pdf
+- Ideal Concord CXS50, ID P.I.No 87/AQ/103, PCDB 008157, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXS-40-H-ISIM.pdf
+- Ideal Concord CXS60, ID P.I.No 87/AQ/103, PCDB 008156, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXS-40-H-ISIM.pdf
+- Ideal Concord CXSD 50/H, ID PI No. 87AQ103, PCDB 008916, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXSD-40-H-ISIM.pdf
+- Ideal Concord CXSD 60/H, ID PI No. 87AQ103, PCDB 008917, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXSD-40-H-ISIM.pdf
+- Ideal Concord CXSD40, ID P.I.No 87/AQ/103, PCDB 008149, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXSD-40-H-ISIM.pdf
+- Ideal Concord CXSD50, ID P.I.No 87/AQ/103, PCDB 008148, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXSD-40-H-ISIM.pdf
+- Ideal Concord CXSD60, ID P.I.No 87/AQ/103, PCDB 008147, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/Ideal-Concord-CXSD-40-H-ISIM.pdf
 - Ideal LOGIC COMBI C IE C24P IE, PCDB 018339, LPG | LPG | no manual online yet
 - Ideal LOGIC COMBI C IE C30P IE, PCDB 018340, LPG | LPG | no manual online yet
 - Ideal LOGIC HEAT HIE H24P IE, PCDB 018346, LPG | LPG | no manual online yet
@@ -5735,8 +5735,8 @@ Brand page: https://boilermanuals.com/brands/ideal.html
 - Ideal Mini C32 32kW Combi Boiler, ID 0694BM3420, PCDB 009801, Natural Gas | NG | no manual online yet
 - Ideal Mini S24 24kW System Boiler, ID 0694BM3420, PCDB 009156, Natural Gas | NG | no manual online yet
 - Ideal Mini S28 28kW System Boiler, ID 0694BM3420, PCDB 009155, Natural Gas | NG | no manual online yet
-- Ideal SERIES III GB 24 PROPANE, PCDB 018776, LPG | LPG | no manual online yet
-- Ideal SERIES III GB 30 PROPANE, PCDB 018777, LPG | LPG | no manual online yet
+- Ideal SERIES III GB 24 PROPANE, PCDB 018776, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-morco-3-gb24-morco-3-gb30-installation-servicing-instructions-manual.pdf
+- Ideal SERIES III GB 30 PROPANE, PCDB 018777, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-morco-3-gb24-morco-3-gb30-installation-servicing-instructions-manual.pdf
 - Ideal VOGUE C26P IE GEN2, PCDB 018351, LPG | LPG | no manual online yet
 - Ideal VOGUE C32P IE GEN2, PCDB 018352, LPG | LPG | no manual online yet
 - Ideal VOGUE C40P IE GEN2, PCDB 018353, LPG | LPG | no manual online yet
@@ -7073,7 +7073,6 @@ Brand page: https://boilermanuals.com/brands/potterton.html
 - Potterton Assure Heat 16 | GC 41-592-67 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-assure-heat-13-16-19-25-30-ISIM.pdf
 - Potterton Assure Heat 19 | GC 41-592-68 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-assure-heat-13-16-19-25-30-ISIM.pdf
 - Potterton Assure Heat 25 | GC 41-592-69 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-assure-heat-13-16-19-25-30-ISIM.pdf
-- Potterton Assure Heat 30 | GC 41-592-70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-assure-heat-13-16-19-25-30-ISIM.pdf
 - Potterton Assure Heat 30 | GC 41-592-70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/potterton-assure-heat-13-16-19-25-30-ISIM.pdf
 - Gold 24 System ErP | GC 41-592-40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-gold-system-18-24-28-erp-ISIM.pdf
 - Gold 28 System ErP | GC 41-592-41 | NG | Installation & Servicing: https://cdn.boilermanuals.com/potterton/Potterton-gold-system-18-24-28-erp-ISIM.pdf
