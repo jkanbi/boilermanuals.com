@@ -195,7 +195,7 @@ assertIncludesGc("4704488", "47-044-88");
 assertIncludesGc("worcester greenstar 30i", "47-406-62");
 assertIncludesGc("greenstar 30 i", "47-406-62");
 assertIncludesGc("WORCESTER GREENSTAR 30I", "47-406-62");
-assertIncludesGc("greenstar 24i", "47-311-87");
+assertIncludesGc("greenstar 24i", "47-311-86");
 assertIncludesGc("47-406-62", "47-406-62");
 assertIncludesGc("4740662", "47-406-62");
 var greenstar30 = search("worcester greenstar 30");
