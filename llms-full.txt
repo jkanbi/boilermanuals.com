@@ -5859,10 +5859,10 @@ Brand page: https://boilermanuals.com/brands/itho.html
 
 Brand page: https://boilermanuals.com/brands/jaguar.html
 
-- Jaguar 23Kw | Installation, Servicing & User: https://cdn.boilermanuals.com/jaguar/Jaguar-28-kW-wall-hung-combination-boiler-ISUM.pdf
-- Jaguar 28Kw | Installation, Servicing & User: https://cdn.boilermanuals.com/jaguar/Jaguar-28-kW-wall-hung-combination-boiler-ISUM.pdf
-- Jaguar 23, GC 47-047-16, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
-- Jaguar 28, GC 47-047-17, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
+- Jaguar 23Kw | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/jaguar/Jaguar-28-kW-wall-hung-combination-boiler-ISUM.pdf
+- Jaguar 28Kw | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/jaguar/Jaguar-28-kW-wall-hung-combination-boiler-ISUM.pdf
+- Jaguar 23, GC 47-047-16, Natural Gas | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
+- Jaguar 28, GC 47-047-17, Natural Gas | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/glow-worm/glow-worm-jaguar-combi-23kw-jaguar-combi-28kw-installation-servicing-instructions-manual.pdf
 
 ## Johnson & Starley boilers
 
@@ -10937,12 +10937,12 @@ Brand page: https://boilermanuals.com/brands/yorkpark.html
 
 Brand page: https://boilermanuals.com/brands/zanussi.html
 
-- Zanussi Ultra Combi 30 | GC 47-002-01 | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-ultra-combi-30-ultra-combi-35-installation-servicing-instructions-manual.pdf
-- Zanussi Ultra Combi 35 | GC 47-002-02 | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-ultra-combi-30-ultra-combi-35-installation-servicing-instructions-manual.pdf
-- Zanussi Ultra System 15 | GC 41-002-01 | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
-- Zanussi Ultra System 18 | GC 41-002-02 | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
-- Zanussi Ultra System 24 | GC 41-002-03 | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
-- Zanussi Ultra System 30 | GC 41-002-04 | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
+- Zanussi Ultra Combi 30 | GC 47-002-01 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-ultra-combi-30-ultra-combi-35-installation-servicing-instructions-manual.pdf
+- Zanussi Ultra Combi 35 | GC 47-002-02 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-ultra-combi-30-ultra-combi-35-installation-servicing-instructions-manual.pdf
+- Zanussi Ultra System 15 | GC 41-002-01 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
+- Zanussi Ultra System 18 | GC 41-002-02 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
+- Zanussi Ultra System 24 | GC 41-002-03 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
+- Zanussi Ultra System 30 | GC 41-002-04 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/zanussi/zanussi-system.compressed.pdf
 
 ## Danfoss heating controls
 
