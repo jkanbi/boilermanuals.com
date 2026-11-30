@@ -1019,7 +1019,7 @@ Brand page: https://boilermanuals.com/brands/atmos.html
 
 - Atmos 35C | NG/LPG | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN35.pdf
 - Atmos 40C | NG/LPG | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN35.pdf
-- Atmos Compact N15 B & C | NG/LPG | no manual online yet
+- Atmos Compact N15 B & C | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
 - Atmos Evoluzione Range | NG/LPG | no manual online yet
 - Atmos Flue & Design | None | no manual online yet
 - Atmos InterCombi HE32 - 2008 Revision | GC 47-249-01 | NG/LPG | no manual online yet
@@ -1027,7 +1027,7 @@ Brand page: https://boilermanuals.com/brands/atmos.html
 - Atmos InterOpen HE22 - 2008 Revision | GC 41-249-06 | NG/LPG | no manual online yet
 - Atmos InterOpen HE22 (2005) | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/atmos/Atmos-InterOpen-HE22-2005-ISIM.pdf
 - Atmos InterSystem HE26 - 2008 Revision | GC 41-249-05 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-he26-40.pdf
-- Atmos InterSystem HE26 (2005) | NG/LPG | no manual online yet
+- Atmos InterSystem HE26 (2005) | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-InterSystem-HE26Installation.pdf
 - Atmos M Series | NG/LPG | no manual online yet
 - Atmos Multi 24/80 | GC 41-249-02 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-Installation-Manual.pdf
 - Atmos Multi 24/80 Mk2 | GC 41-249-02 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-Installation-Manual.pdf
@@ -1038,13 +1038,13 @@ Brand page: https://boilermanuals.com/brands/atmos.html
 - Atmos Multi 32/80 [LPG] | GC 41-249-04 | LPG | no manual online yet
 - Atmos Multi 32/80 [NG] | GC 41-249-04 | NG | no manual online yet
 - Atmos Multi 38/80 [NG] | NG | no manual online yet
-- Atmos N30 K/B/C | NG/LPG | no manual online yet
+- Atmos N30 K/B/C | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
 - Atmos Solar | None | no manual online yet
 - Atmos Supercromo | no manual online yet
 - Atmos Multi 24/80 | Installation & Servicing: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-Installation-Manual.pdf
 - Atmos Multi 24/80 Plus | Installation & Servicing: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-Installation-Manual.pdf
 - Atmos Multi 32/80 Plus | Installation & Servicing: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-Installation-Manual.pdf
-- Atmos Multi 38/80 Plus | Installation & Servicing: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-Installation-Manual.pdf
+- Atmos Multi 38/80 Plus | NG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-Installation-Manual.pdf
 - Atmos N15B Central Heating Unit | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
 - Atmos N15C Central Heating Unit | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
 - Atmos N30K Combi Unit Unit | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
@@ -1052,12 +1052,12 @@ Brand page: https://boilermanuals.com/brands/atmos.html
 - Atmos N30C Central Heating Unit | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
 - Atmos 35C Central Heating Boiler | Oil | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN35.pdf
 - Atmos 40C Central Heating Boiler | Oil | Installation & User: https://cdn.boilermanuals.com/ariston/atmos-CompactN35.pdf
-- Atmos Intersystem HE26 | Installation: https://cdn.boilermanuals.com/ariston/atmos-InterSystem-HE26Installation.pdf
-- Atmos Intersystem HE40 C | GC 41-249-07 | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-he26-40.pdf
-- Atmos Multi Mk2 (24/80, 24/80 Plus, 32/80 Plus, 38/80 Plus) - User Manual (amended 18 Jun 2010) | NG/LPG | User Instructions: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-User-Manual.pdf
-- Atmos Compact Boiler N30C, PCDB 008593, Natural Gas | NG | no manual online yet
-- Atmos Compact Combi N30K, PCDB 008592, Natural Gas | NG | no manual online yet
-- Atmos Compact System Boiler N30B, PCDB 008591, Natural Gas | NG | no manual online yet
+- Atmos Intersystem HE26 | NG | Installation: https://cdn.boilermanuals.com/ariston/atmos-InterSystem-HE26Installation.pdf
+- Atmos Intersystem HE40 C | GC 41-249-07 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-he26-40.pdf
+- Atmos Multi Mk2 (24/80, 24/80 Plus, 32/80 Plus, 38/80 Plus) - User Manual (amended 18 Jun 2010) | NG | User Instructions: https://cdn.boilermanuals.com/ariston/Atmos-Multi-Mk2-User-Manual.pdf
+- Atmos Compact Boiler N30C, PCDB 008593, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
+- Atmos Compact Combi N30K, PCDB 008592, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
+- Atmos Compact System Boiler N30B, PCDB 008591, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ariston/atmos-CompactN15.pdf
 
 ## Baxi boilers
 
@@ -2354,8 +2354,8 @@ Brand page: https://boilermanuals.com/brands/daikin.html
 - Daikin D2CND 035 A4AA | no manual online yet
 - Daikin D2TND 028 A4AA | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
 - Daikin D2TND 035 A4AA | no manual online yet
-- Daikin D2CND 024 A1AA | no manual online yet
-- Daikin D2CND 024 A4AA | no manual online yet
+- Daikin D2CND 024 A1AA | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
+- Daikin D2CND 024 A4AA | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
 - Daikin D2TND 012 A4AA | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
 - Daikin D2TND 018 A4AA | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
 - Daikin D2TND 024 A4AA | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
@@ -2370,12 +2370,12 @@ Brand page: https://boilermanuals.com/brands/daikin.html
 - Daikin EHOBG 12 ABV1 | Installation: https://cdn.boilermanuals.com/daikin/daikin-EHOBG-A.pdf
 - Daikin EHOBG 18 ABV1 | Installation: https://cdn.boilermanuals.com/daikin/daikin-EHOBG-A.pdf
 - Daikin Altherma H Hybrid EHY2KOMB-A Gas Boiler Module (EHY2KOMB28AA / EHY2KOMB32AA) | Installation & User: https://cdn.boilermanuals.com/daikin/Daikin-Altherma-H-Hybrid-EHY2KOMB-A-Gas-Boiler-Module-Installation-Operation-Manual.pdf
-- Daikin D2CND024A4AA / Daikin D2CND024A4AA D2CND024A4AAS, GC 47-464-08, Natural Gas | no manual online yet
+- Daikin D2CND024A4AA / Daikin D2CND024A4AA D2CND024A4AAS, GC 47-464-08, Natural Gas | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
 - Daikin D2CND028A4AA / Daikin D2CND028A4AA D2CND028A4AAS, GC 47-464-10, Natural Gas | no manual online yet
 - Daikin D2CND035A4AA / Daikin D2CND035A4AA D2CND035A4AAS, GC 47-464-09, Natural Gas | no manual online yet
-- Daikin D2TND012A4AA, GC 41-464-03, Natural Gas | no manual online yet
-- Daikin D2TND018A4AA, GC 41-464-02, Natural Gas | no manual online yet
-- Daikin D2TND024A4AA, GC 41-464-01, Natural Gas | no manual online yet
+- Daikin D2TND012A4AA, GC 41-464-03, Natural Gas | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
+- Daikin D2TND018A4AA, GC 41-464-02, Natural Gas | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
+- Daikin D2TND024A4AA, GC 41-464-01, Natural Gas | Installation & Servicing: https://cdn.boilermanuals.com/daikin/Daikin-d2tnd-012-018-024-a1aa-a4aa-ISIM.pdf
 - Daikin D2TND028A4AA, GC 41-464-05, Natural Gas | no manual online yet
 - Daikin D2TND035A4AA, GC 41-464-04, Natural Gas | no manual online yet
 - Daikin EHYKOMB33AA / Daikin EHYKOMB33AA EHYKOMB33AAS, GC 47-464-01, Natural Gas | no manual online yet
@@ -3500,50 +3500,50 @@ Brand page: https://boilermanuals.com/brands/gem.html
 
 Brand page: https://boilermanuals.com/brands/geminox.html
 
-- Geminox FCX 22 C | None | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
-- Geminox FCX 30 C | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
-- Geminox FCX 22 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
-- Geminox FCX 30 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
-- Geminox THI 5-25 120 DC | https://cdn.boilermanuals.com/geminox/Geminox-THI-5-25-120-DC-ISIM.pdf
-- Geminox THI 2-17 C DC | https://cdn.boilermanuals.com/geminox/Geminox-THI-2-17-C-DC-ISIM.pdf
+- Geminox FCX 22 C | Oil | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
+- Geminox FCX 30 C | Oil | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
+- Geminox FCX 22 | Oil | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
+- Geminox FCX 30 | Oil | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
+- Geminox THI 5-25 120 DC | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-THI-5-25-120-DC-ISIM.pdf
+- Geminox THI 2-17 C DC | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-THI-2-17-C-DC-ISIM.pdf
 - Geminox THI 5-25 CD | no manual online yet
-- Geminox THI 0.9-9C | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 2-17 C/ THI 5-25C | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 5-25 M75V | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 10-50C | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thi-10-50c-ISIM.pdf
-- Geminox THI 10-35 SEP | Spare Parts: https://cdn.boilermanuals.com/geminox/Geminox-thi-10-50-c-SM.pdf
-- Geminox THI 2-17 B120 | Spare Parts: https://cdn.boilermanuals.com/geminox/Geminox-THI-2-17-B120-Service.pdf
-- Geminox THR 10-100 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-THR-10-100-ISIM.pdf
-- Geminox THR 10-50 | https://cdn.boilermanuals.com/geminox/Geminox-THR-10-50.pdf
-- Geminox THR 2-13 M75 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thr-2-13-thr-5-25-m75-ISIM.pdf
-- Geminox THR 5-25 M75 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thr-2-13-thr-5-25-m75-ISIM.pdf
-- Geminox THR 2-13 C/ THR 5-25C | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-thr-2-13-c-5-25-c-s-sep-ISIM.pdf
-- Geminox THR 5-25 S/ THR 5-25 SEP | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-thr-2-13-c-5-25-c-s-sep-ISIM.pdf
-- Geminox THRs | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-THRs-ISIM.pdf
+- Geminox THI 0.9-9C | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 2-17 C/ THI 5-25C | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 5-25 M75V | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 10-50C | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thi-10-50c-ISIM.pdf
+- Geminox THI 10-35 SEP | NG | Spare Parts: https://cdn.boilermanuals.com/geminox/Geminox-thi-10-50-c-SM.pdf
+- Geminox THI 2-17 B120 | NG | Spare Parts: https://cdn.boilermanuals.com/geminox/Geminox-THI-2-17-B120-Service.pdf
+- Geminox THR 10-100 | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-THR-10-100-ISIM.pdf
+- Geminox THR 10-50 | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-THR-10-50.pdf
+- Geminox THR 2-13 M75 | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thr-2-13-thr-5-25-m75-ISIM.pdf
+- Geminox THR 5-25 M75 | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thr-2-13-thr-5-25-m75-ISIM.pdf
+- Geminox THR 2-13 C/ THR 5-25C | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-thr-2-13-c-5-25-c-s-sep-ISIM.pdf
+- Geminox THR 5-25 S/ THR 5-25 SEP | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-thr-2-13-c-5-25-c-s-sep-ISIM.pdf
+- Geminox THRs | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-THRs-ISIM.pdf
 - Geminox USA/CA | no manual online yet
-- Geminox Merite ZEM 2-17 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-merite-zem-2-17-5-25-c-sep-ISIM.pdf
-- Geminox Merite ZEM 5-25 C | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-merite-zem-2-17-5-25-c-sep-ISIM.pdf
-- Geminox Merite ZEM 5-25 SEP | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-merite-zem-2-17-5-25-c-sep-ISIM.pdf
+- Geminox Merite ZEM 2-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-merite-zem-2-17-5-25-c-sep-ISIM.pdf
+- Geminox Merite ZEM 5-25 C | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-merite-zem-2-17-5-25-c-sep-ISIM.pdf
+- Geminox Merite ZEM 5-25 SEP | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-merite-zem-2-17-5-25-c-sep-ISIM.pdf
 - Geminox Microstar MZ 20-40 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-microstar-mz-20-40-ISIM.pdf
 - Geminox Microstar MZ 22c | GC 41-851-01 | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-microstar-mz-22c-installation-servicing-instructions-manual.pdf
-- Geminox Mydens domestic | Installation, Servicing & User: https://cdn.boilermanuals.com/geminox/Geminox-mydens.pdf
+- Geminox Mydens domestic | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/geminox/Geminox-mydens.pdf
 - THi2-17 B 120 DUO DC | no manual online yet
 - THi5-25 B 120 DUO DC | no manual online yet
 - Geminox Microstar MZ 22c | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-microstar-mz-22c-installation-servicing-instructions-manual.pdf
 - Geminox FCX, PCDB 009517, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-fcx-22-30-c-ISIM.pdf
-- Geminox THI 0.9-9 C, PCDB 009800, Natural Gas | NG | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 10-50 C, PCDB 009793, Natural Gas | NG | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 2-13 C, PCDB 009799, Natural Gas | NG | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 5-25 C, PCDB 009798, Natural Gas | NG | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 5-25 C DC, PCDB 010251, Natural Gas | NG | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 5-25 M75, PCDB 009794, Natural Gas | NG | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
-- Geminox THI 5-25 SEP, PCDB 009797, Natural Gas | NG | https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 0.9-9 C, PCDB 009800, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 10-50 C, PCDB 009793, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 2-13 C, PCDB 009799, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 5-25 C, PCDB 009798, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 5-25 C DC, PCDB 010251, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 5-25 M75, PCDB 009794, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 5-25 SEP, PCDB 009797, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
 - Geminox Astrane 30S FIOUL, PCDB 010252, Oil | Oil | no manual online yet
-- Geminox THI 2-13 M75 V, PCDB 009795, Natural Gas | NG | no manual online yet
-- Geminox THI 5-25S, PCDB 009796, Natural Gas | NG | no manual online yet
-- Geminox THR 2-13C, ID 2-13C, PCDB 009163, Natural Gas | NG | no manual online yet
-- Geminox THR 5-25S, ID 5-25S, PCDB 008524, Natural Gas | NG | no manual online yet
-- Geminox THR 5-25SEP, ID 5-25SEP, PCDB 008523, Natural Gas | NG | no manual online yet
+- Geminox THI 2-13 M75 V, PCDB 009795, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THI 5-25S, PCDB 009796, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thi-0.9-c-9-2-17-c-5-25-c-5-25-m75-ISIM.pdf
+- Geminox THR 2-13C, ID 2-13C, PCDB 009163, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-thr-2-13-c-5-25-c-s-sep-ISIM.pdf
+- Geminox THR 5-25S, ID 5-25S, PCDB 008524, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-thr-2-13-c-5-25-c-s-sep-ISIM.pdf
+- Geminox THR 5-25SEP, ID 5-25SEP, PCDB 008523, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/geminox-thr-2-13-c-5-25-c-s-sep-ISIM.pdf
 
 ## Gerkros boilers
 
@@ -5905,42 +5905,42 @@ Brand page: https://boilermanuals.com/brands/johnson-starley.html
 
 Brand page: https://boilermanuals.com/brands/junkers-bosch.html
 
-- Junkers Cerapur 9000i | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-updated-cerapur-9000i.pdf
-- Junkers Ceraclass Excellence user manuals | User Instructions: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-ceraclass-excellence-user-manuals-user-manual.pdf
-- Junkers Ceraclass midi ZS 24-2 DHAE 23 | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
-- Junkers Ceraclass midi ZS 24-2 DHAE 31 | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
-- Junkers Ceraclass midi ZW 24-2 DHAE 23 | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
-- Junkers Ceraclass midi ZW 24-2 DHAE 31 | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
-- Junkers Cerastar-Ceramini ZSR24-5KE | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
-- Junkers Cerastar-Ceramini ZWR18-5KE | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
-- Junkers Cerastar-Ceramini ZWR24-5KE | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
-- Junkers Cerastar-Ceramini ZSR5/11-5KE | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
-- Junkers Euromaxx ZWC 24-1 MF 2A 23 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Euromaxx ZWC 28-1 MF 2A 31 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Euromaxx ZWC 24-1 MF 2A 23 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Euromaxx ZWC 28-1 MF 2A 31 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Euromaxx ZC 24-1 MFA 23 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Euromaxx ZC 24-1 MFA 31 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Euromaxx ZC 24-1 MFA 23 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Euromaxx ZC 24-1 MFA 31 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
-- Junkers Eurostar ZWE 24-4 MFA23 | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-eurostar-zwe.pdf
-- Junkers Eurostar ZWE 24-4 MFA31 | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-eurostar-zwe.pdf
-- Junkers Eurostar ZWE 28-4 MFA23 | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-eurostar-zwe.pdf
-- Junkers miniMAXX WR11-2B | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wr11-2b-junkers-minimaxx-wr-14-2b-junkers-minimaxx-wr-18-2b-installation-servicing-instructions-manual.pdf
-- Junkers miniMAXX WR 14-2B | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wr11-2b-junkers-minimaxx-wr-14-2b-junkers-minimaxx-wr-18-2b-installation-servicing-instructions-manual.pdf
-- Junkers miniMAXX WR 18-2B | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wr11-2b-junkers-minimaxx-wr-14-2b-junkers-minimaxx-wr-18-2b-installation-servicing-instructions-manual.pdf
-- Junkers miniMAXX WRD 11-2G | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wrd-11-2g-junkers-minimaxx-wrd-14-2g-junkers-minimaxx-wrd-18-2g-installation-servicing-instructions-manual.pdf
-- Junkers miniMAXX WRD 14-2G | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wrd-11-2g-junkers-minimaxx-wrd-14-2g-junkers-minimaxx-wrd-18-2g-installation-servicing-instructions-manual.pdf
-- Junkers miniMAXX WRD 18-2G | https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wrd-11-2g-junkers-minimaxx-wrd-14-2g-junkers-minimaxx-wrd-18-2g-installation-servicing-instructions-manual.pdf
-- Junkers Multipoint W250K-T1 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
-- Junkers Multipoint W325K-T1 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
-- Junkers Multipoint W400K-T1 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
-- Junkers Multipoint W400K-T2 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
-- Junkers Superpure KBR 120 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
-- Junkers Superpure KBR 160 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
-- Junkers Superpure KBR 200 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
-- Junkers Superpure KBR 240 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
-- Junkers Superpure KBR 280 | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
+- Junkers Cerapur 9000i | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-updated-cerapur-9000i.pdf
+- Junkers Ceraclass Excellence user manuals | NG/LPG | User Instructions: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-ceraclass-excellence-user-manuals-user-manual.pdf
+- Junkers Ceraclass midi ZS 24-2 DHAE 23 | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
+- Junkers Ceraclass midi ZS 24-2 DHAE 31 | LPG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
+- Junkers Ceraclass midi ZW 24-2 DHAE 23 | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
+- Junkers Ceraclass midi ZW 24-2 DHAE 31 | LPG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-2-24-ceraclass-dhae-junkers-midi-zs-23-31-zw-installation-servicing-instructions-manual.pdf
+- Junkers Cerastar-Ceramini ZSR24-5KE | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
+- Junkers Cerastar-Ceramini ZWR18-5KE | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
+- Junkers Cerastar-Ceramini ZWR24-5KE | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
+- Junkers Cerastar-Ceramini ZSR5/11-5KE | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-cerastar-ceramini.pdf
+- Junkers Euromaxx ZWC 24-1 MF 2A 23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Euromaxx ZWC 28-1 MF 2A 31 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Euromaxx ZWC 24-1 MF 2A 23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Euromaxx ZWC 28-1 MF 2A 31 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Euromaxx ZC 24-1 MFA 23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Euromaxx ZC 24-1 MFA 31 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Euromaxx ZC 24-1 MFA 23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Euromaxx ZC 24-1 MFA 31 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-1-euromaxx-junkers-zwc-24-mf-2a-23-28-31-zc-mfa-installation-servicing-instructions-manual.pdf
+- Junkers Eurostar ZWE 24-4 MFA23 | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-eurostar-zwe.pdf
+- Junkers Eurostar ZWE 24-4 MFA31 | LPG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-eurostar-zwe.pdf
+- Junkers Eurostar ZWE 28-4 MFA23 | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-eurostar-zwe.pdf
+- Junkers miniMAXX WR11-2B | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wr11-2b-junkers-minimaxx-wr-14-2b-junkers-minimaxx-wr-18-2b-installation-servicing-instructions-manual.pdf
+- Junkers miniMAXX WR 14-2B | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wr11-2b-junkers-minimaxx-wr-14-2b-junkers-minimaxx-wr-18-2b-installation-servicing-instructions-manual.pdf
+- Junkers miniMAXX WR 18-2B | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wr11-2b-junkers-minimaxx-wr-14-2b-junkers-minimaxx-wr-18-2b-installation-servicing-instructions-manual.pdf
+- Junkers miniMAXX WRD 11-2G | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wrd-11-2g-junkers-minimaxx-wrd-14-2g-junkers-minimaxx-wrd-18-2g-installation-servicing-instructions-manual.pdf
+- Junkers miniMAXX WRD 14-2G | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wrd-11-2g-junkers-minimaxx-wrd-14-2g-junkers-minimaxx-wrd-18-2g-installation-servicing-instructions-manual.pdf
+- Junkers miniMAXX WRD 18-2G | NG | Manual: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-minimaxx-wrd-11-2g-junkers-minimaxx-wrd-14-2g-junkers-minimaxx-wrd-18-2g-installation-servicing-instructions-manual.pdf
+- Junkers Multipoint W250K-T1 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
+- Junkers Multipoint W325K-T1 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
+- Junkers Multipoint W400K-T1 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
+- Junkers Multipoint W400K-T2 | NG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-multipoint-w250k-t1-w325k-w400k-t2-installation-servicing-instructions-manual.pdf
+- Junkers Superpure KBR 120 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
+- Junkers Superpure KBR 160 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
+- Junkers Superpure KBR 200 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
+- Junkers Superpure KBR 240 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
+- Junkers Superpure KBR 280 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/junkers-bosch/junkers-bosch-junkers-kbr-superpure-120-160-200-240-280-installation-servicing-instructions-manual.pdf
 
 ## Keston boilers
 
@@ -6093,45 +6093,45 @@ Brand page: https://boilermanuals.com/brands/kwb.html
 
 Brand page: https://boilermanuals.com/brands/laars.html
 
-- Laars Mighty Therm HH + PH size 500-1825 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-ph-size-500-1825-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm HH + PH size 175-400 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-ph-size-175-400-mighty-therm-hh-ph-175-400-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm HH size 2000-5000 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-size-2000-5000-mighty-therm-hh-2000-5000-installation-servicing-instructions-manual.pdf
-- Laars Endurance | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-endurance-endurance-ebp-edp-and-edn-installation-servicing-instructions-manual.pdf
-- Laars Addendum to Mighty Therm 2 manual | https://cdn.boilermanuals.com/laars/laars-addendum-to-mighty-therm-2-manual-installation-servicing-instructions-manual.pdf
-- Laars Mascot 11 Modulating Boiler LMH 125 MBTU/A | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-11-125-a-boiler-mascot-mbtu-modulating-lmh-combination-lmc-installation-servicing-instructions-manual.pdf
-- Laars Mascot 11 Combination Boiler LMC 125 MBTU/A | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-11-125-a-boiler-mascot-mbtu-modulating-lmh-combination-lmc-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm HH + PH size 500-1825 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-ph-size-500-1825-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm HH + PH size 175-400 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-ph-size-175-400-mighty-therm-hh-ph-175-400-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm HH size 2000-5000 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-size-2000-5000-mighty-therm-hh-2000-5000-installation-servicing-instructions-manual.pdf
+- Laars Endurance | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-endurance-endurance-ebp-edp-and-edn-installation-servicing-instructions-manual.pdf
+- Laars Addendum to Mighty Therm 2 manual | Manual: https://cdn.boilermanuals.com/laars/laars-addendum-to-mighty-therm-2-manual-installation-servicing-instructions-manual.pdf
+- Laars Mascot 11 Modulating Boiler LMH 125 MBTU/A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-11-125-a-boiler-mascot-mbtu-modulating-lmh-combination-lmc-installation-servicing-instructions-manual.pdf
+- Laars Mascot 11 Combination Boiler LMC 125 MBTU/A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-11-125-a-boiler-mascot-mbtu-modulating-lmh-combination-lmc-installation-servicing-instructions-manual.pdf
 - Laars Mighty Therm 2 Hydronic Boiler MT2H | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-2-hydronic-boiler-mt2h-water-heater-mt2v-size-200-300-400-installation-servicing-instructions-manual.pdf
-- Laars Water Heater MT2V size 200,300,400 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-2-hydronic-boiler-mt2h-water-heater-mt2v-size-200-300-400-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm Volume Water Heater | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-volume-water-heater-models-vw-pw-and-iw-500-1825-installation-servicing-instructions-manual.pdf
-- Models VW, PW and IW 500-1825 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-volume-water-heater-models-vw-pw-and-iw-500-1825-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm VW + PW 175-400 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-vw-pw-175-400-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm VW 2000-5000 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-vw-2000-5000-installation-servicing-instructions-manual.pdf
-- Laars Mighty Stack TL80-199 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-stack-tl80-199-installation-servicing-instructions-manual.pdf
-- Laars Mighty Stack TL00-199 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-stack-tl00-199-installation-servicing-instructions-manual.pdf
+- Laars Water Heater MT2V size 200,300,400 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-2-hydronic-boiler-mt2h-water-heater-mt2v-size-200-300-400-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm Volume Water Heater | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-volume-water-heater-models-vw-pw-and-iw-500-1825-installation-servicing-instructions-manual.pdf
+- Models VW, PW and IW 500-1825 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-volume-water-heater-models-vw-pw-and-iw-500-1825-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm VW + PW 175-400 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-vw-pw-175-400-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm VW 2000-5000 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-vw-2000-5000-installation-servicing-instructions-manual.pdf
+- Laars Mighty Stack TL80-199 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-stack-tl80-199-installation-servicing-instructions-manual.pdf
+- Laars Mighty Stack TL00-199 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-stack-tl00-199-installation-servicing-instructions-manual.pdf
 - Laars Mighty Therm Pool Heating Boiler AP 500-1825 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-pool-heating-boiler-ap-500-1825-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm AP 2000-5000 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-ap-2000-5000-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm AP 2000-5000 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-ap-2000-5000-installation-servicing-instructions-manual.pdf
 - Laars Heat Exchanger Replacement:- | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-heat-exchanger-replacement-hydronic-boilers-volume-water-pool-heaters-175-000-5000-installation-servicing-instructions-manual.pdf
 - Hydronic Boilers | Oil | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-heat-exchanger-replacement-hydronic-boilers-volume-water-pool-heaters-175-000-5000-installation-servicing-instructions-manual.pdf
 - Volume Water | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-heat-exchanger-replacement-hydronic-boilers-volume-water-pool-heaters-175-000-5000-installation-servicing-instructions-manual.pdf
 - Pool Heaters 175,000-5000,000 | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-heat-exchanger-replacement-hydronic-boilers-volume-water-pool-heaters-175-000-5000-installation-servicing-instructions-manual.pdf
 - Laars Venter MV1, MV2 175-400 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-venter-mv1-mv2-175-400-installation-servicing-instructions-manual.pdf
-- Laars Modulating Controls MC4 + MC4 BAC | https://cdn.boilermanuals.com/laars/laars-modulating-controls-mc4-mc4-bac-installation-servicing-instructions-manual.pdf
-- Laars MC Extension Box | https://cdn.boilermanuals.com/laars/laars-mc-extension-box-installation-servicing-instructions-manual.pdf
+- Laars Modulating Controls MC4 + MC4 BAC | Manual: https://cdn.boilermanuals.com/laars/laars-modulating-controls-mc4-mc4-bac-installation-servicing-instructions-manual.pdf
+- Laars MC Extension Box | Manual: https://cdn.boilermanuals.com/laars/laars-mc-extension-box-installation-servicing-instructions-manual.pdf
 - Laars Modulating Controls M4 + M4 Ext | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-modulating-controls-m4-m4-ext-installation-servicing-instructions-manual.pdf
 - Laars Condensing + Non-condensing Boiler Controls :- | Oil | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-condensing-non-boiler-controls-m4-cnc-ext-mighty-venter-power-cent-system-installation-servicing-instructions-manual.pdf
 - M4-CNC M4 Ext | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-condensing-non-boiler-controls-m4-cnc-ext-mighty-venter-power-cent-system-installation-servicing-instructions-manual.pdf
 - Laars Mighty Venter Power Cent System | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-condensing-non-boiler-controls-m4-cnc-ext-mighty-venter-power-cent-system-installation-servicing-instructions-manual.pdf
 - Models MV2, MV3, MV4, MV5 500-1825 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-models-mv2-mv3-mv4-mv5-500-1825-installation-servicing-instructions-manual.pdf
-- Laars Combi Heat LCH 504T | https://cdn.boilermanuals.com/laars/laars-combi-heat-lch-504t-lars-combi-heat-lch-75t-installation-servicing-instructions-manual.pdf
-- Lars Combi Heat LCH 75T | https://cdn.boilermanuals.com/laars/laars-combi-heat-lch-504t-lars-combi-heat-lch-75t-installation-servicing-instructions-manual.pdf
-- Laars Combi Heat TTW | https://cdn.boilermanuals.com/laars/laars-combi-heat-ttw-installation-servicing-instructions-manual.pdf
-- Laars Everhot IGI-180R + IGI 180C | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-everhot-igi-180r-igi-180c-installation-servicing-instructions-manual.pdf
-- Laars Everhot IGE-199R + IGE 199C | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-everhot-ige-199r-ige-199c-installation-servicing-instructions-manual.pdf
-- Laars Indirect Fired Water Heater | https://cdn.boilermanuals.com/laars/laars-indirect-fired-water-heater-installation-servicing-instructions-manual.pdf
+- Laars Combi Heat LCH 504T | NG | Manual: https://cdn.boilermanuals.com/laars/laars-combi-heat-lch-504t-lars-combi-heat-lch-75t-installation-servicing-instructions-manual.pdf
+- Laars Combi Heat LCH 75T | NG | Manual: https://cdn.boilermanuals.com/laars/laars-combi-heat-lch-504t-lars-combi-heat-lch-75t-installation-servicing-instructions-manual.pdf
+- Laars Combi Heat TTW | NG | Manual: https://cdn.boilermanuals.com/laars/laars-combi-heat-ttw-installation-servicing-instructions-manual.pdf
+- Laars Everhot IGI-180R + IGI 180C | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-everhot-igi-180r-igi-180c-installation-servicing-instructions-manual.pdf
+- Laars Everhot IGE-199R + IGE 199C | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-everhot-ige-199r-ige-199c-installation-servicing-instructions-manual.pdf
+- Laars Indirect Fired Water Heater | NG | Manual: https://cdn.boilermanuals.com/laars/laars-indirect-fired-water-heater-installation-servicing-instructions-manual.pdf
 - Laars Everhot Flue System | Installation & Servicing: https://cdn.boilermanuals.com/laars/laars-everhot-flue-system-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm HH + PH 175-400 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-ph-size-175-400-mighty-therm-hh-ph-175-400-installation-servicing-instructions-manual.pdf
-- Laars Mighty Therm HH 2000-5000 | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-size-2000-5000-mighty-therm-hh-2000-5000-installation-servicing-instructions-manual.pdf
-- Laars Endurance EBP, EDP and EDN | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-endurance-endurance-ebp-edp-and-edn-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm HH + PH 175-400 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-ph-size-175-400-mighty-therm-hh-ph-175-400-installation-servicing-instructions-manual.pdf
+- Laars Mighty Therm HH 2000-5000 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-mighty-therm-hh-size-2000-5000-mighty-therm-hh-2000-5000-installation-servicing-instructions-manual.pdf
+- Laars Endurance EBP, EDP and EDN | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/laars/laars-endurance-endurance-ebp-edp-and-edn-installation-servicing-instructions-manual.pdf
 
 ## Lamborghini boilers
 
@@ -6270,9 +6270,9 @@ Brand page: https://boilermanuals.com/brands/maxol.html
 - Maxol Microsystem 402RF, PCDB 004167, Natural Gas | NG | no manual online yet
 - Maxol Microsystem 502MDF, PCDB 004169, Natural Gas | NG | no manual online yet
 - Maxol Microsystem 502RF, PCDB 004166, Natural Gas | NG | no manual online yet
-- Maxol Microturbo 402MDF, PCDB 004170, Natural Gas | NG | no manual online yet
-- Maxol Microturbo 502MDF, PCDB 004172, Natural Gas | NG | no manual online yet
-- Maxol Microturbo 502RF, PCDB 004173, Natural Gas | NG | no manual online yet
+- Maxol Microturbo 402MDF, PCDB 004170, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/maxol/Maxol-Microturbo-402.pdf
+- Maxol Microturbo 502MDF, PCDB 004172, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/maxol/Maxol-Microturbo-402.pdf
+- Maxol Microturbo 502RF, PCDB 004173, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/maxol/Maxol-Microturbo-402.pdf
 - Maxol Morocco 20, PCDB 004163, Natural Gas | NG | no manual online yet
 - Maxol Morocco 30, PCDB 004164, Natural Gas | NG | no manual online yet
 - Maxol Morocco 40, PCDB 004165, Natural Gas | NG | no manual online yet
