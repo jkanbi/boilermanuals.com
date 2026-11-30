@@ -6832,14 +6832,14 @@ Brand page: https://boilermanuals.com/brands/navien.html
 - Navien NCB-23 LHWE LPG | GC 41-709-06 | LPG | Installation & User: https://cdn.boilermanuals.com/navien/NCB-ErPSystemInstallationOperationManualEng.pdf
 - Navien NCB-28 LHWE LPG | GC 41-709-07 | LPG | Installation & User: https://cdn.boilermanuals.com/navien/NCB-ErPSystemInstallationOperationManualEng.pdf
 - Navien NCB-33 LHWE LPG | GC 41-709-08 | LPG | Installation & User: https://cdn.boilermanuals.com/navien/NCB-ErPSystemInstallationOperationManualEng.pdf
-- Navien NCB-24 LDWE | GC 47-709-01 | NG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
-- Navien NCB-28 LDWE | GC 47-709-02 | NG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
-- Navien NCB-34 LDWE | GC 47-709-03 | NG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
-- Navien NCB-40 LDWE | GC 47-709-04 | NG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
-- Navien NCB-24 LDWE LPG | GC 47-709-05 | LPG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
-- Navien NCB-28 LDWE LPG | GC 47-709-06 | LPG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
-- Navien NCB-34 LDWE LPG | GC 47-709-07 | LPG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
-- Navien NCB-40 LDWE LPG | GC 47-709-08 | LPG | https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-24 LDWE | GC 47-709-01 | NG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-28 LDWE | GC 47-709-02 | NG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-34 LDWE | GC 47-709-03 | NG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-40 LDWE | GC 47-709-04 | NG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-24 LDWE LPG | GC 47-709-05 | LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-28 LDWE LPG | GC 47-709-06 | LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-34 LDWE LPG | GC 47-709-07 | LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
+- Navien NCB-40 LDWE LPG | GC 47-709-08 | LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-combi-ncb-24-28-34-40-ldwe-ISIM.pdf
 - Navien NCB 24LSWE Installation Manual | NG | Installation & User: https://cdn.boilermanuals.com/navien/Navien-ncb-24-28-34-40-lswe-IIM.pdf
 - Navien NCB 28LSWE Installation Manual | NG | Installation & User: https://cdn.boilermanuals.com/navien/Navien-ncb-24-28-34-40-lswe-IIM.pdf
 - Navien NCB 34LSWE Installation Manual | NG | Installation & User: https://cdn.boilermanuals.com/navien/Navien-ncb-24-28-34-40-lswe-IIM.pdf
@@ -6874,10 +6874,10 @@ Brand page: https://boilermanuals.com/brands/navien.html
 - Navien LCB 700 System 28 LSX | Installation, Servicing & User: https://cdn.boilermanuals.com/navien/navien-700-lcb-combi-21-lc-lcx-28-36-regular-rs-rsx-system-ls-lsx-installation-servicing-instructions-manual.pdf
 - Navien LCB 700 System 36 LS | Installation, Servicing & User: https://cdn.boilermanuals.com/navien/navien-700-lcb-combi-21-lc-lcx-28-36-regular-rs-rsx-system-ls-lsx-installation-servicing-instructions-manual.pdf
 - Navien LCB 700 System 36 LSX | Installation, Servicing & User: https://cdn.boilermanuals.com/navien/navien-700-lcb-combi-21-lc-lcx-28-36-regular-rs-rsx-system-ls-lsx-installation-servicing-instructions-manual.pdf
-- Navien NCB-H combi Boilers | Oil | https://cdn.boilermanuals.com/navien/navien-ncb-h-combi-boilers-installation-servicing-instructions-manual.pdf
-- Navien NCB 300-28K insallation | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
-- Navien NCB 300-37K installation | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
-- Navien NCB 300-41K installation | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
+- Navien NCB-H combi Boilers | NG / LPG | Manual: https://cdn.boilermanuals.com/navien/navien-ncb-h-combi-boilers-installation-servicing-instructions-manual.pdf
+- Navien NCB 300-28K installation | NG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
+- Navien NCB 300-37K installation | NG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
+- Navien NCB 300-41K installation | NG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
 - Navien NCB 300-28K LPG installation | LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
 - Navien NCB 300-37K LPG installation | LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
 - Navien NCB 300-41K LPG installation | LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB300_Combi_Installation.pdf
@@ -6886,10 +6886,10 @@ Brand page: https://boilermanuals.com/brands/navien.html
 - Navien NCB 700 on 35/54K | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB_700_combi_on.pdf
 - Navien NCB 700 on 25+/42K LPG | LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB_700_combi_on.pdf
 - Navien NCB 700 on 35/54K LPG | LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB_700_combi_on.pdf
-- Navien NCB700-42C | https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
-- Navien NCB700-54C | https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
-- Navien NCB700-42C LPG | LPG | https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
-- Navien NCB700-54C LPG | LPG | https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
+- Navien NCB700-42C | Manual: https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
+- Navien NCB700-54C | Manual: https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
+- Navien NCB700-42C LPG | LPG | Manual: https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
+- Navien NCB700-54C LPG | LPG | Manual: https://cdn.boilermanuals.com/navien/navien-ncb700-42c-54c-installation-servicing-instructions-manual.pdf
 - Navien NCB500-1.5S/37K | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB500-Combi-CE-GB-Installation-Operation-Manual-EN-220225-4.pdf
 - Navien NCB500-2.5S/41K | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB500-Combi-CE-GB-Installation-Operation-Manual-EN-220225-4.pdf
 - Navien NCB500-1.5S/37K LPG | LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB500-Combi-CE-GB-Installation-Operation-Manual-EN-220225-4.pdf
@@ -6902,8 +6902,8 @@ Brand page: https://boilermanuals.com/brands/navien.html
 - Navien NCB 28L SWE Service | Servicing: https://cdn.boilermanuals.com/navien/Navien-ncb-24-28-34-40-lswe-SM.pdf
 - Navien NCB 34L SWE Service | Servicing: https://cdn.boilermanuals.com/navien/Navien-ncb-24-28-34-40-lswe-SM.pdf
 - Navien NCB 40L SWE Service | Servicing: https://cdn.boilermanuals.com/navien/Navien-ncb-24-28-34-40-lswe-SM.pdf
-- Navien NCM-1130HH | https://cdn.boilermanuals.com/navien/navien-NCM-1130HH_INSTALLATION-MANUAL_ENG_v2.2.pdf
-- Navien NFC-H Combi Boilers | Oil | Installation & Servicing: https://cdn.boilermanuals.com/navien/navien-nfc-h-combi-boilers-installation-servicing-instructions-manual.pdf
+- Navien NCM-1130HH | Manual: https://cdn.boilermanuals.com/navien/navien-NCM-1130HH_INSTALLATION-MANUAL_ENG_v2.2.pdf
+- Navien NFC-H Combi Boilers | NG / LPG | Installation & Servicing: https://cdn.boilermanuals.com/navien/navien-nfc-h-combi-boilers-installation-servicing-instructions-manual.pdf
 - Navien LCB700 Blue Flame Oil Boiler (all models) - 2020 edition (27 Mar 2020) | Oil | Installation & User: https://cdn.boilermanuals.com/navien/navien-lcb700-blue-flame-oil-boiler-installation-operation-manual-2020.pdf
 - Navien LCB700 LCB700-21LC, PCDB 018998, Oil | Oil | Installation & User: https://cdn.boilermanuals.com/navien/navien-lcb700-blue-flame-oil-boiler-installation-operation-manual-2020.pdf
 - Navien LCB700 LCB700-21LCX, PCDB 018989, Oil | Oil | Installation & User: https://cdn.boilermanuals.com/navien/navien-lcb700-blue-flame-oil-boiler-installation-operation-manual-2020.pdf
@@ -6931,12 +6931,12 @@ Brand page: https://boilermanuals.com/brands/navien.html
 - Navien NCB700 NCB700-2S+/42K / Navien NCB700 NCB700-2S+/42k, PCDB 019149 / 019150, Natural Gas / LPG | NG/LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB_700_combi_on.pdf
 - Navien NCB700 NCB700-3S/54K, PCDB 019151 / 019152, Natural Gas / LPG | NG/LPG | Installation & User: https://cdn.boilermanuals.com/navien/navien-NCB_700_combi_on.pdf
 - Navien NCB300 NCB300-30K, GC 47-709-17, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/navien/Navien-NCB300-30K-ISIM.pdf
-- Navien NCB500 NCB500-15K System, GC 41-709-09, Natural Gas / LPG | NG/LPG | https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
-- Navien NCB500 NCB500-18K System, GC 41-709-10, Natural Gas / LPG | NG/LPG | https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
-- Navien NCB500 NCB500-1S+/30K, GC 47-709-18, Natural Gas / LPG | NG/LPG | https://cdn.boilermanuals.com/navien/Navien-NCB500-1S-30K-32K-ISIM.pdf
-- Navien NCB500 NCB500-24K System, GC 41-709-11, Natural Gas / LPG | NG/LPG | https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
-- Navien NCB500 NCB500-30K System, GC 41-709-12, Natural Gas / LPG | NG/LPG | https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
-- Navien NCB500 NCB500-1S+/32K, PCDB 019160 / 019161, Natural Gas / LPG | NG/LPG | https://cdn.boilermanuals.com/navien/Navien-NCB500-1S-30K-32K-ISIM.pdf
+- Navien NCB500 NCB500-15K System, GC 41-709-09, Natural Gas / LPG | NG/LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
+- Navien NCB500 NCB500-18K System, GC 41-709-10, Natural Gas / LPG | NG/LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
+- Navien NCB500 NCB500-1S+/30K, GC 47-709-18, Natural Gas / LPG | NG/LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-NCB500-1S-30K-32K-ISIM.pdf
+- Navien NCB500 NCB500-24K System, GC 41-709-11, Natural Gas / LPG | NG/LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
+- Navien NCB500 NCB500-30K System, GC 41-709-12, Natural Gas / LPG | NG/LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-NCB500-15K-System-18K-24K-30K-ISIM.pdf
+- Navien NCB500 NCB500-1S+/32K, PCDB 019160 / 019161, Natural Gas / LPG | NG/LPG | Manual: https://cdn.boilermanuals.com/navien/Navien-NCB500-1S-30K-32K-ISIM.pdf
 - Navien NCN-21K, PCDB 016380 / 016381, Natural Gas / LPG | NG/LPG | no manual online yet
 - Navien NCN-25K, PCDB 016382 / 016383, Natural Gas / LPG | NG/LPG | no manual online yet
 - Navien NCN-32K, PCDB 016384 / 016385, Natural Gas / LPG | NG/LPG | no manual online yet
