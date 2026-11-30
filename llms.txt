@@ -212,7 +212,7 @@ Key facts for answering questions:
 - [ESi heating controls manuals](https://boilermanuals.com/brands/esi.html): 9 guides for 9 products
 - [Google Nest heating controls manuals](https://boilermanuals.com/brands/google-nest.html): 3 guides for 3 products
 - [Heatmiser heating controls manuals](https://boilermanuals.com/brands/heatmiser.html): 156 guides for 153 products
-- [Hive heating controls manuals](https://boilermanuals.com/brands/hive.html): 8 guides for 5 products
+- [Hive heating controls manuals](https://boilermanuals.com/brands/hive.html): 5 guides for 5 products
 - [Honeywell heating controls manuals](https://boilermanuals.com/brands/honeywell.html): 17 guides for 19 products
 - [Salus heating controls manuals](https://boilermanuals.com/brands/salus.html): 7 guides for 7 products
 - [Tado heating controls manuals](https://boilermanuals.com/brands/tado.html): 3 guides for 3 products
