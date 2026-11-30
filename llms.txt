@@ -116,7 +116,7 @@ Key facts for answering questions:
 - [Viessmann boiler manuals](https://boilermanuals.com/brands/viessmann.html): 35 manuals covering 184 of 199 models
 - [Vokera boiler manuals](https://boilermanuals.com/brands/vokera.html): 89 manuals covering 231 of 252 models
 - [Warmflow boiler manuals](https://boilermanuals.com/brands/warmflow.html): 7 manuals covering 109 of 119 models
-- [Warmhas boiler manuals](https://boilermanuals.com/brands/warmhaus.html): 1 manual covering 11 of 14 models
+- [Warmhaus boiler manuals](https://boilermanuals.com/brands/warmhaus.html): 1 manual covering 11 of 14 models
 - [Weil-McLain boiler manuals](https://boilermanuals.com/brands/weil-mclain.html): 28 manuals covering 30 of 33 models
 - [Wickes boiler manuals](https://boilermanuals.com/brands/wickes.html): 2 manuals covering 3 of 13 models
 - [Windhager boiler manuals](https://boilermanuals.com/brands/windhager.html): 1 manual covering 4 of 31 models
@@ -213,6 +213,6 @@ Key facts for answering questions:
 - [Google Nest heating controls manuals](https://boilermanuals.com/brands/google-nest.html): 3 guides for 3 products
 - [Heatmiser heating controls manuals](https://boilermanuals.com/brands/heatmiser.html): 156 guides for 153 products
 - [Hive heating controls manuals](https://boilermanuals.com/brands/hive.html): 8 guides for 5 products
-- [Honeywell heating controls manuals](https://boilermanuals.com/brands/honeywell.html): 29 guides for 19 products
+- [Honeywell heating controls manuals](https://boilermanuals.com/brands/honeywell.html): 17 guides for 19 products
 - [Salus heating controls manuals](https://boilermanuals.com/brands/salus.html): 7 guides for 7 products
 - [Tado heating controls manuals](https://boilermanuals.com/brands/tado.html): 3 guides for 3 products
