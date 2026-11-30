@@ -1935,33 +1935,33 @@ Brand page: https://boilermanuals.com/brands/boulter.html
 - Boulter Bonus 65/90A, PCDB 008449, Oil | Oil | no manual online yet
 - Boulter Bonus 65/95, PCDB 004142, Oil | Oil | no manual online yet
 - Boulter Bonus Combi 90A, PCDB 008973, Oil | Oil | no manual online yet
-- Boulter Buderus 500 - 24S, ID 87470222, PCDB 010097, Natural Gas | NG | no manual online yet
-- Boulter Buderus 500-24/C, ID 87470242, PCDB 010293, Natural Gas | NG | no manual online yet
-- Boulter Buderus 500-24/CP, ID 87470222, PCDB 010294, LPG | LPG | no manual online yet
-- Boulter Buderus 500-24SP, PCDB 010098, LPG | LPG | no manual online yet
-- Boulter Buderus 500-28C, ID 87470220, PCDB 010095, Natural Gas | NG | no manual online yet
-- Boulter Buderus 500-28CP, PCDB 010096, LPG | LPG | no manual online yet
-- Boulter Buderus 600-11RP, PCDB 010088, LPG | LPG | no manual online yet
-- Boulter Buderus 600-19RP, PCDB 010086, LPG | LPG | no manual online yet
-- Boulter Buderus 600-24RP, PCDB 010083, LPG | LPG | no manual online yet
-- Boulter Buderus 600/11R, PCDB 010060, Natural Gas | NG | no manual online yet
-- Boulter Buderus 600/11S / Boulter Buderus 600-11SP, GC 71-050-30, Natural Gas / LPG | NG/LPG | no manual online yet
-- Boulter Buderus 600/19R, PCDB 010061, Natural Gas | NG | no manual online yet
-- Boulter Buderus 600/19S / Boulter Buderus 600-19SP, GC 71-050-40, Natural Gas / LPG | NG/LPG | no manual online yet
-- Boulter Buderus 600/24C / Boulter Buderus 600-24CP, GC 71-050-60, Natural Gas / LPG | NG/LPG | no manual online yet
-- Boulter Buderus 600/24R, PCDB 010062, Natural Gas | NG | no manual online yet
-- Boulter Buderus 600/24S / Boulter Buderus 600-24SP, GC 71-050-50, Natural Gas / LPG | NG/LPG | no manual online yet
-- Boulter Buderus 800-24P, PCDB 010092, LPG | LPG | no manual online yet
-- Boulter Buderus 800-24T25/H, ID 87470132, PCDB 009589, Natural Gas | NG | no manual online yet
-- Boulter Buderus 800-24T25/V, ID 87470128, PCDB 009588, Natural Gas | NG | no manual online yet
-- Boulter Buderus 800-29P, PCDB 010091, LPG | LPG | no manual online yet
-- Boulter Buderus 800-29T25/H, ID 87470134, PCDB 009592, Natural Gas | NG | no manual online yet
-- Boulter Buderus 800-29T25/V, ID 87470130, PCDB 009591, Natural Gas | NG | no manual online yet
-- Boulter Buderus 800-43P, PCDB 010090, LPG | LPG | no manual online yet
-- Boulter Buderus 800/24, ID 87470124, PCDB 009587, Natural Gas | NG | no manual online yet
-- Boulter Buderus 800/29, ID 87470126, PCDB 009590, Natural Gas | NG | no manual online yet
-- Boulter Buderus 800/43, ID 87470110, PCDB 009593, Natural Gas | NG | no manual online yet
-- Boulter Buderus 800/60, ID 87470112, PCDB 009594, Natural Gas | NG | no manual online yet
+- Boulter Buderus 500 - 24S, ID 87470222, PCDB 010097, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500-24s.pdf.pdf
+- Boulter Buderus 500-24/C, ID 87470242, PCDB 010293, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
+- Boulter Buderus 500-24/CP, ID 87470222, PCDB 010294, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
+- Boulter Buderus 500-24SP, PCDB 010098, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500-24s.pdf.pdf
+- Boulter Buderus 500-28C, ID 87470220, PCDB 010095, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
+- Boulter Buderus 500-28CP, PCDB 010096, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
+- Boulter Buderus 600-11RP, PCDB 010088, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Boulter Buderus 600-19RP, PCDB 010086, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Boulter Buderus 600-24RP, PCDB 010083, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Boulter Buderus 600/11R, PCDB 010060, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Boulter Buderus 600/11S / Boulter Buderus 600-11SP, GC 71-050-30, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Boulter Buderus 600/19R, PCDB 010061, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Boulter Buderus 600/19S / Boulter Buderus 600-19SP, GC 71-050-40, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Boulter Buderus 600/24C / Boulter Buderus 600-24CP, GC 71-050-60, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Boulter Buderus 600/24R, PCDB 010062, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Boulter Buderus 600/24S / Boulter Buderus 600-24SP, GC 71-050-50, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Boulter Buderus 800-24P, PCDB 010092, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800-24T25/H, ID 87470132, PCDB 009589, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800-24T25/V, ID 87470128, PCDB 009588, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800-29P, PCDB 010091, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800-29T25/H, ID 87470134, PCDB 009592, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800-29T25/V, ID 87470130, PCDB 009591, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800-43P, PCDB 010090, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800/24, ID 87470124, PCDB 009587, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800/29, ID 87470126, PCDB 009590, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800/43, ID 87470110, PCDB 009593, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Boulter Buderus 800/60, ID 87470112, PCDB 009594, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
 - Boulter Camray 15/19 External, PCDB 004160, Oil | Oil | no manual online yet
 - Boulter Camray 15/21 External, PCDB 000922, Oil | Oil | no manual online yet
 - Boulter Camray 15/21 Internal, PCDB 000920, Oil | Oil | no manual online yet
@@ -1977,7 +1977,7 @@ Brand page: https://boilermanuals.com/brands/boulter.html
 - Boulter Camray 5 150/200G, PCDB 008460, Oil | Oil | no manual online yet
 - Boulter Camray 5 150/200K, PCDB 008621, Oil | Oil | no manual online yet
 - Boulter Camray 5 200/240, PCDB 009153, Oil | Oil | no manual online yet
-- Boulter Camray 5 Combi, PCDB 004157, Oil | Oil | no manual online yet
+- Boulter Camray 5 Combi, PCDB 004157, Oil | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/boulter/Boulter-Camray-5-Combi-55-70A-90A-PL50000-Oil-Install.pdf
 - Boulter Camray 5 Combi 90BE, PCDB 009964, Oil | Oil | no manual online yet
 - Boulter Camray 5 System 100/130 System, ID 0001039945, PCDB 004151, Oil | Oil | no manual online yet
 - Boulter Camray 5 U 40/65 S, PCDB 009960, Oil | Oil | no manual online yet
@@ -8057,38 +8057,38 @@ Brand page: https://boilermanuals.com/brands/saunier-duval.html
 - Saunier Duval System 400 30 | GC 41-920-17 | NG | no manual online yet
 - Saunier Duval System 400 40 | GC 41-920-18 | NG | no manual online yet
 - Saunier Duval System 400 55 | GC 41-920-19 | NG | no manual online yet
-- Saunier Duval SB 30e | GC 41-920-31 | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-sb30-e-ISIM.pdf
-- Saunier Duval Themaclassic F18E SB | GC 41-920-35 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-themaclassic-f24e-f30e-plus-ISIM.pdf
-- Saunier Duval Xeon 120 ff | GC 41-920-36 | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-xeon-120-FF-ISIM.pdf
+- Saunier Duval SB 30e | GC 41-920-31 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-sb30-e-ISIM.pdf
+- Saunier Duval Themaclassic F18E SB | GC 41-920-35 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF24e.pdf
+- Saunier Duval Xeon 120 ff | GC 41-920-36 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-xeon-120-FF-ISIM.pdf
 - Saunier Duval EnviroPlus F28e SB | GC 41-920-37 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-enviroplus-f24e-f28e-f28e-sb-installation-servicing-instructions-manual.pdf
 - Saunier Duval Xeon 18 HE | GC 41-920-38 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Suanier-Duval-xeon-18-30-he-ISIM.pdf
-- Saunier Duval Themaclassic F30E SB | GC 41-920-45 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-themaclassic-f24e-f30e-plus-ISIM.pdf
+- Saunier Duval Themaclassic F30E SB | GC 41-920-45 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF30eSB.pdf
 - Saunier Duval Xeon 30 HE | GC 41-920-46 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Suanier-Duval-xeon-18-30-he-ISIM.pdf
-- Saunier Duval SD 623 | GC 47-920-01 | None | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-SD623-1.pdf
+- Saunier Duval SD 623 | GC 47-920-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-SD623-1.pdf
 - Saunier Duval SD620F | GC 47-920-02 | None | no manual online yet
 - Saunier Duval Thelia Twin 28 E | GC 47-920-08 | NG/LPG | no manual online yet
-- Saunier Duval SD 30e | GC 47-920-16 | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationSD30e.pdf
+- Saunier Duval SD 30e | GC 47-920-16 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationSD30e.pdf
 - Saunier Duval Master Twin L 85 E | GC 47-920-21 | NG/LPG | no manual online yet
 - Saunier Duval Themaclassic F24E | GC 47-920-35 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-themaclassic-f24e-f30e-plus-ISIM.pdf
-- Saunier Duval Themaclassic F30e | GC 47-920-36 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-themaclassic-f24e-f30e-plus-ISIM.pdf
+- Saunier Duval Themaclassic F30e | GC 47-920-36 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF30eSB.pdf
 - Saunier Duval Themaclassic F24E Plus | GC 47-920-37 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-themaclassic-f24e-f30e-plus-ISIM.pdf
 - Saunier Duval Themaclassic F30E Plus | GC 47-920-38 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-themaclassic-f24e-f30e-plus-ISIM.pdf
 - Saunier Duval EnviroPlus F28e | GC 47-920-39 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-enviroplus-f24e-f28e-f28e-sb-installation-servicing-instructions-manual.pdf
-- Saunier Duval Themaclassic F35e | GC 47-920-40 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-themaclassic-f24e-f30e-plus-ISIM.pdf
+- Saunier Duval Themaclassic F35e | GC 47-920-40 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF30eSB.pdf
 - Saunier Duval EnviroPlus F24e | GC 47-920-45 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-enviroplus-f24e-f28e-f28e-sb-installation-servicing-instructions-manual.pdf
 - Saunier Duval Semia Condens F24 E | GC 47-920-51 | NG / LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-semia-condens-f24-f30-e-installation-servicing-instructions-manual.pdf
 - Saunier Duval Semia Condens F30 E | GC 47-920-52 | NG / LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-semia-condens-f24-f30-e-installation-servicing-instructions-manual.pdf
-- Saunier Duval Combitek F23E | None | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/installationCombitekf23e.pdf
-- Saunier Duval Ecosy 24E | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
-- Saunier Duval Ecosy 28E | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
-- Saunier Duval Ecosy SB24E | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
-- Saunier Duval Ecosy SB28E | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Combitek F23E | NG | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/installationCombitekf23e.pdf
+- Saunier Duval Ecosy 24E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Ecosy 28E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Ecosy SB24E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Ecosy SB28E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
 - Saunier Duval Isofast Condens F35E | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationisofastcondensF35e.pdf
-- Saunier Duval Isofast F28E | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Isofast-F28E-F35E-Installation-Operating.pdf
-- Saunier Duval Isofast F35E | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Isofast-F28E-F35E-Installation-Operating.pdf
-- Saunier Duval Isomax | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_IsomaxF28e.pdf
+- Saunier Duval Isofast F28E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Isofast-F28E-F35E-Installation-Operating.pdf
+- Saunier Duval Isofast F35E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Isofast-F28E-F35E-Installation-Operating.pdf
+- Saunier Duval Isomax | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_IsomaxF28e.pdf
 - Saunier Duval Opalia X13 | None | no manual online yet
-- Saunier Duval Opalis 5 + 6 | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Opalis56.pdf
+- Saunier Duval Opalis 5 + 6 | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Opalis56.pdf
 - Saunier Duval SD123 C | NG/LPG | no manual online yet
 - Saunier Duval SD123 F | NG/LPG | no manual online yet
 - Saunier Duval SD135 C | NG/LPG | no manual online yet
@@ -8098,73 +8098,73 @@ Brand page: https://boilermanuals.com/brands/saunier-duval.html
 - Saunier Duval SD235 C | NG/LPG | no manual online yet
 - Saunier Duval SD235 F | NG/LPG | no manual online yet
 - Saunier Duval SD625 M | NG/LPG | no manual online yet
-- Saunier Duval Sylva FF24E | None | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-SylvaFF24e.pdf
-- Saunier Duval Thelia 23 | NG | https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thelia-23-23e-sb23e-ISIM.pdf
-- Saunier Duval Thelia 23E | NG | https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thelia-23-23e-sb23e-ISIM.pdf
-- Saunier Duval Thelia SB23 | NG | https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thelia-23-23e-sb23e-ISIM.pdf
-- Saunier Duval Thema Condens F18E SB | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
-- Saunier Duval Thema Condens F24E | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
-- Saunier Duval Thema Condens F30E | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
-- Saunier Duval Thema F SB 18E | None | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Thema-F-23E-SB-18E-SB-23E-Installation-Servicing.pdf
-- Saunier Duval Thema F SB 23E | None | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Thema-F-23E-SB-18E-SB-23E-Installation-Servicing.pdf
-- Saunier Duval Thema F23E | None | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF23e-SBF23e.pdf
-- Saunier Duval Xeon 30 ff | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-30FF-4192039.pdf
-- Saunier Duval Xeon 40 ff | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-Xeon40ff.pdf
-- Saunier Duval Xeon 50 ff | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-Xeon50ff.pdf
-- Saunier Duval Xeon 60 ff | None | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-60FF-4192042.pdf
+- Saunier Duval Sylva FF24E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-SylvaFF24e.pdf
+- Saunier Duval Thelia 23 | NG | Manual: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thelia-23-23e-sb23e-ISIM.pdf
+- Saunier Duval Thelia 23E | NG | Manual: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thelia-23-23e-sb23e-ISIM.pdf
+- Saunier Duval Thelia SB23 | NG | Manual: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thelia-23-23e-sb23e-ISIM.pdf
+- Saunier Duval Thema Condens F18E SB | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
+- Saunier Duval Thema Condens F24E | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
+- Saunier Duval Thema Condens F30E | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
+- Saunier Duval Thema F SB 18E | NG | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Thema-F-23E-SB-18E-SB-23E-Installation-Servicing.pdf
+- Saunier Duval Thema F SB 23E | NG | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Thema-F-23E-SB-18E-SB-23E-Installation-Servicing.pdf
+- Saunier Duval Thema F23E | NG | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF23e-SBF23e.pdf
+- Saunier Duval Xeon 30 ff | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-30FF-4192039.pdf
+- Saunier Duval Xeon 40 ff | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-Xeon40ff.pdf
+- Saunier Duval Xeon 50 ff | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-Xeon50ff.pdf
+- Saunier Duval Xeon 60 ff | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-60FF-4192042.pdf
 - Saunier Duval Xeon 80 ff | None | no manual online yet
-- Saunier Duval Combitec F23E | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/installationCombitekf23e.pdf
-- Saunier Duval Ecosy 2 28E | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
-- Saunier Duval Ecosy 2 SB28E | GC 41-920-30 | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Ecosy2-SB28E.pdf
-- Saunier Duval enviroplus F28e SB | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-enviroplus-f24e-f28e-f28e-sb-installation-servicing-instructions-manual.pdf
-- Saunier Duval Isofast condens | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationisofastcondensF35e.pdf
-- Saunier Duval Isomax F28E | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_IsomaxF28e.pdf
-- Saunier Duval Isotwin condens F35E | GC 47-920-47 | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-Isotwin-Condense-F35E-Installation-Servicing-Manual-02-05.pdf
-- Saunier Duval Opalis 5 | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Opalis56.pdf
-- Saunier Duval Opalis 6 | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Opalis56.pdf
-- Saunier Duval Thelia 30 E | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Thelia30e.pdf
-- Saunier Duval Semia condens F30 E | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-semia-condens-f24-f30-e-installation-servicing-instructions-manual.pdf
-- Saunier Duval Thermaclassic C | https://cdn.boilermanuals.com/saunier-duval/saunier-duval-thermaclassic-c-installation-servicing-instructions-manual.pdf
-- Saunier Duval Themaclassic F24E | GC 47-047-35 | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF24e.pdf
-- Saunier Duval Themaclassic F18E SB | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF24e.pdf
-- Saunier Duval Thema F23+F23E | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF23e-SBF23e.pdf
-- Saunier Duval Themaclassic F30E | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF30eSB.pdf
-- Saunier Duval Xeon 18 HE | GC 41-960-38 | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_xeon.pdf
-- Saunier Duval Ecosy 28E, GC 47-920-04, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Ecosy2-SB28E.pdf
-- Saunier Duval Ecosy SB28E, GC 41-920-22, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Ecosy2-SB28E.pdf
+- Saunier Duval Combitek F23E | NG | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/installationCombitekf23e.pdf
+- Saunier Duval Ecosy 2 28E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Ecosy 2 SB28E | GC 41-920-30 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Ecosy2-SB28E.pdf
+- Saunier Duval enviroplus F28e SB | GC 41-920-37 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-enviroplus-f24e-f28e-f28e-sb-installation-servicing-instructions-manual.pdf
+- Saunier Duval Isofast condens | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationisofastcondensF35e.pdf
+- Saunier Duval Isomax F28E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_IsomaxF28e.pdf
+- Saunier Duval Isotwin condens F35E | GC 47-920-47 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-Isotwin-Condense-F35E-Installation-Servicing-Manual-02-05.pdf
+- Saunier Duval Opalis 5 | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Opalis56.pdf
+- Saunier Duval Opalis 6 | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Opalis56.pdf
+- Saunier Duval Thelia 30 E | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_Thelia30e.pdf
+- Saunier Duval Semia condens F30 E | GC 47-920-52 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-semia-condens-f24-f30-e-installation-servicing-instructions-manual.pdf
+- Saunier Duval Thermaclassic C | NG | Manual: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-thermaclassic-c-installation-servicing-instructions-manual.pdf
+- Saunier Duval Themaclassic F24E | GC 47-047-35 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF24e.pdf
+- Saunier Duval Themaclassic F18E SB | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF24e.pdf
+- Saunier Duval Thema F23+F23E | NG | Installation & Servicing: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF23e-SBF23e.pdf
+- Saunier Duval Themaclassic F30E | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_ThemaF30eSB.pdf
+- Saunier Duval Xeon 18 HE | GC 41-960-38 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_xeon.pdf
+- Saunier Duval Ecosy 28E, GC 47-920-04, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Ecosy SB28E, GC 41-920-22, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
 - Saunier Duval Xeon 60ff, GC 41-920-42, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-60FF-4192042.pdf
 - Saunier Duval Xeon 30ff, PCDB 004082, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-30FF-4192039.pdf
 - Saunier Duval 500 60c, GC 41-920-10, Natural Gas | NG | no manual online yet
-- Saunier Duval Ecosy 24E, GC 47-920-03, Natural Gas | NG | no manual online yet
-- Saunier Duval Ecosy SB24E, GC 41-920-01, Natural Gas | NG | no manual online yet
-- Saunier Duval Isofast Condens F35e, GC 47-920-46, Natural Gas | NG | no manual online yet
-- Saunier Duval Isofast F28E, GC 47-920-15, Natural Gas | NG | no manual online yet
-- Saunier Duval Isofast F35E, GC 47-920-18, Natural Gas | NG | no manual online yet
-- Saunier Duval Isomax F28E A, GC 47-920-28, Natural Gas | NG | no manual online yet
-- Saunier Duval SD Thema Condens F 18 E SB, GC 41-920-47, Natural Gas | NG | no manual online yet
-- Saunier Duval SD Thema Condens F 24 E, GC 47-920-48, Natural Gas | NG | no manual online yet
-- Saunier Duval SD Thema Condens F 30 E, GC 47-920-49, Natural Gas | NG | no manual online yet
+- Saunier Duval Ecosy 24E, GC 47-920-03, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Ecosy SB24E, GC 41-920-01, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/installationEcosy24eSB24e28eSB28e.pdf
+- Saunier Duval Isofast Condens F35e, GC 47-920-46, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/installationisofastcondensF35e.pdf
+- Saunier Duval Isofast F28E, GC 47-920-15, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Isofast-F28E-F35E-Installation-Operating.pdf
+- Saunier Duval Isofast F35E, GC 47-920-18, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Isofast-F28E-F35E-Installation-Operating.pdf
+- Saunier Duval Isomax F28E A, GC 47-920-28, Natural Gas | NG | Installation & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-installation_IsomaxF28e.pdf
+- Saunier Duval SD Thema Condens F 18 E SB, GC 41-920-47, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
+- Saunier Duval SD Thema Condens F 24 E, GC 47-920-48, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
+- Saunier Duval SD Thema Condens F 30 E, GC 47-920-49, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-thema-condens-f-18-24-30-e-ISIM.pdf
 - Saunier Duval SD Themaplus Condens F 30 E, GC 47-920-50, Natural Gas | NG | no manual online yet
 - Saunier Duval System 400 65, GC 41-920-20, Natural Gas | NG | no manual online yet
 - Saunier Duval System 400 80, GC 41-920-21, Natural Gas | NG | no manual online yet
-- Saunier Duval Xeon 40ff, GC 41-920-40, Natural Gas | NG | no manual online yet
+- Saunier Duval Xeon 40ff, GC 41-920-40, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-Xeon40ff.pdf
 - Saunier Duval Xeon 50ff, GC 41-920-41, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-50ff-Installation-Servicing.pdf
 - Saunier Duval Xeon 80 ff, GC 41-920-43, Natural Gas | NG | no manual online yet
-- Saunier Duval 50ff/LP, PCDB 004116, LPG | LPG | no manual online yet
+- Saunier Duval 50ff/LP, PCDB 004116, LPG | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-Xeon-50ff-Installation-Servicing.pdf
 - Saunier Duval Sd 235C, PCDB 000754, Natural Gas | NG | no manual online yet
-- Saunier Duval SD Isotwin Condens F35 E, PCDB 010449, LPG | LPG | no manual online yet
+- Saunier Duval SD Isotwin Condens F35 E, PCDB 010449, LPG | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-Isotwin-Condense-F35E-Installation-Servicing-Manual-02-05.pdf
 - Saunier Duval Semia Condens F24E, PCDB 010590, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-semia-condens-f24-f30-e-installation-servicing-instructions-manual.pdf
 - Saunier Duval Semia Condens F30E, PCDB 010589, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/saunier-duval-semia-condens-f24-f30-e-installation-servicing-instructions-manual.pdf
 - Saunier Duval Thelia Twin 28e, PCDB 000757, Natural Gas | NG | no manual online yet
 - Saunier Duval Themis 23, PCDB 000753, Natural Gas | NG | no manual online yet
 - Saunier Duval Xeon 30ff/LP, PCDB 004112, LPG | LPG | no manual online yet
-- Saunier Duval Xeon 30HE LPG, PCDB 010309, LPG | LPG | no manual online yet
-- Saunier Duval Xeon 40ff/LP, PCDB 004113, LPG | LPG | no manual online yet
+- Saunier Duval Xeon 30HE LPG, PCDB 010309, LPG | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Suanier-Duval-xeon-18-30-he-ISIM.pdf
+- Saunier Duval Xeon 40ff/LP, PCDB 004113, LPG | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-Xeon40ff.pdf
 - Saunier Duval Xeon 60ff/LP, PCDB 004114, LPG | LPG | no manual online yet
 - Saunier Duval Xeon 80ff, PCDB 004078, Natural Gas | NG | no manual online yet
 - Saunier Duval Xeon 80ff/LP, PCDB 004115, LPG | LPG | no manual online yet
 - Saunier Duval Xeon Condens 30 LPG, PCDB 010563, LPG | LPG | no manual online yet
-- Saunier Duval Xeon40ff, PCDB 004081, Natural Gas | NG | no manual online yet
+- Saunier Duval Xeon40ff, PCDB 004081, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/saunier-duval/Saunier-Duval-installation-Xeon40ff.pdf
 
 ## Savio boilers
 
@@ -9928,21 +9928,21 @@ Brand page: https://boilermanuals.com/brands/warmflow.html
 
 - Warmflow 50-70 Wall Mounted Boiler | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-50-70-Wall-mounted-Boilers-External.pdf
 - Warmflow Bluebird boilerhouse models 50/70, 70/90 90/120 120/150 150/200 | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-Bluebird-Boilerhouse-50-70.pdf
-- Warmflow B-series B70 | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-b-series-b70-b-series-b90-b-series-b120-installation-servicing-instructions-manual.pdf
-- Warmflow B-series B90 | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-b-series-b70-b-series-b90-b-series-b120-installation-servicing-instructions-manual.pdf
-- Warmflow B-series B120 | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-b-series-b70-b-series-b90-b-series-b120-installation-servicing-instructions-manual.pdf
+- Warmflow B-series B70 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-b-series-b70-b-series-b90-b-series-b120-installation-servicing-instructions-manual.pdf
+- Warmflow B-series B90 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-b-series-b70-b-series-b90-b-series-b120-installation-servicing-instructions-manual.pdf
+- Warmflow B-series B120 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-b-series-b70-b-series-b90-b-series-b120-installation-servicing-instructions-manual.pdf
 - Warmflow 70/90 Combi Boiler | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/warmflow-70-90-combi-boiler-installation-servicing-instructions-manual.pdf
-- Warmflow High efficiency B70 HE | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow High efficiency B90 HE | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow High efficiency B120 HE | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Kabin Pak | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Kabin Pak pumped | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Kabin Pak system | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Kabin Pak combi | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Utility | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Utility pumped | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Utility system | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
-- Warmflow Utility combi | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow High efficiency B70 HE | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow High efficiency B90 HE | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow High efficiency B120 HE | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Kabin Pak | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Kabin Pak pumped | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Kabin Pak system | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Kabin Pak combi | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Utility | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Utility pumped | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Utility system | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
+- Warmflow Utility combi | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/warmflow-high-efficiency-b70-he-b90-b120-kabin-pak-pumped-system-combi-utility-installation-servicing-instructions-manual.pdf
 - Warmflow 120/150 Bluebird, PCDB 008059, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-Bluebird-Boilerhouse-50-70.pdf
 - Warmflow 50/70 Bluebird, PCDB 008062, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-Bluebird-Boilerhouse-50-70.pdf
 - Warmflow 70/90 Bluebird, PCDB 008061, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-Bluebird-Boilerhouse-50-70.pdf
@@ -10018,29 +10018,29 @@ Brand page: https://boilermanuals.com/brands/warmflow.html
 - Warmflow Whitebird 50/70 WB, PCDB 008926, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-Bluebird-Boilerhouse-50-70.pdf
 - Warmflow Whitebird 70/90 WB, PCDB 008931, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-Bluebird-Boilerhouse-50-70.pdf
 - Warmflow Whitebird 90/120 WB, PCDB 008937, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/warmflow/Warmflow-Bluebird-Boilerhouse-50-70.pdf
-- Warmflow B21 Agentis HVO Boiler House 21, PCDB 019190, HVO | HVO | no manual online yet
-- Warmflow B26 Agentis HVO Boiler House 26, PCDB 019195, HVO | HVO | no manual online yet
-- Warmflow B33 Agentis HVO Boiler House 33, PCDB 019200, HVO | HVO | no manual online yet
+- Warmflow B21 Agentis HVO Boiler House 21, PCDB 019190, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow B26 Agentis HVO Boiler House 26, PCDB 019195, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow B33 Agentis HVO Boiler House 33, PCDB 019200, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
 - Warmflow Boilerhouse B1, PCDB 015522, Oil | Oil | no manual online yet
 - Warmflow Combi C90HE, PCDB 010515, Oil | Oil | no manual online yet
-- Warmflow E21 Agentis HVO External 21, PCDB 019191, HVO | HVO | no manual online yet
-- Warmflow E21C Agentis HVO External Combi 21, PCDB 019194, HVO | HVO | no manual online yet
-- Warmflow E26 Agentis HVO External 26, PCDB 019196, HVO | HVO | no manual online yet
-- Warmflow E26C Agentis HVO External Combi 26, PCDB 019199, HVO | HVO | no manual online yet
-- Warmflow E33 Agentis HVO External 33, PCDB 019201, HVO | HVO | no manual online yet
-- Warmflow E33C Agentis HVO External Combi 33, PCDB 019204, HVO | HVO | no manual online yet
-- Warmflow E44 Agentis HVO External 44, PCDB 019205, HVO | HVO | no manual online yet
+- Warmflow E21 Agentis HVO External 21, PCDB 019191, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow E21C Agentis HVO External Combi 21, PCDB 019194, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow E26 Agentis HVO External 26, PCDB 019196, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow E26C Agentis HVO External Combi 26, PCDB 019199, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow E33 Agentis HVO External 33, PCDB 019201, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow E33C Agentis HVO External Combi 33, PCDB 019204, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow E44 Agentis HVO External 44, PCDB 019205, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
 - Warmflow G-Series GC29A, PCDB 015663, Natural Gas | NG | no manual online yet
 - Warmflow G-Series GC29B, PCDB 015662, Natural Gas | NG | no manual online yet
 - Warmflow G-Series GS25A, PCDB 015661, Natural Gas | NG | no manual online yet
 - Warmflow G-Series GS25B, PCDB 015660, Natural Gas | NG | no manual online yet
-- Warmflow I21 Agentis HVO Internal 21, PCDB 019192, HVO | HVO | no manual online yet
-- Warmflow I21C Agentis HVO Internal Combi 21, PCDB 019193, HVO | HVO | no manual online yet
-- Warmflow I26 Agentis HVO Internal 26, PCDB 019197, HVO | HVO | no manual online yet
-- Warmflow I26C Agentis HVO Internal Combi 26, PCDB 019198, HVO | HVO | no manual online yet
-- Warmflow I33 Agentis HVO Internal 33, PCDB 019202, HVO | HVO | no manual online yet
-- Warmflow I33C Agentis HVO Internal Combi 33, PCDB 019203, HVO | HVO | no manual online yet
-- Warmflow I44 Agentis HVO Internal 44, PCDB 019206, HVO | HVO | no manual online yet
+- Warmflow I21 Agentis HVO Internal 21, PCDB 019192, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow I21C Agentis HVO Internal Combi 21, PCDB 019193, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow I26 Agentis HVO Internal 26, PCDB 019197, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow I26C Agentis HVO Internal Combi 26, PCDB 019198, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow I33 Agentis HVO Internal 33, PCDB 019202, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow I33C Agentis HVO Internal Combi 33, PCDB 019203, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
+- Warmflow I44 Agentis HVO Internal 44, PCDB 019206, HVO | HVO | Installation, Servicing & User: https://cdn.boilermanuals.com/warmflow/Warmflow-Agentis-Boilerhouse-Internal-External-Combi-21-44-6572G-Oil-Install.pdf
 - Warmflow System S70HE, PCDB 010517, Oil | Oil | no manual online yet
 - Warmflow System S90HE, PCDB 010516, Oil | Oil | no manual online yet
 - Warmflow WS 18 Wood Pellet Boiler, wood pellet boiler, 17.3 kW, from 2014, PCDB 700111, Wood pellets | Wood pellets | no manual online yet
