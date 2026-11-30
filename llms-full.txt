@@ -2592,7 +2592,7 @@ Brand page: https://boilermanuals.com/brands/eca.html
 
 Brand page: https://boilermanuals.com/brands/eco-hometec.html
 
-- Eco hometec EC 25 Compact | Installation & Servicing: https://cdn.boilermanuals.com/eco-hometec/eco-hometec-ec-25-compact-installation-servicing-instructions-manual.pdf
+- Eco hometec EC 25 Compact | NG | Installation & Servicing: https://cdn.boilermanuals.com/eco-hometec/eco-hometec-ec-25-compact-installation-servicing-instructions-manual.pdf
 - Eco Hometec (UK) EC16H, PCDB 004140, Natural Gas | NG | no manual online yet
 - Eco Hometec (UK) EC16HS, PCDB 004138, Natural Gas | NG | no manual online yet
 - Eco Hometec (UK) EC16S, PCDB 004136, Natural Gas | NG | no manual online yet
@@ -6223,15 +6223,15 @@ Brand page: https://boilermanuals.com/brands/main.html
 
 Brand page: https://boilermanuals.com/brands/malvern.html
 
-- Malvern Condensing Combi | GC 47-555-02 | https://cdn.boilermanuals.com/malvern/malvern-condensing-combi-mk1.pdf
-- Malvern Condensing 30 | GC 41-555-02 | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
-- Malvern Condensing 40 | GC 41-555-03 | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
-- Malvern Condensing 50 | GC 41-555-01 | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
-- Malvern Condensing 70 | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
-- Malvern Condensing 70/80 | https://cdn.boilermanuals.com/malvern/malvern-condensing-70-80-installation-servicing-instructions-manual.pdf
-- Malvern Twenty + Twenty six | GC 41-555-18 | Installation & Servicing: https://cdn.boilermanuals.com/malvern/malvern-twenty-twenty-six-installation-servicing-instructions-manual.pdf
+- Malvern Condensing Combi | GC 47-555-02 | NG | Manual: https://cdn.boilermanuals.com/malvern/malvern-condensing-combi-mk1.pdf
+- Malvern Condensing 30 | GC 41-555-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
+- Malvern Condensing 40 | GC 41-555-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
+- Malvern Condensing 50 | GC 41-555-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
+- Malvern Condensing 70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/malvern/Malvern-Condensing-Boiler40-ISM.pdf
+- Malvern Condensing 70/80 | NG | Manual: https://cdn.boilermanuals.com/malvern/malvern-condensing-70-80-installation-servicing-instructions-manual.pdf
+- Malvern Twenty + Twenty six | GC 41-555-18 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/malvern/malvern-twenty-twenty-six-installation-servicing-instructions-manual.pdf
 - Malvern 70/80 NG, GC 41-555-10, Natural Gas | NG | no manual online yet
-- Malvern tentwenty, GC 41-555-17, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-1020-2026.pdf
+- Malvern tentwenty, GC 41-555-17, Natural Gas | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-1020-2026.pdf
 - Malvern 70 NG, PCDB 000574, Natural Gas | NG | no manual online yet
 - Malvern Dbi Combi, PCDB 009862, LPG | LPG | no manual online yet
 - Malvern Dbi Combi NG, PCDB 009859, Natural Gas | NG | no manual online yet
@@ -6301,18 +6301,18 @@ Brand page: https://boilermanuals.com/brands/merlin.html
 
 Brand page: https://boilermanuals.com/brands/mhg.html
 
-- M H G Alubox 50-2200 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-alubox-50-2200-installation-servicing-instructions-manual.pdf
-- M H G ProCon 16-77 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-16-77-installation-servicing-instructions-manual.pdf
-- M H G ProCon 26 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-26-installation-servicing-instructions-manual.pdf
-- M H G ProCon HT+HTP 150-225 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-ht-htp-150-225-installation-servicing-instructions-manual.pdf
-- M H G ProCon MC 115 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-mc-115-installation-servicing-instructions-manual.pdf
-- M H G ProCon MCS 320-2150 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-mcs-320-2150-installation-servicing-instructions-manual.pdf
-- M H G ProCon Streamline | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-streamline-installation-servicing-instructions-manual.pdf
-- M H G RVR Micromat 16-38 | Installation: https://cdn.boilermanuals.com/mhg/mhg-rvr-micromat-16-38.pdf
-- M H G RVR Micromat 45,62, 76 | Installation & Servicing: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-rvr-micromat-45-62-76-installation-servicing-instructions-manual.pdf
-- M H G Superbox 160-1000 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-superbox-160-1000-installation-servicing-instructions-manual.pdf
-- M H G Ultrabox 210-900 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-ultrabox-210-900-installation-servicing-instructions-manual.pdf
-- M H G Wallcon 115,125,160 | https://cdn.boilermanuals.com/mhg/mhg-m-h-g-wallcon-115-125-160-installation-servicing-instructions-manual.pdf
+- M H G Alubox 50-2200 | NG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-alubox-50-2200-installation-servicing-instructions-manual.pdf
+- M H G ProCon 16-77 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-16-77-installation-servicing-instructions-manual.pdf
+- M H G ProCon 26 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-26-installation-servicing-instructions-manual.pdf
+- M H G ProCon HT+HTP 150-225 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-ht-htp-150-225-installation-servicing-instructions-manual.pdf
+- M H G ProCon MC 115 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-mc-115-installation-servicing-instructions-manual.pdf
+- M H G ProCon MCS 320-2150 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-mcs-320-2150-installation-servicing-instructions-manual.pdf
+- M H G ProCon Streamline | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-procon-streamline-installation-servicing-instructions-manual.pdf
+- M H G RVR Micromat 16-38 | NG/LPG | Installation: https://cdn.boilermanuals.com/mhg/mhg-rvr-micromat-16-38.pdf
+- M H G RVR Micromat 45,62, 76 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-rvr-micromat-45-62-76-installation-servicing-instructions-manual.pdf
+- M H G Superbox 160-1000 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-superbox-160-1000-installation-servicing-instructions-manual.pdf
+- M H G Ultrabox 210-900 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-ultrabox-210-900-installation-servicing-instructions-manual.pdf
+- M H G Wallcon 115,125,160 | NG/LPG | Manual: https://cdn.boilermanuals.com/mhg/mhg-m-h-g-wallcon-115-125-160-installation-servicing-instructions-manual.pdf
 
 ## MHS boilers
 
@@ -8639,18 +8639,18 @@ Brand page: https://boilermanuals.com/brands/white-boiler-company.html
 
 Brand page: https://boilermanuals.com/brands/thermaflow.html
 
-- Thermaflow TH6-150U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
-- Thermaflow TH9-150U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
-- Thermaflow TH6-185U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
-- Thermaflow TH9-185U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
-- Thermaflow TH6-210U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-210U-M3.pdf
-- Thermaflow TH9-210U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
-- Thermaflow TH9-250U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
-- Thermaflow TH9-330U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
-- Thermaflow TH12-210U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
-- Thermaflow TH12-250U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
-- Thermaflow TH12-330U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
-- Thermaflow TH12-450U M3 | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH12-450U-M3.pdf
+- Thermaflow TH6-150U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
+- Thermaflow TH9-150U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
+- Thermaflow TH6-185U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
+- Thermaflow TH9-185U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-150U-M3-TH9-150U-M3-TH6-185U-M3-TH9-185U-M3.pdf
+- Thermaflow TH6-210U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH6-210U-M3.pdf
+- Thermaflow TH9-210U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
+- Thermaflow TH9-250U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
+- Thermaflow TH9-330U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
+- Thermaflow TH12-210U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
+- Thermaflow TH12-250U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
+- Thermaflow TH12-330U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH9-210U-TH9-250U-TH9-330U-M3-TH12-210U-TH12-250U-TH12-330U-M3.pdf
+- Thermaflow TH12-450U M3 | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/thermaflow/thermaflow-Electric-Boiler-TH12-450U-M3.pdf
 
 ## Thorn boilers
 
@@ -10046,21 +10046,21 @@ Brand page: https://boilermanuals.com/brands/warmflow.html
 - Warmflow WS 18 Wood Pellet Boiler, wood pellet boiler, 17.3 kW, from 2014, PCDB 700111, Wood pellets | Wood pellets | no manual online yet
 - Warmflow WP18 Wood Pellet Boiler, wood pellet boiler, 17.3 kW, from 2014, PCDB 700112, Wood pellets | Wood pellets | no manual online yet
 
-## Warmhas boilers
+## Warmhaus boilers
 
 Brand page: https://boilermanuals.com/brands/warmhaus.html
 
-- Warmhaus Priwa | GC 47-786-01 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Priwa Plus | GC 47-786-02 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa 2530 | GC 47-786-03 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa 3035 | GC 47-786-04 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa 3540 | GC 47-786-05 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa plus 2530 | GC 47-786-06 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa plus 3035 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa Plus 3504 | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa 3540 C, ID CE-1015CS0565 17, PCDB 018302, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa Plus 2530 C, ID CE-1015CR0544 16, PCDB 018300, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
-- Warmhaus Enerwa Plus 3035 C, ID CE-1015CR0553 17, PCDB 018301, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Priwa | GC 47-786-01 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Priwa Plus | GC 47-786-02 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa 2530 | GC 47-786-03 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa 3035 | GC 47-786-04 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa 3540 | GC 47-786-05 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa plus 2530 | GC 47-786-06 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa plus 3035 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa Plus 3504 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa 3540 C, ID CE-1015CS0565 17, PCDB 018302, Natural Gas | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa Plus 2530 C, ID CE-1015CR0544 16, PCDB 018300, Natural Gas | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
+- Warmhaus Enerwa Plus 3035 C, ID CE-1015CR0553 17, PCDB 018301, Natural Gas | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/warmhaus/warmhaus-priwa-plus-enerwa-2530-3035-3540-3504-installation-servicing-instructions-manual.pdf
 - Warmhaus Ewa 2525 C 25 KW, ID 8699104832918, PCDB 018902, Natural Gas | NG | no manual online yet
 - Warmhaus Ewa 2530 C 30 KW, ID 8699104832925, PCDB 018900, Natural Gas | NG | no manual online yet
 - Warmhaus Minerwa 2500 HO 25 KW, ID 8699104832949, PCDB 018901, Natural Gas | NG | no manual online yet
@@ -10120,12 +10120,12 @@ Brand page: https://boilermanuals.com/brands/weil-mclain.html
 
 Brand page: https://boilermanuals.com/brands/wickes.html
 
-- Wickes Ideal C80 FF | GC 47-348-05 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80-c95-ff-ISIM.pdf
+- Wickes Ideal C80 FF | GC 47-348-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80-c95-ff-ISIM.pdf
 - Wickes Ideal C90 FF | no manual online yet
-- Wickes Ideal C95 FF | GC 47-348-06 | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80-c95-ff-ISIM.pdf
+- Wickes Ideal C95 FF | GC 47-348-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ideal/ideal-c80-c95-ff-ISIM.pdf
 - Wickes Halstead Heat 60 | no manual online yet
 - Wickes Combi 82 | GC 47-333-17 | no manual online yet
-- Wickes Combi 90 | Installation & Servicing: https://cdn.boilermanuals.com/halstead/halstead-ace-ace-high-installation-and-servicing-instructions-manual.pdf
+- Wickes Combi 90 | NG | Installation & Servicing: https://cdn.boilermanuals.com/halstead/halstead-ace-ace-high-installation-and-servicing-instructions-manual.pdf
 - Wickes Combi 102 | GC 47-333-18 | no manual online yet
 - Wickes Combi 24 HE | no manual online yet
 - Wickes 40bf, GC 41-333-22, Natural Gas | NG | no manual online yet
