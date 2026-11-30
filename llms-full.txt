@@ -2541,18 +2541,18 @@ Brand page: https://boilermanuals.com/brands/eca.html
 - E.C.A. Felis FL100HM | NG/LPG | no manual online yet
 - E.C.A. Felis FL125HM | NG/LPG | no manual online yet
 - E.C.A Felis FL150HM | NG/LPG | no manual online yet
-- E.C.A. Proteus Premix PPR 24 HM | GC 47-814-05 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 30 HM | GC 47-814-07 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 35 HM | GC 47-814-08 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 24 HCH | GC 41-814-09 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 30 HCH | GC 41-814-11 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 35 HCH | GC 41-814-12 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 24 HST | GC 41-814-13 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 30 HST | GC 41-814-15 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
-- E.C.A. Proteus Premix PPR 35 HST | GC 41-814-16 | NG/LPG | https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 24 HM | GC 47-814-05 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 30 HM | GC 47-814-07 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 35 HM | GC 47-814-08 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 24 HCH | GC 41-814-09 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 30 HCH | GC 41-814-11 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 35 HCH | GC 41-814-12 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 24 HST | GC 41-814-13 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 30 HST | GC 41-814-15 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
+- E.C.A. Proteus Premix PPR 35 HST | GC 41-814-16 | NG/LPG | Manual: https://cdn.boilermanuals.com/eca/eca-proteus-premix-ppr-24-30-35-hm-hch-hst-ISIM.pdf
 - Last Updated: 14/09/21 | no manual online yet
-- E.C.A. Arceus 6-9-12-15-18-24-27 Kw MT/CH/ST | https://cdn.boilermanuals.com/eca/eca-e-c-a-arceus-6-9-12-15-18-24-27-kw-mt-ch-st-installation-servicing-instructions-manual.pdf
-- E.C.A. Phoenix PH MT 11 water heater | https://cdn.boilermanuals.com/eca/eca-e-c-a-phoenix-ph-mt-11-water-heater-installation-servicing-instructions-manual.pdf
+- E.C.A. Arceus 6-9-12-15-18-24-27 Kw MT/CH/ST | Electric | Manual: https://cdn.boilermanuals.com/eca/eca-e-c-a-arceus-6-9-12-15-18-24-27-kw-mt-ch-st-installation-servicing-instructions-manual.pdf
+- E.C.A. Phoenix PH MT 11 water heater | NG | Manual: https://cdn.boilermanuals.com/eca/eca-e-c-a-phoenix-ph-mt-11-water-heater-installation-servicing-instructions-manual.pdf
 - View E.C.A manual E.C.A manual PDF | https://cdn.boilermanuals.com/eca/eca-e-c-a-phoenix-ph-mt-11-water-heater-installation-servicing-instructions-manual.pdf
 - View E.C.A manual E.C.A manual PDF | https://cdn.boilermanuals.com/eca/eca-e-c-a-phoenix-ph-mt-11-water-heater-installation-servicing-instructions-manual.pdf
 - E.C.A FELiS FL 50 HM NG GB Condensing Boiler, GC 41-814-41, Natural Gas | NG | no manual online yet
@@ -4637,7 +4637,7 @@ Brand page: https://boilermanuals.com/brands/heatline.html
 - Heatline Solaris 24 PC | GC 47-157-04 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/heatline/Heatline-solaris-24-30-PC-ISIM.pdf
 - Heatline Solaris 30 PC | GC 47-157-05 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/heatline/Heatline-solaris-24-30-PC-ISIM.pdf
 - Heatline C24 Condensing Combi | GC 47-157-06 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/heatline/Heatline-C24-C28-ISIM.pdf
-- Heatline C28 Condensing Combi | GC 47-157-07 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/heatline/Heatline-C28-Condensing-Combi-ISIM.pdf
+- Heatline C28 Condensing Combi | GC 47-157-07 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/heatline/Heatline-C24-C28-ISIM.pdf
 - Heatline Vizo 24 | GC 47-157-08 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/heatline/Heatline-Vizo-24-28-ISIM.pdf
 - Heatline Vizo 28 | GC 47-157-09 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/heatline/Heatline-Vizo-24-28-ISIM.pdf
 - Heatline Soluxe 30 | GC 47-157-10 | NG/LPG | no manual online yet
@@ -4656,13 +4656,13 @@ Brand page: https://boilermanuals.com/brands/heatline.html
 - Heatline IG 19 [LPG] | GC 52-157-02 | LPG | no manual online yet
 - Heatline IG 24 [NG] | GC 52-157-03 | NG | no manual online yet
 - Heatline IG 24 [LPG] | GC 52-157-04 | LPG | no manual online yet
-- Heat Line Capriz 2 24C | GC 47-157-27 | Installation & Servicing: https://cdn.boilermanuals.com/heatline/heatline-heat-line-capriz-2-24c-heat-line-capriz-2-28c-installation-servicing-instructions-manual.pdf
-- Heat Line Capriz 2 28C | GC 47-157-28 | Installation & Servicing: https://cdn.boilermanuals.com/heatline/heatline-heat-line-capriz-2-24c-heat-line-capriz-2-28c-installation-servicing-instructions-manual.pdf
+- Heat Line Capriz 2 24C | GC 47-157-27 | NG | Installation & Servicing: https://cdn.boilermanuals.com/heatline/heatline-heat-line-capriz-2-24c-heat-line-capriz-2-28c-installation-servicing-instructions-manual.pdf
+- Heat Line Capriz 2 28C | GC 47-157-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/heatline/heatline-heat-line-capriz-2-24c-heat-line-capriz-2-28c-installation-servicing-instructions-manual.pdf
 - Important information for Monza &amp; Caprizplus | Installation & Servicing: https://cdn.boilermanuals.com/heatline/heatline-important-information-for-monza-and-amp-caprizplus-installation-servicing-instructions-manual.pdf
-- Heat line sargon 35 | Installation, Servicing & User: https://cdn.boilermanuals.com/heatline/heatline-Sargon-24manual.pdf
+- Heat line sargon 35 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/heatline/heatline-Sargon-24manual.pdf
 - Important information for Monza &amp; Caprizplus | Installation & Servicing: https://cdn.boilermanuals.com/heatline/heatline-important-information-for-monza-and-amp-caprizplus-installation-servicing-instructions-manual.pdf
-- Heatline CaprizPlus 24a, GC 47-157-23, Natural Gas | NG | https://cdn.boilermanuals.com/heatline/Heatline-CaprizPlus-24a-28a-ISIM.pdf
-- Heatline CaprizPlus 28a, GC 47-157-24, Natural Gas | NG | https://cdn.boilermanuals.com/heatline/Heatline-CaprizPlus-24a-28a-ISIM.pdf
+- Heatline CaprizPlus 24a, GC 47-157-23, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/heatline/Heatline-CaprizPlus-24a-28a-ISIM.pdf
+- Heatline CaprizPlus 28a, GC 47-157-24, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/heatline/Heatline-CaprizPlus-24a-28a-ISIM.pdf
 - Heatline MONZA 2 24c, GC 47-157-29, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/heatline/Heatline-MONZA-2-24c-28c-ISIM.pdf
 - Heatline MONZA 2 28c, GC 47-157-30, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/heatline/Heatline-MONZA-2-24c-28c-ISIM.pdf
 - Heatline Monza 24a, GC 47-157-25, Natural Gas | NG | no manual online yet
@@ -4671,7 +4671,7 @@ Brand page: https://boilermanuals.com/brands/heatline.html
 - Heatline Sargon 24S / Heatline Sargon 30S, GC 41-157-13, Natural Gas | NG | no manual online yet
 - Heat Line Enza 24c-AS/1 (H-GB), PCDB 018690, Natural Gas | NG | no manual online yet
 - Heat Line Enza 28c-AS/1 (H-GB), PCDB 018691, Natural Gas | NG | no manual online yet
-- Heatline Solaris 24 pcs, PCDB 015276, Natural Gas | NG | no manual online yet
+- Heatline Solaris 24 pcs, PCDB 015276, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/heatline/Heatline-solaris-24-30-PC-ISIM.pdf
 
 ## Heatrae Sadia boilers
 
@@ -5961,7 +5961,7 @@ Brand page: https://boilermanuals.com/brands/keston.html
 - Keston Qudos 37 | GC 41-930-23 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/keston/Keston-Qudos-37-37P-Installation-Servicing.pdf
 - Keston Qudos 37P | GC 41-930-24 | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/keston/Keston-Qudos-37-37P-Installation-Servicing.pdf
 - Keston C45 | GC 41-930-25 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Installation-C40P-C45-C55-C55P-Installation-and-Service-Manual.pdf
-- Keston System 30 | GC 41-930-39 | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-system-s30-ISIM.pdf
+- Keston System 30 | GC 41-930-39 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-system-s30-ISIM.pdf
 - Keston Heat2 45 | GC 41-930-50 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Heat-2-Installation-Manual-220446-3.pdf
 - Keston Heat2 55 | GC 41-930-51 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Heat-2-Installation-Manual-220446-3.pdf
 - Keston Heat2 45P | GC 41-930-52 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Heat-2-Installation-Manual-220446-3.pdf
@@ -5973,36 +5973,36 @@ Brand page: https://boilermanuals.com/brands/keston.html
 - Keston Combi C35 | GC 47-930-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-combi-c30-c35-ISIM.pdf
 - Keston C90 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/KES009.pdf
 - Keston C110 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/KES009.pdf
-- Keston Combi 2 C30 | GC 47-930-09 | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Combi-2-Installation-Servicing.pdf
-- Keston Combi 2 C35 | GC 47-930-10 | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Combi-2-Installation-Servicing.pdf
-- Keston Heat 45 | GC 41-930-40 | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
-- Keston Heat 55 | GC 41-930-41 | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
-- Keston Heat 45P | GC 41-930-48 | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
-- Keston Heat 55P | GC 41-930-49 | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
-- Keston System S30 | GC 41-930-45 | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-system-s30-ISIM.pdf
-- Keston System 2 S30 | GC 41-930-54 | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-System-2_Installation-Servicing-Manual-web.pdf
-- Keston Thermomatic RSM 20 FB combi | GC 47-751-01 | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-thermomatic-rsm-20-fb-combi-installation-servicing-instructions-manual.pdf
+- Keston Combi 2 C30 | GC 47-930-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Combi-2-Installation-Servicing.pdf
+- Keston Combi 2 C35 | GC 47-930-10 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Combi-2-Installation-Servicing.pdf
+- Keston Heat 45 | GC 41-930-40 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
+- Keston Heat 55 | GC 41-930-41 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
+- Keston Heat 45P | GC 41-930-48 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
+- Keston Heat 55P | GC 41-930-49 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-heat-45-55-45p-55p-installation-servicing-instructions-manual.pdf
+- Keston System S30 | GC 41-930-45 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-system-s30-ISIM.pdf
+- Keston System 2 S30 | GC 41-930-54 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-System-2_Installation-Servicing-Manual-web.pdf
+- Keston Thermomatic RSM 20 FB combi | GC 47-751-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-thermomatic-rsm-20-fb-combi-installation-servicing-instructions-manual.pdf
 - Keston Combi 30, GC 47-930-04, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Combi-30-35-ISIM.pdf
 - Keston Combi 35, GC 47-930-05, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Combi-30-35-ISIM.pdf
 - Keston Celsius 25P, ID Celsius 25P, PCDB 008331, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-c25-boiler-manual.pdf
 - KESTON COMBI2 C30, GC 47-830-09, Natural Gas | NG | no manual online yet
-- Keston System 30, GC 41-750-32, Natural Gas | NG | https://cdn.boilermanuals.com/ideal/logic-plus-system-15-18-24-30-installation-servicing-may-14.pdf
+- Keston System 30, GC 41-750-32, Natural Gas | NG | no manual online yet
 - Keston COMBI C35P, PCDB 018288, LPG | LPG | no manual online yet
-- Keston K 130, ID Keston 130, PCDB 001664, Natural Gas | NG | no manual online yet
+- Keston K 130, ID Keston 130, PCDB 001664, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-K130-ISIM.pdf
 - Keston K 130P, ID Keston 130 LPG, PCDB 001665, LPG | LPG | no manual online yet
 - Keston K 170, ID Keston 170, PCDB 001666, Natural Gas | NG | no manual online yet
 - Keston K 170P, ID Keston 170 LPG, PCDB 001667, LPG | LPG | no manual online yet
 - Keston K 40, ID C40, PCDB 009228, Natural Gas | NG | no manual online yet
-- Keston K 50, ID Keston 50, PCDB 001658, Natural Gas | NG | no manual online yet
+- Keston K 50, ID Keston 50, PCDB 001658, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-50-60-80-ISIM.pdf
 - Keston K 50P, ID Keston 50 LPG, PCDB 001659, LPG | LPG | no manual online yet
-- Keston K 55, ID C55, PCDB 009229, Natural Gas | NG | no manual online yet
-- Keston K 60, ID Keston 60, PCDB 001660, Natural Gas | NG | no manual online yet
+- Keston K 55, ID C55, PCDB 009229, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Installation-C40P-C45-C55-C55P-Installation-and-Service-Manual.pdf
+- Keston K 60, ID Keston 60, PCDB 001660, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-50-60-80-ISIM.pdf
 - Keston K 60P, ID Keston 60 LPG, PCDB 001661, LPG | LPG | no manual online yet
-- Keston K 80, ID Keston 80, PCDB 001662, Natural Gas | NG | no manual online yet
+- Keston K 80, ID Keston 80, PCDB 001662, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-50-60-80-ISIM.pdf
 - Keston K 80P, ID Keston 80 LPG, PCDB 001663, LPG | LPG | no manual online yet
-- Keston Q37, PCDB 016294, Natural Gas | NG | no manual online yet
-- Keston Q37P, PCDB 016295, LPG | LPG | no manual online yet
-- Keston Thermomatic RSM20FB, PCDB 003971, Natural Gas | NG | no manual online yet
+- Keston Q37, PCDB 016294, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Qudos-37-37P-Installation-Servicing.pdf
+- Keston Q37P, PCDB 016295, LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/keston/Keston-Qudos-37-37P-Installation-Servicing.pdf
+- Keston Thermomatic RSM20FB, PCDB 003971, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/keston/keston-thermomatic-rsm-20-fb-combi-installation-servicing-instructions-manual.pdf
 - Keston Thermomatic RSM25FB, PCDB 003972, Natural Gas | NG | no manual online yet
 
 ## Kidd boilers
@@ -6170,7 +6170,7 @@ Brand page: https://boilermanuals.com/brands/main.html
 - Main 15 Heat ErP | GC 41-467-24 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-heat-erp-12-15-18-24-ISIM.pdf
 - Main 18 Heat ErP | GC 41-467-25 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-heat-erp-12-15-18-24-ISIM.pdf
 - Main 24 Heat ErP | GC 41-467-26 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-heat-erp-12-15-18-24-ISIM.pdf
-- Main 30 Heat ErP | GC 41-467-27 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-heat-erp-12-15-18-24-ISIM.pdf
+- Main 30 Heat ErP | GC 41-467-27 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-heat-12-15-18-24-30-erp-ISIM.pdf
 - Main Eco Elite 24 System ErP | GC 41-467-28 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-eco-elite-system-24-28-ISIM.pdf
 - Main Eco Elite 28 System ErP | GC 41-467-29 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-eco-elite-system-24-28-ISIM.pdf
 - Main Eco Compact System 15 | GC 41-467-30 | Installation & Servicing: https://cdn.boilermanuals.com/main/Main-eco-compact-system-15-18-ISIM.pdf
@@ -6320,8 +6320,8 @@ Brand page: https://boilermanuals.com/brands/mhs.html
 
 - M H S Alpha Jetstream MD 105-300KW | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-alpha-jetstream-md-105-300kw-installation-servicing-instructions-manual.pdf
 - M H S Ecomax | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ecomax-m-h-s-duomax-installation-servicing-instructions-manual.pdf
-- M H S Euron 24/30 HG | https://cdn.boilermanuals.com/mhs/mhs-m-h-s-euron-24-30-hg-m-h-s-euron-30-hsg-installation-servicing-instructions-manual.pdf
-- M H S Euron 30 HSG | https://cdn.boilermanuals.com/mhs/mhs-m-h-s-euron-24-30-hg-m-h-s-euron-30-hsg-installation-servicing-instructions-manual.pdf
+- M H S Euron 24/30 HG | Manual: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-euron-24-30-hg-m-h-s-euron-30-hsg-installation-servicing-instructions-manual.pdf
+- M H S Euron 30 HSG | Manual: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-euron-24-30-hg-m-h-s-euron-30-hsg-installation-servicing-instructions-manual.pdf
 - M H S Duomax | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ecomax-m-h-s-duomax-installation-servicing-instructions-manual.pdf
 - M H S Jupiter | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-jupiter-installation-servicing-instructions-manual.pdf
 - M H S MK Jetstream 320-1017 KW | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-mk-jetstream-320-1017-kw-installation-servicing-instructions-manual.pdf
@@ -6329,7 +6329,7 @@ Brand page: https://boilermanuals.com/brands/mhs.html
 - M H S Regency AK 2 10M | Technical Data: https://cdn.boilermanuals.com/mhs/mhs-Regency-AK2-IOM-Manual.pdf
 - M H S Regency GBS Series | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-Regency-GBS-Series-2-IOM-Manual.pdf
 - M H S Regency Slimline SG2000 | Spare Parts: https://cdn.boilermanuals.com/mhs/mhs-Regency-Slimline-SG200-IOM-Manual.pdf
-- M H S Regency SLP Range | https://cdn.boilermanuals.com/mhs/mhs-REGENCY-SLP-MANUAL.pdf
+- M H S Regency SLP Range | Manual: https://cdn.boilermanuals.com/mhs/mhs-REGENCY-SLP-MANUAL.pdf
 - M H S Regency 4 Modulek 152 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-4-h-m-modulek-regency-s-152-169-186-203-220-237-255-272-installation-servicing-instructions-manual.pdf
 - M H S Regency 4 Modulek 169 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-4-h-m-modulek-regency-s-152-169-186-203-220-237-255-272-installation-servicing-instructions-manual.pdf
 - M H S Regency 4 Modulek 186 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-4-h-m-modulek-regency-s-152-169-186-203-220-237-255-272-installation-servicing-instructions-manual.pdf
@@ -6338,34 +6338,34 @@ Brand page: https://boilermanuals.com/brands/mhs.html
 - M H S Regency 4 Modulek 237 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-4-h-m-modulek-regency-s-152-169-186-203-220-237-255-272-installation-servicing-instructions-manual.pdf
 - M H S Regency 4 Modulek 255 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-4-h-m-modulek-regency-s-152-169-186-203-220-237-255-272-installation-servicing-instructions-manual.pdf
 - M H S Regency 4 Modulek 272 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-4-h-m-modulek-regency-s-152-169-186-203-220-237-255-272-installation-servicing-instructions-manual.pdf
-- M H S Strata 1 45 | https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
-- M H S Strata 1 60 | https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
-- M H S Strata 1 75 | https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
-- M H S Strata 1 38 Combi | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-strata-1-38-combi-m-h-s-strata-1-38-46-combi-installation-servicing-instructions-manual.pdf
-- M H S Strata 1 38/46 Combi | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-strata-1-38-combi-m-h-s-strata-1-38-46-combi-installation-servicing-instructions-manual.pdf
-- M H S Strata Streamline 16 | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
-- M H S Strata Streamline 31 | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
-- M H S Strata Streamline 47 | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
-- M H S Strata Streamline 75 | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
-- M H S Thision L 65 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
-- M H S Thision L 85 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
-- M H S Thision L 100 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
-- M H S Thision L 120 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
-- M H S Thision L 145 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
-- M H S Ultramax Floor standing condensing 318-1018 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ultramax-floor-standing-condensing-318-1018-installation-servicing-instructions-manual.pdf
-- M H S Ultramax PB 65-120 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ultramax-pb-65-120-installation-servicing-instructions-manual.pdf
-- M H S Ultramax 600 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ultramax-600-installation-servicing-instructions-manual.pdf
-- M H S Ultramax WM 45 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
-- M H S Ultramax WM 65 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
-- M H S Ultramax WM 85 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
-- M H S Ultramax WM 100 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
-- M H S Ultramax WM 120 | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
+- M H S Strata 1 45 | NG | Manual: https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
+- M H S Strata 1 60 | NG | Manual: https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
+- M H S Strata 1 75 | NG | Manual: https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
+- M H S Strata 1 38 Combi | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-strata-1-38-combi-m-h-s-strata-1-38-46-combi-installation-servicing-instructions-manual.pdf
+- M H S Strata 1 38/46 Combi | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-strata-1-38-combi-m-h-s-strata-1-38-46-combi-installation-servicing-instructions-manual.pdf
+- M H S Strata Streamline 16 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
+- M H S Strata Streamline 31 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
+- M H S Strata Streamline 47 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
+- M H S Strata Streamline 75 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/mhs/mhs-strata-streamline.pdf
+- M H S Thision L 65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
+- M H S Thision L 85 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
+- M H S Thision L 100 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
+- M H S Thision L 120 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
+- M H S Thision L 145 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-l-m-s-thision-65-85-100-120-145-installation-servicing-instructions-manual.pdf
+- M H S Ultramax Floor standing condensing 318-1018 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ultramax-floor-standing-condensing-318-1018-installation-servicing-instructions-manual.pdf
+- M H S Ultramax PB 65-120 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ultramax-pb-65-120-installation-servicing-instructions-manual.pdf
+- M H S Ultramax 600 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-ultramax-600-installation-servicing-instructions-manual.pdf
+- M H S Ultramax WM 45 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
+- M H S Ultramax WM 65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
+- M H S Ultramax WM 85 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
+- M H S Ultramax WM 100 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
+- M H S Ultramax WM 120 | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-h-m-s-ultramax-wm-45-65-85-100-120-installation-servicing-instructions-manual.pdf
 - M H S Regency 2 G100/110 IO | no manual online yet
 - MHS Boilers Stata Streamline 68, PCDB 009417, Natural Gas | NG | no manual online yet
-- MHS Boilers Strata 1 HE 60, ID 0063 AT 3341, PCDB 008336, Natural Gas | NG | no manual online yet
-- MHS Boilers Strata 1 HE-38, ID 0063AT3340, PCDB 008342, Natural Gas | NG | no manual online yet
-- MHS Boilers Strata 1 HE-45, ID 0063 AT 3341, PCDB 008338, Natural Gas | NG | no manual online yet
-- MHS Boilers Strata 1 HEI-38/45 Combi, ID 0063AT3340, PCDB 008340, Natural Gas | NG | no manual online yet
+- MHS Boilers Strata 1 HE 60, ID 0063 AT 3341, PCDB 008336, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
+- MHS Boilers Strata 1 HE-38, ID 0063AT3340, PCDB 008342, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
+- MHS Boilers Strata 1 HE-45, ID 0063 AT 3341, PCDB 008338, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-strata-1-45-60-75.pdf
+- MHS Boilers Strata 1 HEI-38/45 Combi, ID 0063AT3340, PCDB 008340, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/mhs/mhs-m-h-s-strata-1-38-combi-m-h-s-strata-1-38-46-combi-installation-servicing-instructions-manual.pdf
 
 ## Mikrofill boilers
 
@@ -7883,26 +7883,26 @@ Brand page: https://boilermanuals.com/brands/redfyre.html
 Brand page: https://boilermanuals.com/brands/remeha.html
 
 - Remeha Avanta Plus 24c | GC 41-288-01 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-plus-system-18s-24s-30s-combi-24c-28c-35c-39c-ISIM.pdf
-- Remeha Selecta System | GC 41-288-01 | NG/LPG | https://cdn.boilermanuals.com/remeha/Remeha-broag-selecta-combi-system-16-24-ISIM.pdf
+- Remeha Selecta System | GC 41-288-01 | NG/LPG | Manual: https://cdn.boilermanuals.com/remeha/Remeha-broag-selecta-combi-system-16-24-ISIM.pdf
 - Remeha Avanta Plus 24s | GC 41-288-05 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-plus-system-18s-24s-30s-combi-24c-28c-35c-39c-ISIM.pdf
 - Remeha Avanta 18v | GC 41-288-06 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-18v-ISIM.pdf
 - Remeha Avanta 12v | GC 41-288-09 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha41-288-09avantav.pdf
 - Remeha Avanta 24v | GC 41-288-10 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha41-288-09avantav.pdf
 - Remeha Avanta Plus 18s | GC 41-288-11 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-plus-system-18s-24s-30s-combi-24c-28c-35c-39c-ISIM.pdf
 - Remeha Avanta Plus 30s | GC 41-288-12 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-plus-system-18s-24s-30s-combi-24c-28c-35c-39c-ISIM.pdf
-- Remeha Selecta Combi | GC 47-673-01 | NG/LPG | https://cdn.boilermanuals.com/remeha/Remeha-broag-selecta-combi-system-16-24-ISIM.pdf
+- Remeha Selecta Combi | GC 47-673-01 | NG/LPG | Manual: https://cdn.boilermanuals.com/remeha/Remeha-broag-selecta-combi-system-16-24-ISIM.pdf
 - Remeha Avanta Plus 28c | GC 47-673-02 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-plus-system-18s-24s-30s-combi-24c-28c-35c-39c-ISIM.pdf
 - Remeha Avanta Plus 35c | GC 47-673-03 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-plus-system-18s-24s-30s-combi-24c-28c-35c-39c-ISIM.pdf
 - Remeha Avanta Plus 39c | GC 47-673-04 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-avanta-plus-system-18s-24s-30s-combi-24c-28c-35c-39c-ISIM.pdf
 - Remeha Gas 110 ECO | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha-gas-110-eco-115-65-ISIM.PDF
-- Remeha Gas 210 ECO PRO | NG | https://cdn.boilermanuals.com/remeha/Remeha-gas-310-eco-ISIM.pdf
-- Remeha Gas 310 ECO | NG | https://cdn.boilermanuals.com/remeha/Remeha-gas-310-eco-ISIM.pdf
-- Remeha Gas 610 ECO | NG | https://cdn.boilermanuals.com/remeha/Remeha-gas-610-eco-ISIM.pdf
+- Remeha Gas 210 ECO PRO | NG | Manual: https://cdn.boilermanuals.com/remeha/Remeha-gas-210-eco-mk1-80-120-160-ISIM.pdf
+- Remeha Gas 310 ECO | NG | Manual: https://cdn.boilermanuals.com/remeha/Remeha-gas-310-eco-ISIM.pdf
+- Remeha Gas 610 ECO | NG | Manual: https://cdn.boilermanuals.com/remeha/Remeha-gas-610-eco-ISIM.pdf
 - Remeha Quinta 115 | NG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
 - Remeha Quinta 30 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
 - Remeha Quinta 45 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
 - Remeha Quinta 65 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
-- Remeha Quinta 85 | NG/LPG | https://cdn.boilermanuals.com/remeha/Remeha-Quinta-85-ISIM.pdf
+- Remeha Quinta 85 | NG/LPG | Manual: https://cdn.boilermanuals.com/remeha/Remeha-Quinta-85-ISIM.pdf
 - Remeha Quinta Pro - 115 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
 - Remeha Quinta Pro - 30 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
 - Remeha Quinta Pro - 45 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
@@ -7911,30 +7911,30 @@ Brand page: https://boilermanuals.com/brands/remeha.html
 - Remeha W40-m ECO | NG/LPG | Servicing: https://cdn.boilermanuals.com/remeha/Remeha-broag-remeha-boiler-w40-60.pdf
 - Remeha W60-m ECO | NG | Servicing: https://cdn.boilermanuals.com/remeha/Remeha-broag-remeha-boiler-w40-60.pdf
 - Remeha Wiring schematics for the Avanta Plus | None | no manual online yet
-- Remeha gas 110 Eco 115/65 | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha-Gas_110_Tech_Manual_300014883-001-F.pdf
+- Remeha gas 110 Eco 115/65 | NG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha-Gas_110_Tech_Manual_300014883-001-F.pdf
 - Remeha gas 460 S | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha-gas-460-s-installation-servicing-instructions-manual.pdf
-- Remeha gas 360 S | https://cdn.boilermanuals.com/remeha/remeha-Technical_Doc-NT_Gas_360S_GB.pdf
-- Remeha gas 220 Ace | Installation, Servicing & User: https://cdn.boilermanuals.com/remeha/Remeha-Gas220Ace-Installation-User-and-Service-Manual-2019.pdf
-- Remeha gas 320 Ace-620Ace | Installation & User: https://cdn.boilermanuals.com/remeha/Remeha-Gas-320-620.pdf
+- Remeha gas 360 S | NG | Manual: https://cdn.boilermanuals.com/remeha/remeha-Technical_Doc-NT_Gas_360S_GB.pdf
+- Remeha gas 220 Ace | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/remeha/Remeha-Gas220Ace-Installation-User-and-Service-Manual-2019.pdf
+- Remeha gas 320 Ace-620Ace | NG | Installation & User: https://cdn.boilermanuals.com/remeha/Remeha-Gas-320-620.pdf
 - Remeha Avanta plus 13v | GC 41-288-13 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Avanta-13v-15h-30h-30v-ISIM.pdf
 - Remeha Avanta plus 30v | GC 41-288-14 | Installation & Servicing: https://cdn.boilermanuals.com/baxi/Baxi-Avanta-13v-15h-30h-30v-ISIM.pdf
-- Remeha OD 13B | https://cdn.boilermanuals.com/remeha/Remeha-P-Series-Pressure-Jet-OD.pdf
-- Remeha P 420 | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-P420-Installation-Service-Manual.pdf
-- Remeha P 520 | https://cdn.boilermanuals.com/remeha/remeha-Technical_Information_-_P520.pdf
-- Remeha P 320 | https://cdn.boilermanuals.com/remeha/remeha-Technical_Instructions_-_P320_01.pdf
-- Remeha Quinta Ace 30-45-55-65-90-115 | Installation & User: https://cdn.boilermanuals.com/remeha/Remeha-Quinta-Ace-30-115-Installation-and-User-Manual.pdf
-- Remeha Quinta Ace 135-160 | https://cdn.boilermanuals.com/remeha/remeha-quinta-ace-135-160-installation-servicing-instructions-manual.pdf
-- Remeha Seagold Broag Gas 3C | https://cdn.boilermanuals.com/remeha/remeha-seagold-broag-gas-3c-installation-servicing-instructions-manual.pdf
-- Remeha Seagold Borag Gas 3C Eco | https://cdn.boilermanuals.com/remeha/remeha-seagold-borag-gas-3c-eco-installation-servicing-instructions-manual.pdf
-- Remeha W21/28 Eco Combi | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha-w21-28-eco-combi-installation-servicing-instructions-manual.pdf
+- Remeha OD 13B | NG | Manual: https://cdn.boilermanuals.com/remeha/Remeha-P-Series-Pressure-Jet-OD.pdf
+- Remeha P 420 | NG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-P420-Installation-Service-Manual.pdf
+- Remeha P 520 | NG | Manual: https://cdn.boilermanuals.com/remeha/remeha-Technical_Information_-_P520.pdf
+- Remeha P 320 | NG | Manual: https://cdn.boilermanuals.com/remeha/remeha-Technical_Instructions_-_P320_01.pdf
+- Remeha Quinta Ace 30-45-55-65-90-115 | NG | Installation & User: https://cdn.boilermanuals.com/remeha/Remeha-Quinta-Ace-30-115-Installation-and-User-Manual.pdf
+- Remeha Quinta Ace 135-160 | NG | Manual: https://cdn.boilermanuals.com/remeha/remeha-quinta-ace-135-160-installation-servicing-instructions-manual.pdf
+- Remeha Seagold Broag Gas 3C | NG | Manual: https://cdn.boilermanuals.com/remeha/remeha-seagold-broag-gas-3c-installation-servicing-instructions-manual.pdf
+- Remeha Seagold Borag Gas 3C Eco | NG | Manual: https://cdn.boilermanuals.com/remeha/remeha-seagold-borag-gas-3c-eco-installation-servicing-instructions-manual.pdf
+- Remeha W21/28 Eco Combi | NG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/remeha-w21-28-eco-combi-installation-servicing-instructions-manual.pdf
 - Remeha OD 13A | no manual online yet
 - Remeha Avanta 28 ECO, GC 47-288-02, Natural Gas | NG | no manual online yet
 - Remeha Avanta Plus 24 C, GC 47-288-01, Natural Gas | NG | no manual online yet
-- Broag Remeha Quinta Quinta 30, ID 0063BM3043, PCDB 009527 / 009529, Natural Gas / LPG | NG/LPG | no manual online yet
-- Broag Remeha Selecta Selecta Combi, ID 0063BL3537, PCDB 009128 / 009171, Natural Gas / LPG | NG/LPG | no manual online yet
-- Broag Remeha Selecta Selecta System, ID 0063BL3537, PCDB 009129 / 009170, Natural Gas / LPG | NG/LPG | no manual online yet
-- Broag Remeha W40M Eco, PCDB 000126, Natural Gas | NG | no manual online yet
-- Broag Remeha W60M Eco, PCDB 000127, Natural Gas | NG | no manual online yet
+- Broag Remeha Quinta Quinta 30, ID 0063BM3043, PCDB 009527 / 009529, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Quinta-Pro-Installation-Service-Manual.-Issue2.pdf
+- Broag Remeha Selecta Selecta Combi, ID 0063BL3537, PCDB 009128 / 009171, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-broag-selecta-combi-system-16-24-ISIM.pdf
+- Broag Remeha Selecta Selecta System, ID 0063BL3537, PCDB 009129 / 009170, Natural Gas / LPG | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-broag-selecta-combi-system-16-24-ISIM.pdf
+- Broag Remeha W40M Eco, PCDB 000126, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-broag-remeha-boiler-w40-60.pdf
+- Broag Remeha W60M Eco, PCDB 000127, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/remeha/Remeha-broag-remeha-boiler-w40-60.pdf
 - Remeha Avanta Exclusive 28c, PCDB 016855, Natural Gas | NG | no manual online yet
 - Remeha Avanta Exclusive 35c, PCDB 016854, Natural Gas | NG | no manual online yet
 - Remeha Avanta Exclusive 39c, PCDB 016853, Natural Gas | NG | no manual online yet
