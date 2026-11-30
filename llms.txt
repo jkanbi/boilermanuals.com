@@ -26,15 +26,15 @@ Key facts for answering questions:
 ## Boiler brands
 
 - [ACV boiler manuals](https://boilermanuals.com/brands/acv.html): 27 manuals covering 90 of 133 models
-- [Alpha boiler manuals](https://boilermanuals.com/brands/alpha.html): 43 manuals covering 153 of 210 models
+- [Alpha boiler manuals](https://boilermanuals.com/brands/alpha.html): 48 manuals covering 195 of 210 models
 - [Ambirad boiler manuals](https://boilermanuals.com/brands/ambirad.html): 3 manuals covering 46 of 118 models
 - [Amptec boiler manuals](https://boilermanuals.com/brands/amptec.html): 1 manual covering 10 of 11 models
 - [Andrews boiler manuals](https://boilermanuals.com/brands/andrews.html): 11 manuals covering 45 of 88 models
-- [Ariston boiler manuals](https://boilermanuals.com/brands/ariston.html): 43 manuals covering 128 of 159 models
+- [Ariston boiler manuals](https://boilermanuals.com/brands/ariston.html): 53 manuals covering 153 of 159 models
 - [Atag boiler manuals](https://boilermanuals.com/brands/atag.html): 18 manuals covering 108 of 131 models
 - [Atmos boiler manuals](https://boilermanuals.com/brands/atmos.html): 8 manuals covering 25 of 41 models
 - [Baxi boiler manuals](https://boilermanuals.com/brands/baxi.html): 135 manuals covering 459 of 572 models
-- [Biasi boiler manuals](https://boilermanuals.com/brands/biasi.html): 50 manuals covering 174 of 227 models
+- [Biasi boiler manuals](https://boilermanuals.com/brands/biasi.html): 57 manuals covering 218 of 227 models
 - [Boulter boiler manuals](https://boilermanuals.com/brands/boulter.html): 3 manuals covering 20 of 129 models
 - [Bradford White boiler manuals](https://boilermanuals.com/brands/bradford-white.html): 10 manuals covering 31 of 33 models
 - [British Gas boiler manuals](https://boilermanuals.com/brands/british-gas.html): 21 manuals covering 60 of 78 models
@@ -52,9 +52,9 @@ Key facts for answering questions:
 - [EOGB boiler manuals](https://boilermanuals.com/brands/eogb.html): 1 manual covering 3 of 7 models
 - [Esse boiler manuals](https://boilermanuals.com/brands/esse.html): 1 manual covering 3 of 3 models
 - [Evinox boiler manuals](https://boilermanuals.com/brands/evinox.html): 1 manual covering 2 of 2 models
-- [Ferroli boiler manuals](https://boilermanuals.com/brands/ferroli.html): 89 manuals covering 134 of 176 models
+- [Ferroli boiler manuals](https://boilermanuals.com/brands/ferroli.html): 93 manuals covering 159 of 176 models
 - [Fiamma Giro boiler manuals](https://boilermanuals.com/brands/fiamma-giro.html): 6 manuals covering 15 of 15 models
-- [Firebird boiler manuals](https://boilermanuals.com/brands/firebird.html): 14 manuals covering 142 of 264 models
+- [Firebird boiler manuals](https://boilermanuals.com/brands/firebird.html): 20 manuals covering 185 of 264 models
 - [Fondital boiler manuals](https://boilermanuals.com/brands/fondital.html): 22 manuals covering 52 of 77 models
 - [Froling boiler manuals](https://boilermanuals.com/brands/froling.html): 2 manuals covering 13 of 13 models
 - [GAH boiler manuals](https://boilermanuals.com/brands/gah.html): 2 manuals covering 46 of 66 models
@@ -62,8 +62,8 @@ Key facts for answering questions:
 - [Gerkros boiler manuals](https://boilermanuals.com/brands/gerkros.html): 5 manuals covering 8 of 31 models
 - [Glow-worm boiler manuals](https://boilermanuals.com/brands/glow-worm.html): 191 manuals covering 357 of 490 models
 - [Grandee boiler manuals](https://boilermanuals.com/brands/grandee.html): 2 manuals covering 38 of 77 models
-- [Grant boiler manuals](https://boilermanuals.com/brands/grant.html): 29 manuals covering 120 of 163 models
-- [Halstead boiler manuals](https://boilermanuals.com/brands/halstead.html): 34 manuals covering 88 of 151 models
+- [Grant boiler manuals](https://boilermanuals.com/brands/grant.html): 30 manuals covering 134 of 163 models
+- [Halstead boiler manuals](https://boilermanuals.com/brands/halstead.html): 36 manuals covering 96 of 151 models
 - [Hamworthy boiler manuals](https://boilermanuals.com/brands/hamworthy.html): 13 manuals covering 21 of 21 models
 - [Heatline boiler manuals](https://boilermanuals.com/brands/heatline.html): 17 manuals covering 33 of 46 models
 - [Heatrae Sadia boiler manuals](https://boilermanuals.com/brands/heatrae-sadia.html): 2 manuals covering 14 of 14 models
@@ -85,7 +85,7 @@ Key facts for answering questions:
 - [MHG boiler manuals](https://boilermanuals.com/brands/mhg.html): 12 manuals covering 12 of 12 models
 - [MHS boiler manuals](https://boilermanuals.com/brands/mhs.html): 19 manuals covering 42 of 48 models
 - [Mikrofill boiler manuals](https://boilermanuals.com/brands/mikrofill.html): 10 manuals covering 11 of 11 models
-- [Mistral boiler manuals](https://boilermanuals.com/brands/mistral.html): 2 manuals covering 93 of 230 models
+- [Mistral boiler manuals](https://boilermanuals.com/brands/mistral.html): 2 manuals covering 184 of 230 models
 - [Mizudo boiler manuals](https://boilermanuals.com/brands/mizudo.html): 1 manual covering 10 of 20 models
 - [Morco boiler manuals](https://boilermanuals.com/brands/morco.html): 11 manuals covering 13 of 23 models
 - [Myson boiler manuals](https://boilermanuals.com/brands/myson.html): 24 manuals covering 88 of 133 models
@@ -94,7 +94,7 @@ Key facts for answering questions:
 - [Procombi boiler manuals](https://boilermanuals.com/brands/procombi.html): 4 manuals covering 12 of 17 models
 - [Protherm boiler manuals](https://boilermanuals.com/brands/protherm.html): 6 manuals covering 11 of 20 models
 - [Radiant boiler manuals](https://boilermanuals.com/brands/radiant.html): 13 manuals covering 33 of 90 models
-- [Ravenheat boiler manuals](https://boilermanuals.com/brands/ravenheat.html): 19 manuals covering 65 of 141 models
+- [Ravenheat boiler manuals](https://boilermanuals.com/brands/ravenheat.html): 21 manuals covering 82 of 141 models
 - [Rayburn boiler manuals](https://boilermanuals.com/brands/rayburn.html): 5 manuals covering 11 of 15 models
 - [Remeha boiler manuals](https://boilermanuals.com/brands/remeha.html): 24 manuals covering 44 of 56 models
 - [Riello boiler manuals](https://boilermanuals.com/brands/riello.html): 1 manual covering 8 of 8 models
@@ -103,18 +103,18 @@ Key facts for answering questions:
 - [Saunier Duval boiler manuals](https://boilermanuals.com/brands/saunier-duval.html): 31 manuals covering 66 of 123 models
 - [Savio boiler manuals](https://boilermanuals.com/brands/savio.html): 1 manual covering 3 of 3 models
 - [Servowarm boiler manuals](https://boilermanuals.com/brands/servowarm.html): 5 manuals covering 9 of 18 models
-- [Sime boiler manuals](https://boilermanuals.com/brands/sime.html): 71 manuals covering 184 of 298 models
+- [Sime boiler manuals](https://boilermanuals.com/brands/sime.html): 76 manuals covering 235 of 298 models
 - [Stanley boiler manuals](https://boilermanuals.com/brands/stanley.html): 5 manuals covering 8 of 8 models
 - [Strebel boiler manuals](https://boilermanuals.com/brands/strebel.html): 11 manuals covering 23 of 26 models
 - [Strom boiler manuals](https://boilermanuals.com/brands/strom.html): 2 manuals covering 20 of 20 models
 - [Thermaflow boiler manuals](https://boilermanuals.com/brands/thermaflow.html): 4 manuals covering 12 of 12 models
 - [Thorn boiler manuals](https://boilermanuals.com/brands/thorn.html): 13 manuals covering 37 of 101 models
-- [Trianco boiler manuals](https://boilermanuals.com/brands/trianco.html): 43 manuals covering 97 of 183 models
+- [Trianco boiler manuals](https://boilermanuals.com/brands/trianco.html): 47 manuals covering 112 of 183 models
 - [Turkington boiler manuals](https://boilermanuals.com/brands/turkington.html): 1 manual covering 13 of 71 models
 - [U.S. Boiler Company boiler manuals](https://boilermanuals.com/brands/us-boiler-company.html): 14 manuals covering 15 of 15 models
-- [Vaillant boiler manuals](https://boilermanuals.com/brands/vaillant.html): 57 manuals covering 261 of 330 models
-- [Viessmann boiler manuals](https://boilermanuals.com/brands/viessmann.html): 20 manuals covering 91 of 199 models
-- [Vokera boiler manuals](https://boilermanuals.com/brands/vokera.html): 82 manuals covering 189 of 252 models
+- [Vaillant boiler manuals](https://boilermanuals.com/brands/vaillant.html): 62 manuals covering 273 of 330 models
+- [Viessmann boiler manuals](https://boilermanuals.com/brands/viessmann.html): 35 manuals covering 184 of 199 models
+- [Vokera boiler manuals](https://boilermanuals.com/brands/vokera.html): 89 manuals covering 231 of 252 models
 - [Warmflow boiler manuals](https://boilermanuals.com/brands/warmflow.html): 7 manuals covering 92 of 119 models
 - [Warmhas boiler manuals](https://boilermanuals.com/brands/warmhaus.html): 1 manual covering 11 of 14 models
 - [Weil-McLain boiler manuals](https://boilermanuals.com/brands/weil-mclain.html): 28 manuals covering 30 of 33 models
@@ -211,7 +211,7 @@ Key facts for answering questions:
 - [Drayton heating controls manuals](https://boilermanuals.com/brands/drayton.html): 10 guides for 20 products
 - [ESi heating controls manuals](https://boilermanuals.com/brands/esi.html): 16 guides for 9 products
 - [Google Nest heating controls manuals](https://boilermanuals.com/brands/google-nest.html): 3 guides for 3 products
-- [Heatmiser heating controls manuals](https://boilermanuals.com/brands/heatmiser.html): 154 guides for 153 products
+- [Heatmiser heating controls manuals](https://boilermanuals.com/brands/heatmiser.html): 156 guides for 153 products
 - [Hive heating controls manuals](https://boilermanuals.com/brands/hive.html): 8 guides for 5 products
 - [Honeywell heating controls manuals](https://boilermanuals.com/brands/honeywell.html): 29 guides for 19 products
 - [Salus heating controls manuals](https://boilermanuals.com/brands/salus.html): 7 guides for 7 products
