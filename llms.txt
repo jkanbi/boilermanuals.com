@@ -57,11 +57,11 @@ Key facts for answering questions:
 - [Firebird boiler manuals](https://boilermanuals.com/brands/firebird.html): 20 manuals covering 185 of 264 models
 - [Fondital boiler manuals](https://boilermanuals.com/brands/fondital.html): 22 manuals covering 52 of 77 models
 - [Froling boiler manuals](https://boilermanuals.com/brands/froling.html): 2 manuals covering 13 of 13 models
-- [GAH boiler manuals](https://boilermanuals.com/brands/gah.html): 2 manuals covering 46 of 66 models
+- [GAH boiler manuals](https://boilermanuals.com/brands/gah.html): 2 manuals covering 53 of 66 models
 - [Geminox boiler manuals](https://boilermanuals.com/brands/geminox.html): 16 manuals covering 34 of 44 models
 - [Gerkros boiler manuals](https://boilermanuals.com/brands/gerkros.html): 5 manuals covering 8 of 31 models
 - [Glow-worm boiler manuals](https://boilermanuals.com/brands/glow-worm.html): 191 manuals covering 357 of 490 models
-- [Grandee boiler manuals](https://boilermanuals.com/brands/grandee.html): 2 manuals covering 38 of 77 models
+- [Grandee boiler manuals](https://boilermanuals.com/brands/grandee.html): 2 manuals covering 43 of 77 models
 - [Grant boiler manuals](https://boilermanuals.com/brands/grant.html): 30 manuals covering 134 of 163 models
 - [Halstead boiler manuals](https://boilermanuals.com/brands/halstead.html): 36 manuals covering 96 of 151 models
 - [Hamworthy boiler manuals](https://boilermanuals.com/brands/hamworthy.html): 13 manuals covering 21 of 21 models
