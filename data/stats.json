@@ -1,44 +1,44 @@
 {
- "generated": "2026-11-20",
+ "generated": "2026-11-30",
  "pcdb": {
   "source": "SAP 10 PCDB (pcdb10.dat): table 105 gas and oil boilers, table 122 solid fuel and biomass boilers, table 131 twin-burner range cooker boilers, table 143 micro-CHP (SAP illustrative placeholder entries excluded)",
-  "revision": "601",
-  "file_date": "2026-10-30",
-  "table105_date": "2026-05-29",
-  "records": 7238,
+  "revision": "602",
+  "file_date": "2026-11-27",
+  "table105_date": "2026-11-27",
+  "records": 7256,
   "other_fuel_records": 0
  },
- "manuals_total": 2208,
+ "manuals_total": 2357,
  "brands_listed": 179,
  "models": {
-  "listed": 10024,
-  "with_manual": 6419,
-  "pct": 64.0
+  "listed": 10040,
+  "with_manual": 7244,
+  "pct": 72.2
  },
  "fuels": {
   "gas": {
    "label": "Gas",
-   "pcdb_total": 4326,
-   "with_manual": 2250,
-   "pct": 52.0
+   "pcdb_total": 4335,
+   "with_manual": 2628,
+   "pct": 60.6
   },
   "lpg": {
    "label": "LPG",
-   "pcdb_total": 1213,
-   "with_manual": 512,
-   "pct": 42.2
+   "pcdb_total": 1222,
+   "with_manual": 691,
+   "pct": 56.5
   },
   "oil": {
    "label": "Oil",
    "pcdb_total": 1680,
-   "with_manual": 796,
-   "pct": 47.4
+   "with_manual": 1022,
+   "pct": 60.8
   },
   "hvo": {
    "label": "HVO",
    "pcdb_total": 19,
-   "with_manual": 0,
-   "pct": 0.0
+   "with_manual": 17,
+   "pct": 89.5
   }
  },
  "categories": {
@@ -46,15 +46,15 @@
    "label": "Solid fuel &amp; biomass",
    "pcdb_table": 122,
    "pcdb_total": 171,
-   "with_manual": 25,
-   "pct": 14.6
+   "with_manual": 29,
+   "pct": 17.0
   },
   "cooker": {
    "label": "Range cooker boilers",
    "pcdb_table": 131,
    "pcdb_total": 36,
-   "with_manual": 20,
-   "pct": 55.6
+   "with_manual": 22,
+   "pct": 61.1
   },
   "micro_chp": {
    "label": "Micro-CHP",
@@ -65,17 +65,17 @@
   }
  },
  "electric": {
-  "models_listed": 196,
-  "models_with_manual": 140,
-  "pct": 71.4,
+  "models_listed": 254,
+  "models_with_manual": 205,
+  "pct": 80.7,
   "brochure_only_rows_excluded": 5,
   "note": "not in PCDB; share of the electric models we list, not part of the PCDB overall figure"
  },
  "controls": {
   "models_listed": 232,
-  "models_with_manual": 227,
-  "pct": 97.8,
-  "files": 240,
+  "models_with_manual": 229,
+  "pct": 98.7,
+  "files": 245,
   "listed_on_boiler_pages": 2,
   "pages": [
    "danfoss",
@@ -92,34 +92,30 @@
  },
  "brochure_pdfs_excluded": [
   "drayton/drayton-motorised-valve-IG.pdf",
-  "ferroli/ferroli-Optima-800-Manual1.pdf",
-  "ferroli/ferroli-Optima-900-Manual1.pdf",
   "fischer/fischer-electric-boilers-product-catalogue.pdf",
   "honeywell/honeywell-st699-IMUG.pdf",
   "honeywell/honeywell-st9000-IM.pdf",
   "honeywell/honeywell-st9400-st9500-installation-wiring.pdf",
   "mhs/mhs-Regency-AK2-IOM-Manual.pdf",
-  "radiant/radiant-New-Open-vented-no-30-29-7-02-prot.PDF",
-  "stanley/Stanley-Alpha-120-150K-Site-Requirements-Commissioning.pdf",
-  "vaillant/vaillant-domestic-boiler-brochure-2018.pdf"
+  "stanley/Stanley-Alpha-120-150K-Site-Requirements-Commissioning.pdf"
  ],
  "pcdb_overall": {
-  "records": 7455,
-  "with_manual": 3603,
-  "pct": 48.3,
+  "records": 7473,
+  "with_manual": 4409,
+  "pct": 59.0,
   "denominator": "all PCDB boiler records: table 105 gas/oil + table 122 solid fuel and biomass + table 131 range cooker boilers + table 143 micro-CHP"
  },
  "pcdb_gas_oil": {
-  "records": 7238,
-  "with_manual": 3558,
-  "pct": 49.2,
+  "records": 7256,
+  "with_manual": 4358,
+  "pct": 60.1,
   "note": "table 105 only (the figure published before solid fuel, cooker boilers and micro-CHP were added)"
  },
  "energy": {
-  "boiler_rows": 9816,
-  "rated": 5367,
-  "no_rating": 4449,
-  "pct_rated": 54.7,
+  "boiler_rows": 9771,
+  "rated": 5809,
+  "no_rating": 3962,
+  "pct_rated": 59.5,
   "letters": {
    "A+++": {
     "erp": 0,
@@ -137,34 +133,34 @@
     "total": 0
    },
    "A": {
-    "erp": 309,
-    "sap": 2846,
-    "total": 3155
+    "erp": 313,
+    "sap": 3047,
+    "total": 3360
    },
    "B": {
     "erp": 0,
-    "sap": 793,
-    "total": 793
+    "sap": 850,
+    "total": 850
    },
    "C": {
     "erp": 0,
-    "sap": 650,
-    "total": 650
+    "sap": 674,
+    "total": 674
    },
    "D": {
     "erp": 0,
-    "sap": 583,
-    "total": 583
+    "sap": 695,
+    "total": 695
    },
    "E": {
     "erp": 0,
-    "sap": 120,
-    "total": 120
+    "sap": 148,
+    "total": 148
    },
    "F": {
     "erp": 0,
-    "sap": 64,
-    "total": 64
+    "sap": 80,
+    "total": 80
    },
    "G": {
     "erp": 0,
@@ -177,57 +173,57 @@
     "A+++": 0,
     "A++": 0,
     "A+": 0,
-    "A": 1407,
-    "B": 194,
-    "C": 220,
-    "D": 191,
-    "E": 11,
-    "F": 0,
+    "A": 1564,
+    "B": 219,
+    "C": 230,
+    "D": 224,
+    "E": 22,
+    "F": 4,
     "G": 0,
-    "none": 579,
-    "total": 2602
+    "none": 519,
+    "total": 2782
    },
    "System": {
     "A+++": 0,
     "A++": 0,
     "A+": 0,
-    "A": 368,
-    "B": 93,
-    "C": 52,
-    "D": 24,
+    "A": 391,
+    "B": 103,
+    "C": 54,
+    "D": 25,
     "E": 1,
     "F": 0,
     "G": 0,
-    "none": 153,
-    "total": 691
+    "none": 129,
+    "total": 703
    },
    "Regular": {
     "A+++": 0,
     "A++": 0,
     "A+": 0,
-    "A": 77,
+    "A": 88,
     "B": 1,
     "C": 0,
     "D": 0,
     "E": 0,
     "F": 0,
     "G": 0,
-    "none": 27,
-    "total": 105
+    "none": 20,
+    "total": 109
    },
    "System/Regular": {
     "A+++": 0,
     "A++": 0,
     "A+": 0,
-    "A": 1254,
-    "B": 504,
-    "C": 362,
-    "D": 271,
-    "E": 78,
-    "F": 56,
+    "A": 1288,
+    "B": 527,
+    "C": 375,
+    "D": 344,
+    "E": 92,
+    "F": 69,
     "G": 2,
-    "none": 1056,
-    "total": 3583
+    "none": 1068,
+    "total": 3765
    },
    "CPSU": {
     "A+++": 0,
@@ -247,24 +243,24 @@
     "A+++": 0,
     "A++": 0,
     "A+": 0,
-    "A": 49,
-    "B": 1,
-    "C": 9,
-    "D": 96,
-    "E": 30,
-    "F": 8,
+    "A": 29,
+    "B": 0,
+    "C": 8,
+    "D": 101,
+    "E": 33,
+    "F": 7,
     "G": 0,
-    "none": 2634,
-    "total": 2827
+    "none": 2226,
+    "total": 2404
    }
   },
   "type_sources": {
-   "ccb_badge": 1751,
-   "cb_badge": 2106,
-   "pcdb_main_type": 2866,
-   "name_cue": 266,
-   "split_by_name_cue": 677,
-   "unknown": 2827
+   "ccb_badge": 1987,
+   "cb_badge": 2338,
+   "pcdb_main_type": 2857,
+   "name_cue": 185,
+   "split_by_name_cue": 723,
+   "unknown": 2404
   },
   "method": "Counted per row from the Energy column of the brand pages. ErP class where published, otherwise efficiency band from SAP seasonal efficiency (SEDBUK 2009 scale). Boiler rows = all brand-table rows except heating controls, heat pumps/hybrids, electric boilers, warm air units and '(any model)' request rows. Type: CCB badge -> Combi, CB badge -> System/Regular; otherwise the PCDB main type (field 15: 2 combi, 1 regular incl. system, 3 CPSU) of the PCDB record the row is identified by (PCDB index or GC number); System/Regular is split into System or Regular only when the model name says so unambiguously; rows with no PCDB type use clear model-name cues (combi / system / regular, heat only, conventional, open vent, Ri) only when exactly one cue matches."
  },
