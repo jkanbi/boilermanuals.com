@@ -2165,31 +2165,31 @@ Brand page: https://boilermanuals.com/brands/british-gas.html
 
 Brand page: https://boilermanuals.com/brands/buderus.html
 
-- Buderus 800-43 | GC 41-110-14 | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 800-60 | GC 41-110-15 | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 600-11S | GC 41-110-16 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
-- Buderus 600-19S | GC 41-110-17 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
-- Buderus 600-24S | GC 41-110-18 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
-- Buderus 800-24 | GC 41-110-19 | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 800-29 | GC 41-110-20 | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 600-11R | GC 41-110-21 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
-- Buderus 600-19R | GC 41-110-22 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
-- Buderus 600-24R | GC 41-110-23 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
-- Buderus 500-24/S | GC 41-110-24 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500-24s.pdf.pdf
-- Buderus 600-24C | GC 47-110-01 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
-- Buderus 600-28C | GC 47-110-02 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-28c.pdf.pdf
-- Buderus 500-28C | GC 47-110-03 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
-- Buderus 500-24C | GC 47-110-04 | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
-- Buderus 800-24T25/V | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 800-29T25/V | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 800-24T25/H | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 800-29T25/H | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 800-43 | GC 41-110-14 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 800-60 | GC 41-110-15 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 600-11S | GC 41-110-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Buderus 600-19S | GC 41-110-17 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Buderus 600-24S | GC 41-110-18 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Buderus 800-24 | GC 41-110-19 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 800-29 | GC 41-110-20 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 600-11R | GC 41-110-21 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Buderus 600-19R | GC 41-110-22 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Buderus 600-24R | GC 41-110-23 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-11R19R24R.pdf.pdf
+- Buderus 500-24/S | GC 41-110-24 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500-24s.pdf.pdf
+- Buderus 600-24C | GC 47-110-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-S-type.pdf.pdf
+- Buderus 600-28C | GC 47-110-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-600-28c.pdf.pdf
+- Buderus 500-28C | GC 47-110-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
+- Buderus 500-24C | GC 47-110-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/buderus/budrus-500range.pdf.pdf
+- Buderus 800-24T25/V | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 800-29T25/V | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 800-24T25/H | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 800-29T25/H | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
 - Buderus Logamax Plus GB162 LB 80Kw | no manual online yet
 - Buderus Logamax Plus GB162 LB 100Kw | no manual online yet
-- Buderus Logamax Plus GB172 | https://cdn.boilermanuals.com/buderus/Buderus-Logamax-Plus-GB172-GB172T-Install.pdf
-- Buderus Logamax Plus GB172T | https://cdn.boilermanuals.com/buderus/Buderus-Logamax-Plus-GB172-GB172T-Install.pdf
-- Buderus 800-43 | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
-- Buderus 800-60 | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus Logamax Plus GB172 | NG | Manual: https://cdn.boilermanuals.com/buderus/Buderus-Logamax-Plus-GB172-GB172T-Install.pdf
+- Buderus Logamax Plus GB172T | NG | Manual: https://cdn.boilermanuals.com/buderus/Buderus-Logamax-Plus-GB172-GB172T-Install.pdf
+- Buderus 800-43 | GC 41-110-14 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
+- Buderus 800-60 | GC 41-110-15 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/buderus/buderus-budrus-800range.pdf.pdf
 - Buderus Logamax Plus GB162-65kW, PCDB 015824, Natural Gas | NG | no manual online yet
 - Nefit Buderus Ltd Boulter Buderus 600/28CP, ID 87470174, PCDB 010038, LPG | LPG | no manual online yet
 
@@ -5756,28 +5756,28 @@ Brand page: https://boilermanuals.com/brands/ikon.html
 
 Brand page: https://boilermanuals.com/brands/immergas.html
 
-- Immergas Eolo Star 24 3E | https://cdn.boilermanuals.com/immergas/immergas-Eolo-Star-24-3E_EN.pdf
-- Immergas Hercules condensing 26 3 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-hercules-condensing-26-3-erp-hercules-condensing-32-3-erp-installation-servicing-instructions-manual.pdf
-- Immergas Hercules condensing 32 3 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-hercules-condensing-26-3-erp-hercules-condensing-32-3-erp-installation-servicing-instructions-manual.pdf
-- Immergas Intec 12-30 system | https://cdn.boilermanuals.com/immergas/immergas-INTEC-12-30-SYSTEM-INTERNAL-1038482_002.pdf
-- Immergas Nike Mythos 24 4ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-nike-mythos-24-4erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix 24 TT 2 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-24-tt-2-erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix EXA 24 X 1 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-exa-24-x-1-erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix EXA 28 1 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-exa-28-1-erp-victrix-exa-32-1-erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix EXA 32 1 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-exa-28-1-erp-victrix-exa-32-1-erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix Pro 80 2 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-pro-80-2-erp-victrix-pro-100-2-erp-victrix-pro-120-2-erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix Pro 100 2 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-pro-80-2-erp-victrix-pro-100-2-erp-victrix-pro-120-2-erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix Pro 120 2 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-pro-80-2-erp-victrix-pro-100-2-erp-victrix-pro-120-2-erp-installation-servicing-instructions-manual.pdf
-- Immergas Victrix X 12-24 2I | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-x-12-24-2i-installation-servicing-instructions-manual.pdf
-- Immergas Zeus mini | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-zeus-mini-installation-servicing-instructions-manual.pdf
-- Immergas Zeus 21 superior | https://cdn.boilermanuals.com/immergas/immergas-zeus_superior_series.pdf
-- Immergas Zeus 24 superior | https://cdn.boilermanuals.com/immergas/immergas-zeus_superior_series.pdf
-- Immergas Zeus 27 superior | https://cdn.boilermanuals.com/immergas/immergas-zeus_superior_series.pdf
-- Immergas Zeus superior 25 | https://cdn.boilermanuals.com/immergas/Immergas-Victrix-Zeus-Superior-25-30-35-ENG.pdf
-- Immergas Zeus superior 30 | https://cdn.boilermanuals.com/immergas/Immergas-Victrix-Zeus-Superior-25-30-35-ENG.pdf
-- Immergas Zeus superior 35 | https://cdn.boilermanuals.com/immergas/Immergas-Victrix-Zeus-Superior-25-30-35-ENG.pdf
-- Immergas Zeus superior 26 2 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-zeus-superior-26-2-erp-zeus-superior-32-2-erp-installation-servicing-instructions-manual.pdf
-- Immergas Zeus superior 32 2 ERP | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-zeus-superior-26-2-erp-zeus-superior-32-2-erp-installation-servicing-instructions-manual.pdf
+- Immergas Eolo Star 24 3E | NG | Manual: https://cdn.boilermanuals.com/immergas/immergas-Eolo-Star-24-3E_EN.pdf
+- Immergas Hercules condensing 26 3 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-hercules-condensing-26-3-erp-hercules-condensing-32-3-erp-installation-servicing-instructions-manual.pdf
+- Immergas Hercules condensing 32 3 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-hercules-condensing-26-3-erp-hercules-condensing-32-3-erp-installation-servicing-instructions-manual.pdf
+- Immergas Intec 12-30 system | NG | Manual: https://cdn.boilermanuals.com/immergas/immergas-INTEC-12-30-SYSTEM-INTERNAL-1038482_002.pdf
+- Immergas Nike Mythos 24 4ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-nike-mythos-24-4erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix 24 TT 2 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-24-tt-2-erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix EXA 24 X 1 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-exa-24-x-1-erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix EXA 28 1 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-exa-28-1-erp-victrix-exa-32-1-erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix EXA 32 1 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-exa-28-1-erp-victrix-exa-32-1-erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix Pro 80 2 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-pro-80-2-erp-victrix-pro-100-2-erp-victrix-pro-120-2-erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix Pro 100 2 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-pro-80-2-erp-victrix-pro-100-2-erp-victrix-pro-120-2-erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix Pro 120 2 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-pro-80-2-erp-victrix-pro-100-2-erp-victrix-pro-120-2-erp-installation-servicing-instructions-manual.pdf
+- Immergas Victrix X 12-24 2I | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-victrix-x-12-24-2i-installation-servicing-instructions-manual.pdf
+- Immergas Zeus mini | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-zeus-mini-installation-servicing-instructions-manual.pdf
+- Immergas Zeus 21 superior | NG | Manual: https://cdn.boilermanuals.com/immergas/immergas-zeus_superior_series.pdf
+- Immergas Zeus 24 superior | NG | Manual: https://cdn.boilermanuals.com/immergas/immergas-zeus_superior_series.pdf
+- Immergas Zeus 27 superior | NG | Manual: https://cdn.boilermanuals.com/immergas/immergas-zeus_superior_series.pdf
+- Immergas Zeus superior 25 | NG | Manual: https://cdn.boilermanuals.com/immergas/Immergas-Victrix-Zeus-Superior-25-30-35-ENG.pdf
+- Immergas Zeus superior 30 | NG | Manual: https://cdn.boilermanuals.com/immergas/Immergas-Victrix-Zeus-Superior-25-30-35-ENG.pdf
+- Immergas Zeus superior 35 | NG | Manual: https://cdn.boilermanuals.com/immergas/Immergas-Victrix-Zeus-Superior-25-30-35-ENG.pdf
+- Immergas Zeus superior 26 2 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-zeus-superior-26-2-erp-zeus-superior-32-2-erp-installation-servicing-instructions-manual.pdf
+- Immergas Zeus superior 32 2 ERP | NG | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-zeus-superior-26-2-erp-zeus-superior-32-2-erp-installation-servicing-instructions-manual.pdf
 - Immergas ERP Multi-system distribution manifold | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-erp-multi-system-distribution-manifold-installation-servicing-instructions-manual.pdf
 - Immergas Comando Remote Control | Installation & Servicing: https://cdn.boilermanuals.com/immergas/immergas-comando-remote-control-installation-servicing-instructions-manual.pdf
 - Immergas Zeus WRN 10/14-4KB | no manual online yet
@@ -8554,29 +8554,29 @@ Brand page: https://boilermanuals.com/brands/stanley.html
 
 Brand page: https://boilermanuals.com/brands/strebel.html
 
-- Strebel Ascona A | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-ascona-a-ascona-apv-installation-servicing-instructions-manual.pdf
-- Strebel Ascona APV | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-ascona-a-ascona-apv-installation-servicing-instructions-manual.pdf
-- Strebel Geneva | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-Geneva-Instructions-CE.pdf
-- Strebel Lucerne | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-Lucerne-Manual-Scanned-from-Photocopy.pdf
-- Strebel Lugano | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-lugano-installation-servicing-instructions-manual.pdf
-- Strebel Mital | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
-- Strebel Mital plus | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
-- Strebel Mital max | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
-- Strebel Montreux | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
-- Strebel Montreux plus | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
-- Strebel Montreux max | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
-- Strebel S-AF | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-S-AF-Installation-Maintenance-Manual.pdf
-- Strebel S-AF-XL | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-s-af-xl-installation-servicing-instructions-manual.pdf
-- Strebel S-CB+400 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-FS-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB+550 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-FS-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB+60 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB+80 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB+100 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB+120 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB+150 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB+180 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
-- Strebel S-CB-PX120 | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-s-cb-px120-installation-servicing-instructions-manual.pdf
-- Strebel S-HQ | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-S-HQ-Installation-Service-Manual.pdf
+- Strebel Ascona A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-ascona-a-ascona-apv-installation-servicing-instructions-manual.pdf
+- Strebel Ascona APV | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-ascona-a-ascona-apv-installation-servicing-instructions-manual.pdf
+- Strebel Geneva | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-Geneva-Instructions-CE.pdf
+- Strebel Lucerne | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-Lucerne-Manual-Scanned-from-Photocopy.pdf
+- Strebel Lugano | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-lugano-installation-servicing-instructions-manual.pdf
+- Strebel Mital | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
+- Strebel Mital plus | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
+- Strebel Mital max | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
+- Strebel Montreux | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
+- Strebel Montreux plus | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
+- Strebel Montreux max | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-Fontecal-Installation-Instructions-V.2.pdf
+- Strebel S-AF | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-S-AF-Installation-Maintenance-Manual.pdf
+- Strebel S-AF-XL | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-s-af-xl-installation-servicing-instructions-manual.pdf
+- Strebel S-CB+400 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-FS-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB+550 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-FS-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB+60 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB+80 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB+100 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB+120 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB+150 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB+180 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-S-CB-Installation-Operating-Maintenance-Manual.pdf
+- Strebel S-CB-PX120 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/strebel/strebel-s-cb-px120-installation-servicing-instructions-manual.pdf
+- Strebel S-HQ | NG | Installation & Servicing: https://cdn.boilermanuals.com/strebel/strebel-S-HQ-Installation-Service-Manual.pdf
 - Strebel SC 30 B, PCDB 009650, Natural Gas | NG | no manual online yet
 - Strebel SC 30 C, PCDB 009649, Natural Gas | NG | no manual online yet
 - Strebel SC 30 K, PCDB 009648, Natural Gas | NG | no manual online yet
