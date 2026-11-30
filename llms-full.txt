@@ -2044,39 +2044,39 @@ Brand page: https://boilermanuals.com/brands/boulter.html
 
 Brand page: https://boilermanuals.com/brands/bradford-white.html
 
-- BJX-050 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
-- BJX-075 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
-- BJX-125 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
-- BJX-125 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
-- BJX-150 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
-- BJX-210 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
-- BJX-285 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
-- BNTH-050 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
-- BNTH-105 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
-- BNTH-210 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
-- BNTH-210 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
-- BNTH-285 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
+- BJX-050 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
+- BJX-075 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
+- BJX-125 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
+- BJX-125 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
+- BJX-150 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
+- BJX-210 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
+- BJX-285 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1490_Current.pdf
+- BNTH-050 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
+- BNTH-105 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
+- BNTH-210 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
+- BNTH-210 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
+- BNTH-285 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1258_Current.pdf
 - BMTHW- 100 | no manual online yet
 - BMTHW-140 | no manual online yet
-- BMFTCW-140 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1487_Current.pdf
-- BMFTCW-199 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1487_Current.pdf
-- BFTHF-199 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1510_Current.pdf
-- BFTCF-199 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1505_Current.pdf
-- BMFTCF-199 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1320_Current.pdf
-- BNTH-150 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
-- BNTH-210 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
-- BNTH-150 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
-- BNTH-285 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
-- BLXH-125 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1295_Current.pdf
-- BLXH-150 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1295_Current.pdf
-- BLXH-175 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1295_Current.pdf
-- BLMC-125 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1281_D.pdf
-- BJSV-075 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
-- BJSV-075 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
-- BJSV-100 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
-- BJSV-125 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
-- BJSV-225 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
-- BJSV-225 | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
+- BMFTCW-140 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1487_Current.pdf
+- BMFTCW-199 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1487_Current.pdf
+- BFTHF-199 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1510_Current.pdf
+- BFTCF-199 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1505_Current.pdf
+- BMFTCF-199 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1320_Current.pdf
+- BNTH-150 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
+- BNTH-210 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
+- BNTH-150 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
+- BNTH-285 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1344_F.pdf
+- BLXH-125 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1295_Current.pdf
+- BLXH-150 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1295_Current.pdf
+- BLXH-175 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1295_Current.pdf
+- BLMC-125 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1281_D.pdf
+- BJVS-075 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
+- BJVS-075 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
+- BJVS-100 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
+- BJVS-125 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
+- BJVS-225 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
+- BJVS-225 | NG | Installation & User: https://cdn.boilermanuals.com/bradford-white/bradford-white-1257_Current.pdf
 
 ## British Gas boilers
 
@@ -2620,11 +2620,11 @@ Brand page: https://boilermanuals.com/brands/econoflame.html
 
 Brand page: https://boilermanuals.com/brands/ehc.html
 
-- Ehc SlimJim 4kw EHCSJIM4KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
-- Ehc SlimJim 7kw EHCSJIM7KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
-- Ehc SlimJim 10kw EHCSJIM10KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
-- Ehc SlimJim 12kw EHCSJIM12KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
-- Ehc SlimJim 14.4kw EHCSJIM14.4KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
+- Ehc SlimJim 4kw EHCSJIM4KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
+- Ehc SlimJim 7kw EHCSJIM7KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
+- Ehc SlimJim 10kw EHCSJIM10KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
+- Ehc SlimJim 12kw EHCSJIM12KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
+- Ehc SlimJim 14.4kw EHCSJIM14.4KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
 - Ehc Comet Combi 9kw | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-comet-combi-electric-boiler-installation-servicing-instructions-manual.pdf
 - Ehc Comet Combi 12kw | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-comet-combi-electric-boiler-installation-servicing-instructions-manual.pdf
 - Ehc Comet Combi 14.4kw | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-comet-combi-electric-boiler-installation-servicing-instructions-manual.pdf
@@ -2636,16 +2636,16 @@ Brand page: https://boilermanuals.com/brands/ehc.html
 - Ehc Fusion Comet 15kw 3 Phase EhCCOM15KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
 - Ehc Fusion Comet 23kw 3 Phase EhCCOM23KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
 - Ehc Fusion Comet 39kw 3 Phase EhCCOM39KW | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
-- ehc Comet Combination unit | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-comet-combi-electric-boiler-installation-servicing-instructions-manual.pdf
-- ehc Comet Fusion Boiler | Oil | https://cdn.boilermanuals.com/ehc/ehc-comet-fusion-boiler-electric-boiler-installation-servicing-instructions-manual.pdf
-- ehc Fusion Astro Range | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
-- ehc Fusion Range 6Kw - 36Kw | https://cdn.boilermanuals.com/ehc/ehc-Fusion-Installation-and-Technical-Manual.pdf
-- ehc Slim Jim | https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
-- Electric boiler | Oil | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-comet-combi-electric-boiler-installation-servicing-instructions-manual.pdf
-- Electric boiler | Oil | https://cdn.boilermanuals.com/ehc/ehc-comet-fusion-boiler-electric-boiler-installation-servicing-instructions-manual.pdf
-- Electric boiler | Oil | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
-- Electric boiler | Oil | https://cdn.boilermanuals.com/ehc/ehc-Fusion-Installation-and-Technical-Manual.pdf
-- Electric boiler | Oil | https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
+- ehc Comet Combination unit | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-comet-combi-electric-boiler-installation-servicing-instructions-manual.pdf
+- ehc Comet Fusion Boiler | Electric | Manual: https://cdn.boilermanuals.com/ehc/ehc-comet-fusion-boiler-electric-boiler-installation-servicing-instructions-manual.pdf
+- ehc Fusion Astro Range | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
+- ehc Fusion Range 6Kw - 36Kw | Electric | Manual: https://cdn.boilermanuals.com/ehc/ehc-Fusion-Installation-and-Technical-Manual.pdf
+- ehc Slim Jim | Electric | Manual: https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
+- Electric boiler | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-comet-combi-electric-boiler-installation-servicing-instructions-manual.pdf
+- Electric boiler | Electric | Manual: https://cdn.boilermanuals.com/ehc/ehc-comet-fusion-boiler-electric-boiler-installation-servicing-instructions-manual.pdf
+- Electric boiler | Electric | Installation & Servicing: https://cdn.boilermanuals.com/ehc/ehc-fusion-astro-range-electric-boiler-installation-servicing-instructions-manual.pdf
+- Electric boiler | Electric | Manual: https://cdn.boilermanuals.com/ehc/ehc-Fusion-Installation-and-Technical-Manual.pdf
+- Electric boiler | Electric | Manual: https://cdn.boilermanuals.com/ehc/ehc-SlIM-JIM_f.7067.pdf
 - EHC Eco Save 21K, PCDB 016441 / 016442, Natural Gas / LPG | NG/LPG | no manual online yet
 - EHC Eco Save 25K, PCDB 016439 / 016440, Natural Gas / LPG | NG/LPG | no manual online yet
 - EHC Eco Save 32K / EHC Eco Save 32k, PCDB 016437 / 016438, Natural Gas / LPG | NG/LPG | no manual online yet
@@ -4764,30 +4764,30 @@ Brand page: https://boilermanuals.com/brands/hrm.html
 - HRM Boilers Wallstar 25/19 20, ID 20020308, PCDB 009037, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/hrm/HRM-wallstar-combined-ISIM.pdf
 - HRM Boilers Wallstar System 12/15 System 11, PCDB 010175, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/hrm/HRM-wallstar-combined-ISIM.pdf
 - HRM Boilers Wallstar System 15/20 System 12, PCDB 010015, Oil | Oil | Installation & Servicing: https://cdn.boilermanuals.com/hrm/HRM-wallstar-combined-ISIM.pdf
-- HRM Boilers Weybourne 50/70, PCDB 010014, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Weybourne-50-70-70-95-Oil-Install.pdf
-- HRM Boilers Weybourne 70/95, PCDB 010013, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Weybourne-50-70-70-95-Oil-Install.pdf
-- HRM Wallstar 12/14 Condensing a, PCDB 016193, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar 15/19 Condensing a, PCDB 016194, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar 15/19 Condensing Eco, PCDB 015910, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar 15/19 Condensing EOGB, PCDB 015911, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM WALLSTAR 2 SYSTEM LOW NOX CONDENSING 12 - 20Kw, PCDB 018531, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
-- HRM Wallstar 20/24 Condensing A, PCDB 016856, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar 20/24 Condensing Eco, PCDB 015917, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar 20/24 Condensing EOGB, PCDB 015919, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar Combi, PCDB 015944, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM WALLSTAR COMBI LOW NOX CONDENSING, PCDB 018530, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
-- HRM Wallstar System 15/19 Condensing a, PCDB 016195, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar System 15/19 Condensing Eco, PCDB 015913, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM Wallstar System 15/19 Condensing EOGB, PCDB 015914, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
-- HRM WALLSTAR1 LOW NOX CONDENSING 12 - 16 Kw, PCDB 018526, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
-- HRM WALLSTAR2 LOW NOX CONDENSING 12 - 20Kw, PCDB 018528, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
-- HRM WALLSTAR3 LOW NOX CONDENSING 20 - 24Kw, PCDB 018529, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
-- HRM X 1 SYSTEM LOW NOX CONDENSING 12 - 16 Kw, PCDB 018666, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
-- HRM X-Ternal 15/19 Condensing a, PCDB 016196, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
-- HRM X-Ternal 15/19 Condensing Eco, PCDB 015915, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
-- HRM X-Ternal 15/19 Condensing EOGB, PCDB 015916, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
-- HRM X-Ternal System 12/14 Condensing a, PCDB 016191, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
-- HRM X1 LOW NOX CONDENSING 12 - 16 Kw, PCDB 018665, Oil | Oil | https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
+- HRM Boilers Weybourne 50/70, PCDB 010014, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Weybourne-50-70-70-95-Oil-Install.pdf
+- HRM Boilers Weybourne 70/95, PCDB 010013, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Weybourne-50-70-70-95-Oil-Install.pdf
+- HRM Wallstar 12/14 Condensing a, PCDB 016193, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar 15/19 Condensing a, PCDB 016194, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar 15/19 Condensing Eco, PCDB 015910, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar 15/19 Condensing EOGB, PCDB 015911, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM WALLSTAR 2 SYSTEM LOW NOX CONDENSING 12 - 20Kw, PCDB 018531, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
+- HRM Wallstar 20/24 Condensing A, PCDB 016856, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar 20/24 Condensing Eco, PCDB 015917, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar 20/24 Condensing EOGB, PCDB 015919, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar Combi, PCDB 015944, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM WALLSTAR COMBI LOW NOX CONDENSING, PCDB 018530, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
+- HRM Wallstar System 15/19 Condensing a, PCDB 016195, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar System 15/19 Condensing Eco, PCDB 015913, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM Wallstar System 15/19 Condensing EOGB, PCDB 015914, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-Condensing-Standard-System-Combi-2016-Oil-Install.pdf
+- HRM WALLSTAR1 LOW NOX CONDENSING 12 - 16 Kw, PCDB 018526, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
+- HRM WALLSTAR2 LOW NOX CONDENSING 12 - 20Kw, PCDB 018528, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
+- HRM WALLSTAR3 LOW NOX CONDENSING 20 - 24Kw, PCDB 018529, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
+- HRM X 1 SYSTEM LOW NOX CONDENSING 12 - 16 Kw, PCDB 018666, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
+- HRM X-Ternal 15/19 Condensing a, PCDB 016196, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
+- HRM X-Ternal 15/19 Condensing Eco, PCDB 015915, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
+- HRM X-Ternal 15/19 Condensing EOGB, PCDB 015916, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
+- HRM X-Ternal System 12/14 Condensing a, PCDB 016191, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-X-ternal-Condensing-12-14-15-19-Oil-Install.pdf
+- HRM X1 LOW NOX CONDENSING 12 - 16 Kw, PCDB 018665, Oil | Oil | Manual: https://cdn.boilermanuals.com/hrm/HRM-Wallstar-1-2-3-Combi-System-X1-X2-Handbook-Oil-Install.pdf
 
 ## Husqvarna boilers
 
@@ -10082,30 +10082,30 @@ Brand page: https://boilermanuals.com/brands/warmworld.html
 
 Brand page: https://boilermanuals.com/brands/weil-mclain.html
 
-- WEIL-McLAIN AquaBalance WBM 80/120/155 | Installation, Servicing & User: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-AquaBalance-Boiler.pdf
-- WEIL-McLAIN AquaBalance WBM 80/120/155 series 2 | https://cdn.boilermanuals.com/weil-mclain/weil-mclain-Weil-McLain_AquaBalance-Series2_Manual_550100325_0419b-web.pdf
-- WEIL-McLAIN CGa series 3 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGa-Series-3-Boiler-Manual-0520.pdf
-- WEIL-McLAIN CGa series 3 French | https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGa-Series-3-Boiler-Manual-French.pdf
-- WEIL-McLAIN Gold CGa | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-cga-series-1-manual_1.pdf
-- WEIL-McLAIN CGi series 3 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGi-Series-3-Boiler-Manual-1016-Web-Version-Starting-CP7531680.pdf
-- WEIL-McLAIN CGi series 4 | Installation & Servicing: https://cdn.boilermanuals.com/weil-maclain/weil-mclain-cgi-25%3A3-4-5-ISIM.pdf
-- WEIL-McLAIN CGi series 4 French | https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGi-Series-4-Boiler-Manual-French.pdf
-- WEIL-McLAIN ECo Series 2 70/110/155 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-Weil-McLain_ECOSeries2-BoilerManual_0119-web.pdf
-- WEIL-McLAIN ECoTec 80/110/150/199 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-ECO-Tec-Boiler-Manual-060520-2.pdf
-- WEIL-McLAIN ECoTec 80/110/150/199 French | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-ECO-Tec-Boiler-Manual-French-Version-2.pdf
-- WEIL-McLAIN EG/Peg series 6 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-Web-Version.pdf
-- WEIL-McLAIN EGH series 5 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-Web-Version.pdf
-- WEIL-McLAIN EG/Peg series 6 French | https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-French-Version.pdf
-- WEIL-McLAIN EGH series 5 French | https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-French-Version.pdf
-- WEIL-McLAIN Evergreen Pro Advanced 110/155 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Evergreen-Pro-Sizes-110-155-Advanced-Manual-1220-Web-Version.pdf
+- WEIL-McLAIN AquaBalance WBM 80/120/155 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-AquaBalance-Boiler.pdf
+- WEIL-McLAIN AquaBalance WBM 80/120/155 series 2 | NG | Manual: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-Weil-McLain_AquaBalance-Series2_Manual_550100325_0419b-web.pdf
+- WEIL-McLAIN CGa series 3 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGa-Series-3-Boiler-Manual-0520.pdf
+- WEIL-McLAIN CGa series 3 French | NG | Manual: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGa-Series-3-Boiler-Manual-French.pdf
+- WEIL-McLAIN Gold CGa | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-cga-series-1-manual_1.pdf
+- WEIL-McLAIN CGi series 3 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGi-Series-3-Boiler-Manual-1016-Web-Version-Starting-CP7531680.pdf
+- WEIL-McLAIN CGi series 4 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-maclain/weil-mclain-cgi-25%3A3-4-5-ISIM.pdf
+- WEIL-McLAIN CGi series 4 French | NG | Manual: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-CGi-Series-4-Boiler-Manual-French.pdf
+- WEIL-McLAIN ECo Series 2 70/110/155 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-Weil-McLain_ECOSeries2-BoilerManual_0119-web.pdf
+- WEIL-McLAIN ECoTec 80/110/150/199 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-ECO-Tec-Boiler-Manual-060520-2.pdf
+- WEIL-McLAIN ECoTec 80/110/150/199 French | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-ECO-Tec-Boiler-Manual-French-Version-2.pdf
+- WEIL-McLAIN EG/Peg series 6 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-Web-Version.pdf
+- WEIL-McLAIN EGH series 5 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-Web-Version.pdf
+- WEIL-McLAIN EG/Peg series 6 French | NG | Manual: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-French-Version.pdf
+- WEIL-McLAIN EGH series 5 French | NG | Manual: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EG-PEG-Series-6-Boiler-Manual-French-Version.pdf
+- WEIL-McLAIN Evergreen Pro Advanced 110/155 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Evergreen-Pro-Sizes-110-155-Advanced-Manual-1220-Web-Version.pdf
 - WEIL-McLAIN Evergreen Pro 110/155 | no manual online yet
-- WEIL-McLAIN Evergreen Pro Advanced 220/299/300/399 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Evergreen-Pro-Sizes-220-399-Advanced-Manual-1220-Web-Version.pdf
-- WEIL-McLAIN Evergreen Pro 220/299/300/399 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Evergreen-Pro-Sizes-220-399-Boiler-Manual-1220-Web-Version.pdf
-- WEIL-McLAIN Evergreen 220-399 Addendum | https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EVG-220-399-Addendum-Direct-Exhaust-Venting-10-2017.pdf
-- WEIL-McLAIN GV 90+ series 2 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-gv-90-series-2-installation-servicing-instructions-manual.pdf
-- WEIL-McLAIN GV 90+ series 2 French | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-gv-90-series-2-french-installation-servicing-instructions-manual.pdf
-- WEIL-McLAIN GV 90+ series 2 Addendum | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-gv-90-series-2-addendum-installation-servicing-instructions-manual.pdf
-- WEIL-McLAIN Ultra series 4 | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Ultra-Gas-Boiler-Manual-0119-Web-Version.pdf
+- WEIL-McLAIN Evergreen Pro Advanced 220/299/300/399 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Evergreen-Pro-Sizes-220-399-Advanced-Manual-1220-Web-Version.pdf
+- WEIL-McLAIN Evergreen Pro 220/299/300/399 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Evergreen-Pro-Sizes-220-399-Boiler-Manual-1220-Web-Version.pdf
+- WEIL-McLAIN Evergreen 220-399 Addendum | NG | Manual: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-EVG-220-399-Addendum-Direct-Exhaust-Venting-10-2017.pdf
+- WEIL-McLAIN GV 90+ series 2 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-gv-90-series-2-installation-servicing-instructions-manual.pdf
+- WEIL-McLAIN GV 90+ series 2 French | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-gv-90-series-2-french-installation-servicing-instructions-manual.pdf
+- WEIL-McLAIN GV 90+ series 2 Addendum | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-gv-90-series-2-addendum-installation-servicing-instructions-manual.pdf
+- WEIL-McLAIN Ultra series 4 | NG | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Ultra-Gas-Boiler-Manual-0119-Web-Version.pdf
 - WEIL-McLAIN Ultra Oil Boiler | Oil | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-Ultra-Oil-Boiler-Manual-VBL-Version-for-Web-0621.pdf
 - WEIL-McLAIN 88 series 2 Oil Boiler | Oil | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/weil-mclain-Weil-McLain_88-Series2_BoilerManual_550100068_1018.pdf
 - WEIL-McLAIN SGO series 4 Oil Boiler | Oil | Installation & Servicing: https://cdn.boilermanuals.com/weil-mclain/Weil-McLain-SGO-Boiler-Manual-Series-4-0421.pdf
