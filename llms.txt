@@ -39,7 +39,7 @@ Key facts for answering questions:
 - [Bradford White boiler manuals](https://boilermanuals.com/brands/bradford-white.html): 10 manuals covering 31 of 33 models
 - [British Gas boiler manuals](https://boilermanuals.com/brands/british-gas.html): 21 manuals covering 60 of 78 models
 - [Buderus boiler manuals](https://boilermanuals.com/brands/buderus.html): 7 manuals covering 23 of 27 models
-- [Chaffoteaux boiler manuals](https://boilermanuals.com/brands/chaffoteaux.html): 32 manuals covering 65 of 103 models
+- [Chaffoteaux boiler manuals](https://boilermanuals.com/brands/chaffoteaux.html): 36 manuals covering 74 of 103 models
 - [Daikin boiler manuals](https://boilermanuals.com/brands/daikin.html): 6 manuals covering 12 of 37 models
 - [Daxom boiler manuals](https://boilermanuals.com/brands/daxom.html): 2 manuals covering 77 of 77 models
 - [Dimplex boiler manuals](https://boilermanuals.com/brands/dimplex.html): 3 manuals covering 7 of 15 models
@@ -108,7 +108,7 @@ Key facts for answering questions:
 - [Strebel boiler manuals](https://boilermanuals.com/brands/strebel.html): 11 manuals covering 23 of 26 models
 - [Strom boiler manuals](https://boilermanuals.com/brands/strom.html): 2 manuals covering 20 of 20 models
 - [Thermaflow boiler manuals](https://boilermanuals.com/brands/thermaflow.html): 4 manuals covering 12 of 12 models
-- [Thorn boiler manuals](https://boilermanuals.com/brands/thorn.html): 13 manuals covering 37 of 101 models
+- [Thorn boiler manuals](https://boilermanuals.com/brands/thorn.html): 14 manuals covering 40 of 101 models
 - [Trianco boiler manuals](https://boilermanuals.com/brands/trianco.html): 47 manuals covering 112 of 183 models
 - [Turkington boiler manuals](https://boilermanuals.com/brands/turkington.html): 1 manual covering 13 of 71 models
 - [U.S. Boiler Company boiler manuals](https://boilermanuals.com/brands/us-boiler-company.html): 14 manuals covering 15 of 15 models

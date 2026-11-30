@@ -405,19 +405,19 @@ Brand page: https://boilermanuals.com/brands/ambirad.html
 - Ambirad AR50 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
 - Ambirad AR50/50 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
 - Ambirad AR50/60 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5013 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5022 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5035 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5035/42 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5035/50 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5040 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5040/42 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5045 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5045/50 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5045/60 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5050 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5050/50 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
-- Ambirad are-ar13-ar13qb-ar22-ar35-ar40-ar45-ar50-are13-are22-are35-are40-are45-are5050/60 | Radiant Tube | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE13 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE22 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE35 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE35/42 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE35/50 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE40 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE40/42 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE45 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE45/50 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE45/60 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE50 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE50/50 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
+- Ambirad ARE50/60 | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB126.pdf
 - Ambirad NRV12LR | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB156.pdf
 - Ambirad NRV18LR | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB156.pdf
 - Ambirad NRV24LR | Installation & Servicing: https://cdn.boilermanuals.com/ambirad/AMB156.pdf
@@ -2197,10 +2197,10 @@ Brand page: https://boilermanuals.com/brands/buderus.html
 
 Brand page: https://boilermanuals.com/brands/chaffoteaux.html
 
-- Chaffoteaux Britony System 40 | GC 41-980-02 | NG/LPG | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Britony_System_II_Servicing.pdf
-- Chaffoteaux Britony System plus 40 | GC 41-980-04 | NG/LPG | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Britony_System_II_Servicing.pdf
-- Chaffoteaux Britony System 60 | GC 41-980-06 | NG/LPG | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Britony_System_II_Servicing.pdf
-- Chaffoteaux Britony System plus 60 | GC 41-980-09 | NG/LPG | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Britony_System_II_Servicing.pdf
+- Chaffoteaux Britony System 40 | GC 41-980-02 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Britony_System_Installation___Operating.pdf
+- Chaffoteaux Britony System plus 40 | GC 41-980-04 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-system-plus-40-60-ISIM.pdf
+- Chaffoteaux Britony System 60 | GC 41-980-06 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Britony_System_Installation___Operating.pdf
+- Chaffoteaux Britony System plus 60 | GC 41-980-09 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-system-plus-40-60-ISIM.pdf
 - Chaffoteaux Corvec 28 BF | GC 41-980-27 | NG | Installation & Servicing: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Corvec-28-ISIM.pdf
 - Chaffoteaux Corvec 28 OF | GC 41-980-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Corvec-28-ISIM.pdf
 - Chaffoteaux Corvec 45 BF | GC 41-980-29 | NG | Installation & Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-corvec-45-of-bf-ISIM.pdf
@@ -2224,10 +2224,10 @@ Brand page: https://boilermanuals.com/brands/chaffoteaux.html
 - Chaffoteaux Celtic Plus | GC 47-980-07 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Celtic-Plus-ISIM.pdf
 - Chaffoteaux Sterling PP | GC 47-980-07 | NG | no manual online yet
 - Chaffoteaux Sterling OF | GC 47-980-10 | NG | no manual online yet
-- Chaffoteaux Britony Combi 80 | GC 47-980-12 | NG/LPG | Servicing: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-britony-combi-80-100-MSI.pdf
-- Chaffoteaux Britony Combi 100 | GC 47-980-13 | NG/LPG | Servicing: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-britony-combi-80-100-MSI.pdf
-- Chaffoteaux Calydra 80 | GC 47-980-14 | NG/LPG | no manual online yet
-- Chaffoteaux Clydra 100 | GC 47-980-15 | NG/LPG | no manual online yet
+- Chaffoteaux Britony Combi 80 | GC 47-980-12 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-britony-80-100-ISIM.pdf
+- Chaffoteaux Britony Combi 100 | GC 47-980-13 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-britony-80-100-ISIM.pdf
+- Chaffoteaux Calydra 80 | GC 47-980-14 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Calydra_Installation___Operating.pdf
+- Chaffoteaux Calydra 100 | GC 47-980-15 | NG/LPG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Calydra_Installation___Operating.pdf
 - Chaffoteaux Britony Combi 80 SE [NG] | GC 47-980-16 | NG | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/CHA004.pdf
 - Chaffoteaux Britony Combi 100 SE [NG] | GC 47-980-17 | NG | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/CHA004.pdf
 - Chaffoteaux Britony Combi 80 SE [LPG] | GC 47-980-18 | LPG | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/CHA004.pdf
@@ -2235,15 +2235,15 @@ Brand page: https://boilermanuals.com/brands/chaffoteaux.html
 - Chaffoteaux Centora Green 18-24 | GC 47-980-21 | NG/LPG | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Calydra-Comfort-Installation-Operating.pdf
 - Chaffoteaux Calydra comfort 80 | GC 47-980-22 | NG/LPG | no manual online yet
 - Chaffoteaux Calydra comfort 100 | GC 47-980-23 | NG/LPG | no manual online yet
-- Chaffoteaux Calydra green 24 | GC 47-980-25 | NG/LPG | https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Calydra-green-24-30-ISIM.pdf
-- Chaffoteaux Calydra green 30 | GC 47-980-26 | NG/LPG | https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Calydra-green-24-30-ISIM.pdf
-- Chaffoteaux Minima MX2 24 FF | GC 47-980-28 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-minima-he-24-30-35-ISIM.pdf
-- Chaffoteaux Minima MX2 30 FF | GC 47-980-29 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-minima-he-24-30-35-ISIM.pdf
+- Chaffoteaux Calydra green 24 | GC 47-980-25 | NG/LPG | Manual: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Calydra-green-24-30-ISIM.pdf
+- Chaffoteaux Calydra green 30 | GC 47-980-26 | NG/LPG | Manual: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Calydra-green-24-30-ISIM.pdf
+- Chaffoteaux Minima MX2 24 FF | GC 47-980-28 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Minima_MX2.pdf
+- Chaffoteaux Minima MX2 30 FF | GC 47-980-29 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Minima_MX2.pdf
 - Chaffoteaux Minima HE 24 | GC 47-980-33 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-minima-he-24-30-35-ISIM.pdf
 - Chaffoteaux Minima HE 30 | GC 47-980-34 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-minima-he-24-30-35-ISIM.pdf
 - Chaffoteaux Minima HE 35 | GC 47-980-35 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-minima-he-24-30-35-ISIM.pdf
-- Chaffoteaux Celt Star B 1 FHP | GC 51-980-33 | NG | https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Celt-Star-B-FHP-1-2-ISIM.pdf
-- Chaffoteaux Celt Star B 2 FHP | GC 51-980-34 | NG | https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Celt-Star-B-FHP-1-2-ISIM.pdf
+- Chaffoteaux Celt Star B 1 FHP | GC 51-980-33 | NG | Manual: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Celt-Star-B-FHP-1-2-ISIM.pdf
+- Chaffoteaux Celt Star B 2 FHP | GC 51-980-34 | NG | Manual: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-Celt-Star-B-FHP-1-2-ISIM.pdf
 - Chaffoteaux Celt Star B 1 F | GC 51-980-39 | NG | no manual online yet
 - Chaffoteaux Celt Star B 2 F | GC 51-980-40 | NG | no manual online yet
 - Chaffoteaux Britony 2 T From Serial 999508276-04 | GC 52-980-04 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-britony-II-t-2-T_ISIM.pdf
@@ -2258,7 +2258,7 @@ Brand page: https://boilermanuals.com/brands/chaffoteaux.html
 - Chaffoteaux Duo 150 | GC 97-980-02 | None | no manual online yet
 - Chaffoteaux Duo 200 | GC 97-980-03 | None | no manual online yet
 - Chaffoteaux Britony 2 | NG | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/CHA004.pdf
-- Chaffoteaux Britony 2 A | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteaux-britony-II-t-2-T_ISIM.pdf
+- Chaffoteaux Britony 2 A | NG | Installation & Servicing: https://cdn.boilermanuals.com/chaffoteaux/Chaffoteauz-corvec-britony-2-a-ISIM.pdf
 - Chaffoteaux Britony 2 T HP | NG | no manual online yet
 - Chaffoteaux Britony Duo 55 | NG/LPG | no manual online yet
 - Chaffoteaux Corvec - Systems Manual | None | no manual online yet
@@ -2279,7 +2279,7 @@ Brand page: https://boilermanuals.com/brands/chaffoteaux.html
 - Chaffoteaux Centora Green Sys 24 installation and user manual | GC 41-980-12 | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Centora_Green_System_Installation___Operating.pdf
 - Chaffoteaux Centora Green Sys 30 installation and user manual | GC 47-980-31 | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Centora_Green_System_Installation___Operating.pdf
 - Chaffoteaux Centora Green maintenance manual | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Centora_Green_Servicing.pdf
-- Chaffoteaux Centora Green 30 | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Centora_Green_System_Servicing.pdf
+- Chaffoteaux Centora Green 30 | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Centora_Green_Servicing.pdf
 - Chaffoteaux Minima HE System installation and user | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Minima_HE_System.pdf
 - Chaffoteaux Minima MX2 installation and maintenance manual | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Minima_MX2.pdf
 - Chaffoteaux Niagara Delta 24FF | Installation & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-6N11027.pdf
@@ -2294,12 +2294,12 @@ Brand page: https://boilermanuals.com/brands/chaffoteaux.html
 - Chaffoteaux et Maury Britony System II Plus 100, GC 41-980-25, Natural Gas | NG | no manual online yet
 - Chaffoteaux et Maury Britony System II Plus 80, GC 41-980-16, Natural Gas | NG | no manual online yet
 - Chaffoteaux et Maury Calydra 80 V2, GC 47-980-20, Natural Gas | NG | no manual online yet
-- Chaffoteaux et Maury Centora Green 30, GC 47-980-24, Natural Gas | NG | no manual online yet
+- Chaffoteaux et Maury Centora Green 30, GC 47-980-24, Natural Gas | NG | Servicing: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Centora_Green_Servicing.pdf
 - Chaffoteaux et Maury Britony System 100, PCDB 009041, Natural Gas | NG | no manual online yet
 - Chaffoteaux et Maury Centora Green 18-24 Eurocondens 18-24, PCDB 009039, Natural Gas | NG | no manual online yet
-- Chaffoteaux et Maury Centora Green System 30, ID CG No. 41-980-31, PCDB 009531, Natural Gas | NG | no manual online yet
-- Chaffoteaux et Maury MX2 24 FF LPG Minima, PCDB 009881, LPG | LPG | no manual online yet
-- Chaffoteaux et Maury MX2 30 FF LPG Minima, PCDB 009883, LPG | LPG | no manual online yet
+- Chaffoteaux et Maury Centora Green System 30, ID CG No. 41-980-31, PCDB 009531, Natural Gas | NG | Installation & Operating: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Centora_Green_System_Installation___Operating.pdf
+- Chaffoteaux et Maury MX2 24 FF LPG Minima, PCDB 009881, LPG | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Minima_MX2.pdf
+- Chaffoteaux et Maury MX2 30 FF LPG Minima, PCDB 009883, LPG | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/chaffoteaux/chaffoteaux-Minima_MX2.pdf
 
 ## Charles Portway boilers
 
@@ -8671,11 +8671,11 @@ Brand page: https://boilermanuals.com/brands/thorn.html
 - Thorn EMI Heating Apollo 30b, GC 41-494-22, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-Apollo-30B-40B-50B-41-494-22-41-494-23-41-494-24.pdf
 - Thorn EMI Heating Apollo 30c, GC 41-494-27, Natural Gas | NG | no manual online yet
 - Thorn EMI Heating Apollo 30s, GC 41-494-32, Natural Gas | NG | no manual online yet
-- Thorn EMI Heating Apollo 30si, GC 41-494-37, Natural Gas | NG | no manual online yet
+- Thorn EMI Heating Apollo 30si, GC 41-494-37, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-Apollo-30-40-50-Si-ISIM.pdf
 - Thorn EMI Heating Apollo 40b, GC 41-494-23, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-Apollo-30B-40B-50B-41-494-22-41-494-23-41-494-24.pdf
 - Thorn EMI Heating Apollo 40c, GC 41-494-28, Natural Gas | NG | no manual online yet
 - Thorn EMI Heating Apollo 40s, GC 41-494-33, Natural Gas | NG | no manual online yet
-- Thorn EMI Heating Apollo 40si, GC 41-494-38, Natural Gas | NG | no manual online yet
+- Thorn EMI Heating Apollo 40si, GC 41-494-38, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-Apollo-30-40-50-Si-ISIM.pdf
 - Thorn EMI Heating Apollo 50/65b, GC 41-789-67, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-apollo-50-65b-65-80b.pdf
 - Thorn EMI Heating Apollo 50/65c, GC 41-789-68, Natural Gas | NG | no manual online yet
 - Thorn EMI Heating Apollo 50/80b, GC 41-789-63, Natural Gas | NG | no manual online yet
@@ -8683,7 +8683,7 @@ Brand page: https://boilermanuals.com/brands/thorn.html
 - Thorn EMI Heating Apollo 50b, GC 41-494-24, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-Apollo-30B-40B-50B-41-494-22-41-494-23-41-494-24.pdf
 - Thorn EMI Heating Apollo 50c, GC 41-494-29, Natural Gas | NG | no manual online yet
 - Thorn EMI Heating Apollo 50s, GC 41-494-34, Natural Gas | NG | no manual online yet
-- Thorn EMI Heating Apollo 50si, GC 41-494-39, Natural Gas | NG | no manual online yet
+- Thorn EMI Heating Apollo 50si, GC 41-494-39, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-Apollo-30-40-50-Si-ISIM.pdf
 - Thorn EMI Heating Apollo 60b, GC 41-494-25, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/myson/Myson-Apollo-60B.pdf
 - Thorn EMI Heating Apollo 60c, GC 41-494-30, Natural Gas | NG | no manual online yet
 - Thorn EMI Heating Apollo 60si, GC 41-494-40, Natural Gas | NG | no manual online yet
