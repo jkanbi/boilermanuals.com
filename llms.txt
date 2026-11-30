@@ -207,9 +207,9 @@ Key facts for answering questions:
 - [Wolf boiler manuals](https://boilermanuals.com/brands/wolf.html): 23 models listed, manuals on request
 - [Wood Energy Solutions boiler manuals](https://boilermanuals.com/brands/wood-energy-solutions.html): 7 models listed, manuals on request
 - [Yorkpark boiler manuals](https://boilermanuals.com/brands/yorkpark.html): 7 models listed, manuals on request
-- [Danfoss heating controls manuals](https://boilermanuals.com/brands/danfoss.html): 12 guides for 11 products
+- [Danfoss heating controls manuals](https://boilermanuals.com/brands/danfoss.html): 11 guides for 11 products
 - [Drayton heating controls manuals](https://boilermanuals.com/brands/drayton.html): 13 guides for 20 products
-- [ESi heating controls manuals](https://boilermanuals.com/brands/esi.html): 16 guides for 9 products
+- [ESi heating controls manuals](https://boilermanuals.com/brands/esi.html): 9 guides for 9 products
 - [Google Nest heating controls manuals](https://boilermanuals.com/brands/google-nest.html): 3 guides for 3 products
 - [Heatmiser heating controls manuals](https://boilermanuals.com/brands/heatmiser.html): 156 guides for 153 products
 - [Hive heating controls manuals](https://boilermanuals.com/brands/hive.html): 8 guides for 5 products
