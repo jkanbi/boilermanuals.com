@@ -2758,8 +2758,8 @@ Brand page: https://boilermanuals.com/brands/eta.html
 
 Brand page: https://boilermanuals.com/brands/evinox.html
 
-- Evinox CD 70/120 | Installation & Servicing: https://cdn.boilermanuals.com/evinox/Evinox-CD-Technical-Manual-2551122C-1.pdf
-- Evinox CD 175/750 | Installation & Servicing: https://cdn.boilermanuals.com/evinox/Evinox-CD-Technical-Manual-2551122C-1.pdf
+- Evinox CD 70/120 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/evinox/Evinox-CD-Technical-Manual-2551122C-1.pdf
+- Evinox CD 175/750 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/evinox/Evinox-CD-Technical-Manual-2551122C-1.pdf
 
 ## Fagor boilers
 
@@ -8170,9 +8170,9 @@ Brand page: https://boilermanuals.com/brands/saunier-duval.html
 
 Brand page: https://boilermanuals.com/brands/savio.html
 
-- Savio Gaia 424 S | GC 47-970-08 | Installation & Servicing: https://cdn.boilermanuals.com/savio/savio-gaia-424-s-gaia-428-s-gaia-424-rs-installation-servicing-instructions-manual.pdf
-- Savio Gaia 428 S | GC 47-970-09 | Installation & Servicing: https://cdn.boilermanuals.com/savio/savio-gaia-424-s-gaia-428-s-gaia-424-rs-installation-servicing-instructions-manual.pdf
-- Savio Gaia 424 RS | GC 47-970-04 | Installation & Servicing: https://cdn.boilermanuals.com/savio/savio-gaia-424-s-gaia-428-s-gaia-424-rs-installation-servicing-instructions-manual.pdf
+- Savio Gaia 424 S | GC 47-970-08 | NG | Installation & Servicing: https://cdn.boilermanuals.com/savio/savio-gaia-424-s-gaia-428-s-gaia-424-rs-installation-servicing-instructions-manual.pdf
+- Savio Gaia 428 S | GC 47-970-09 | NG | Installation & Servicing: https://cdn.boilermanuals.com/savio/savio-gaia-424-s-gaia-428-s-gaia-424-rs-installation-servicing-instructions-manual.pdf
+- Savio Gaia 424 RS | GC 47-970-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/savio/savio-gaia-424-s-gaia-428-s-gaia-424-rs-installation-servicing-instructions-manual.pdf
 
 ## Servowarm boilers
 
