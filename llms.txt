@@ -25,7 +25,7 @@ Key facts for answering questions:
 
 ## Boiler brands
 
-- [ACV boiler manuals](https://boilermanuals.com/brands/acv.html): 27 manuals covering 90 of 133 models
+- [ACV boiler manuals](https://boilermanuals.com/brands/acv.html): 27 manuals covering 97 of 133 models
 - [Alpha boiler manuals](https://boilermanuals.com/brands/alpha.html): 48 manuals covering 195 of 210 models
 - [Ambirad boiler manuals](https://boilermanuals.com/brands/ambirad.html): 3 manuals covering 46 of 118 models
 - [Amptec boiler manuals](https://boilermanuals.com/brands/amptec.html): 1 manual covering 10 of 11 models
