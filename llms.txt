@@ -87,7 +87,7 @@ Key facts for answering questions:
 - [Mikrofill boiler manuals](https://boilermanuals.com/brands/mikrofill.html): 10 manuals covering 11 of 11 models
 - [Mistral boiler manuals](https://boilermanuals.com/brands/mistral.html): 2 manuals covering 184 of 230 models
 - [Mizudo boiler manuals](https://boilermanuals.com/brands/mizudo.html): 1 manual covering 10 of 20 models
-- [Morco boiler manuals](https://boilermanuals.com/brands/morco.html): 11 manuals covering 13 of 23 models
+- [Morco boiler manuals](https://boilermanuals.com/brands/morco.html): 11 manuals covering 18 of 23 models
 - [Myson boiler manuals](https://boilermanuals.com/brands/myson.html): 27 manuals covering 97 of 133 models
 - [Navien boiler manuals](https://boilermanuals.com/brands/navien.html): 20 manuals covering 113 of 129 models
 - [Potterton boiler manuals](https://boilermanuals.com/brands/potterton.html): 110 manuals covering 382 of 506 models
@@ -208,7 +208,7 @@ Key facts for answering questions:
 - [Wood Energy Solutions boiler manuals](https://boilermanuals.com/brands/wood-energy-solutions.html): 7 models listed, manuals on request
 - [Yorkpark boiler manuals](https://boilermanuals.com/brands/yorkpark.html): 7 models listed, manuals on request
 - [Danfoss heating controls manuals](https://boilermanuals.com/brands/danfoss.html): 12 guides for 11 products
-- [Drayton heating controls manuals](https://boilermanuals.com/brands/drayton.html): 10 guides for 20 products
+- [Drayton heating controls manuals](https://boilermanuals.com/brands/drayton.html): 13 guides for 20 products
 - [ESi heating controls manuals](https://boilermanuals.com/brands/esi.html): 16 guides for 9 products
 - [Google Nest heating controls manuals](https://boilermanuals.com/brands/google-nest.html): 3 guides for 3 products
 - [Heatmiser heating controls manuals](https://boilermanuals.com/brands/heatmiser.html): 156 guides for 153 products

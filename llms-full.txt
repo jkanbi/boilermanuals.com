@@ -4517,27 +4517,27 @@ Brand page: https://boilermanuals.com/brands/halstead.html
 
 Brand page: https://boilermanuals.com/brands/hamworthy.html
 
-- Hamworthy Ansty condensing boiler | Oil | Installation & User: https://cdn.boilermanuals.com/hamworthy/hamworthy-ansty-installation-manual.pdf
+- Hamworthy Ansty condensing boiler | NG | Installation & User: https://cdn.boilermanuals.com/hamworthy/hamworthy-ansty-installation-manual.pdf
 - Hamworthy Arne Eco | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-arne-eco-install.pdf
 - Hamworthy Arne Eco turbo | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-arne-eco-install.pdf
 - Hamworthy Broadsyone Cast iron | Installation: https://cdn.boilermanuals.com/hamworthy/hamworthy-broadstone-cast-iron.pdf
 - Hamworthy Broadstone HE | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-edited-broadstone-he1.pdf
 - Hamworthy Broadstone S | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-broadstone-s-installation-servicing-instructions-manual.pdf
-- Hamworthy Cranborne Thi 10-50Kw | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thi-10-50c-ISIM.pdf
-- Hamworthy Ensbury LT 70-580Kw | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-ensbury-lt-70-580kw-installation-servicing-instructions-manual.pdf
+- Hamworthy Cranborne Thi 10-50Kw | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/geminox/Geminox-thi-10-50c-ISIM.pdf
+- Hamworthy Ensbury LT 70-580Kw | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-ensbury-lt-70-580kw-installation-servicing-instructions-manual.pdf
 - Hamworthy Lilliput R Series | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-lilliput-r-series-installation-servicing-instructions-manual.pdf
-- Hamworthy Melbury C | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-melbury-he-c-installation-manual.pdf
-- Hamworthy Melbury HE | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-melbury-he-c-installation-manual.pdf
-- Hamworthy Stratton Mk2 S40 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
-- Hamworthy Stratton Mk2 S60 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
-- Hamworthy Stratton Mk2 S70 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
-- Hamworthy Stratton Mk2 S80 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
-- Hamworthy Stratton Mk2 S100 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
-- Hamworthy Stratton Mk2 S120 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
-- Hamworthy Stratton Mk2 S150 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
-- Hamworthy Varmax 120-450 Kw | Installation, Servicing & User: https://cdn.boilermanuals.com/hamworthy/hamworthy-varmax-120-450-kw-installation-servicing-instructions-manual.pdf
-- Hamworthy Varmax Twin 550-900 Kw | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-varmax-twin-550-900-kw-installation-servicing-instructions-manual.pdf
-- Hamworthy Wessex modumax Mk3 | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-modumax-mk3-ins.pdf
+- Hamworthy Melbury C | Gas/Oil | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-melbury-he-c-installation-manual.pdf
+- Hamworthy Melbury HE | Gas/Oil | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-melbury-he-c-installation-manual.pdf
+- Hamworthy Stratton Mk2 S40 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
+- Hamworthy Stratton Mk2 S60 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
+- Hamworthy Stratton Mk2 S70 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
+- Hamworthy Stratton Mk2 S80 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
+- Hamworthy Stratton Mk2 S100 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
+- Hamworthy Stratton Mk2 S120 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
+- Hamworthy Stratton Mk2 S150 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-mk2-stratton-s40-s60-s70-s80-s100-s120-s150-installation-servicing-instructions-manual.pdf
+- Hamworthy Varmax 120-450 Kw | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/hamworthy/hamworthy-varmax-120-450-kw-installation-servicing-instructions-manual.pdf
+- Hamworthy Varmax Twin 550-900 Kw | NG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-varmax-twin-550-900-kw-installation-servicing-instructions-manual.pdf
+- Hamworthy Wessex modumax Mk3 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/hamworthy/hamworthy-modumax-mk3-ins.pdf
 
 ## Hargassner boilers
 
@@ -4702,23 +4702,23 @@ Brand page: https://boilermanuals.com/brands/heb.html
 
 Brand page: https://boilermanuals.com/brands/hermann.html
 
-- Hermann Eura condensing | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-eura-condensing-installation-servicing-instructions-manual.pdf
-- Hermann Eura 23E-28E | https://cdn.boilermanuals.com/hermann/hermann-manual-hermann-eura-32-se.pdf
-- Hermann Eura 23SE-28SE-32SE | https://cdn.boilermanuals.com/hermann/hermann-manual-hermann-eura-32-se.pdf
-- Hermann Habitat 2 23E + 24SE | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-habitat-2-23e-24se-installation-servicing-instructions-manual.pdf
-- Hermann Ikon 23T | GC 47-047-11 | Installation, Servicing & User: https://cdn.boilermanuals.com/hermann/hermann-ikon-23t-ikon-28t-installation-servicing-instructions-manual.pdf
-- Hermann Ikon 28T | GC 47-047-12 | Installation, Servicing & User: https://cdn.boilermanuals.com/hermann/hermann-ikon-23t-ikon-28t-installation-servicing-instructions-manual.pdf
-- Hermann Micra 23E | https://cdn.boilermanuals.com/hermann/hermann-micra-23e-micra-24se-installation-servicing-instructions-manual.pdf
-- Hermann Micra 24SE | https://cdn.boilermanuals.com/hermann/hermann-micra-23e-micra-24se-installation-servicing-instructions-manual.pdf
-- Hermann Supermaster 23E | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermaster-23e-supermaster-24se-installation-servicing-instructions-manual.pdf
-- Hermann Supermaster 24SE | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermaster-23e-supermaster-24se-installation-servicing-instructions-manual.pdf
-- Hermann Supermicra 23E-28E | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermicra-23e-28e-supermicra-24se-30se-installation-servicing-instructions-manual.pdf
-- Hermann Supermicra 24SE-30SE | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermicra-23e-28e-supermicra-24se-30se-installation-servicing-instructions-manual.pdf
-- Hermann Supermicra R 23E | https://cdn.boilermanuals.com/hermann/HERMANN-caldaie-murali-a-gas-SUPERMICRA-23E-24SE.pdf
-- Hermann Supermicra R 24SE | https://cdn.boilermanuals.com/hermann/HERMANN-caldaie-murali-a-gas-SUPERMICRA-23E-24SE.pdf
-- Hermann Supermicra System 24SE | https://cdn.boilermanuals.com/hermann/HERMANN-supermicra-system-boiler-24se.pdf
-- Hermann Thesi 23E-28E | User Instructions: https://cdn.boilermanuals.com/hermann/hermann-thesi-libretto-8-158621.it.en.pdf
-- Hermann Thesi 24SE-30SE | User Instructions: https://cdn.boilermanuals.com/hermann/hermann-thesi-libretto-8-158621.it.en.pdf
+- Hermann Eura condensing | NG | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-eura-condensing-installation-servicing-instructions-manual.pdf
+- Hermann Eura 23E-28E | NG | Manual: https://cdn.boilermanuals.com/hermann/hermann-manual-hermann-eura-32-se.pdf
+- Hermann Eura 23SE-28SE-32SE | NG | Manual: https://cdn.boilermanuals.com/hermann/hermann-manual-hermann-eura-32-se.pdf
+- Hermann Habitat 2 23E + 24SE | NG | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-habitat-2-23e-24se-installation-servicing-instructions-manual.pdf
+- Hermann Ikon 23T | GC 47-047-11 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/hermann/hermann-ikon-23t-ikon-28t-installation-servicing-instructions-manual.pdf
+- Hermann Ikon 28T | GC 47-047-12 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/hermann/hermann-ikon-23t-ikon-28t-installation-servicing-instructions-manual.pdf
+- Hermann Micra 23E | NG | Manual: https://cdn.boilermanuals.com/hermann/hermann-micra-23e-micra-24se-installation-servicing-instructions-manual.pdf
+- Hermann Micra 24SE | NG | Manual: https://cdn.boilermanuals.com/hermann/hermann-micra-23e-micra-24se-installation-servicing-instructions-manual.pdf
+- Hermann Supermaster 23E | NG | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermaster-23e-supermaster-24se-installation-servicing-instructions-manual.pdf
+- Hermann Supermaster 24SE | NG | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermaster-23e-supermaster-24se-installation-servicing-instructions-manual.pdf
+- Hermann Supermicra 23E-28E | NG | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermicra-23e-28e-supermicra-24se-30se-installation-servicing-instructions-manual.pdf
+- Hermann Supermicra 24SE-30SE | NG | Installation & Servicing: https://cdn.boilermanuals.com/hermann/hermann-supermicra-23e-28e-supermicra-24se-30se-installation-servicing-instructions-manual.pdf
+- Hermann Supermicra R 23E | NG | Manual: https://cdn.boilermanuals.com/hermann/HERMANN-caldaie-murali-a-gas-SUPERMICRA-23E-24SE.pdf
+- Hermann Supermicra R 24SE | NG | Manual: https://cdn.boilermanuals.com/hermann/HERMANN-caldaie-murali-a-gas-SUPERMICRA-23E-24SE.pdf
+- Hermann Supermicra System 24SE | NG | Manual: https://cdn.boilermanuals.com/hermann/HERMANN-supermicra-system-boiler-24se.pdf
+- Hermann Thesi 23E-28E | NG | User Instructions: https://cdn.boilermanuals.com/hermann/hermann-thesi-libretto-8-158621.it.en.pdf
+- Hermann Thesi 24SE-30SE | NG | User Instructions: https://cdn.boilermanuals.com/hermann/hermann-thesi-libretto-8-158621.it.en.pdf
 - Hermann Srl Eura 32 SE, PCDB 009782, Natural Gas | NG | no manual online yet
 - Hermann Srl Euromini 24 SE, PCDB 009783, Natural Gas | NG | no manual online yet
 - Hermann Srl Supermicra 24 SE, PCDB 009784, Natural Gas | NG | no manual online yet
@@ -6626,53 +6626,53 @@ Brand page: https://boilermanuals.com/brands/mixergy.html
 
 Brand page: https://boilermanuals.com/brands/mizudo.html
 
-- Mizudo M15 T (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M15 T (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M15 T (Russian) | no manual online yet
-- Mizudo M17 T (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M17 T (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M17 T (Russian) | no manual online yet
-- Mizudo M20 T (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M20 T (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M20 T (Russian) | no manual online yet
-- Mizudo M24 T (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M24 T (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M24 T (Russian) | no manual online yet
-- Mizudo M26 T (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M26 T (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M26 T (Russian) | no manual online yet
-- Mizudo M15 TB (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M15 TB (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M15 TB (Russian) | no manual online yet
-- Mizudo M17 TB (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M17 TB (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M17 TB (Russian) | no manual online yet
-- Mizudo M20 TB (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M20 TB (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M20 TB (Russian) | no manual online yet
-- Mizudo M24 TB (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M24 TB (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M24 TB (Russian) | no manual online yet
-- Mizudo M26 TB (G.B.) | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
+- Mizudo M26 TB (G.B.) | NG | Installation & Servicing: https://cdn.boilermanuals.com/mizudo/mizudo-b-g-m15-t-m17-m20-m24-m26-tb-installation-servicing-instructions-manual.pdf
 - Mizudo M26 TB (Russian) | no manual online yet
 
 ## Morco boilers
 
 Brand page: https://boilermanuals.com/brands/morco.html
 
-- Morco 24 CPM and 30 CPM | https://cdn.boilermanuals.com/morco/morco-24-cpm-and-30-cpm-installation-servicing-instructions-manual.pdf
-- Morco 24 ED Supercompact | https://cdn.boilermanuals.com/morco/morco-24-ed-supercompact-installation-servicing-instructions-manual.pdf
+- Morco 24 CPM and 30 CPM | NG/LPG | Manual: https://cdn.boilermanuals.com/morco/morco-24-cpm-and-30-cpm-installation-servicing-instructions-manual.pdf
+- Morco 24 ED Supercompact | Manual: https://cdn.boilermanuals.com/morco/morco-24-ed-supercompact-installation-servicing-instructions-manual.pdf
 - Morco D61 B, D61 E, and G11 E | Installation & Servicing: https://cdn.boilermanuals.com/morco/morco-d61-b-d61-e-and-g11-e-installation-servicing-instructions-manual.pdf
-- Morco F 11 EL | https://cdn.boilermanuals.com/morco/morco-f-11-el-installation-servicing-instructions-manual.pdf
-- Morco Feb-20E Ecoplus | https://cdn.boilermanuals.com/morco/morco-feb-20e-ecoplus-installation-servicing-instructions-manual.pdf
-- Morco Feb-24ED 3 star | https://cdn.boilermanuals.com/morco/morco-feb-24ed-3-star-installation-servicing-instructions-manual.pdf
-- Morco GB 24 and GB 30 | https://cdn.boilermanuals.com/morco/morco-gb-24-and-gb-30-installation-servicing-instructions-manual.pdf
-- Morco GB 24 Erp and GB 30 Erp | https://cdn.boilermanuals.com/morco/morco-gb-24-erp-and-gb-30-erp-installation-servicing-instructions-manual.pdf
-- Morco GB 24 and GB 30 series 11 | https://cdn.boilermanuals.com/morco/morco-gb-24-and-gb-30-series-11-installation-servicing-instructions-manual.pdf
-- Moroco GB 24 and GB 30 series 111 | https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-111-installation-servicing-instructions-manual.pdf
-- Moroco GB 24 and GB 30 series 1V | https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-1v-installation-servicing-instructions-manual.pdf
-- Morco IV GB30 NG, ID 236488, PCDB 019114, Natural Gas | NG | https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-1v-installation-servicing-instructions-manual.pdf
-- Morco IV GB30 PROPANE, ID 236486, PCDB 019112, LPG | LPG | https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-1v-installation-servicing-instructions-manual.pdf
-- Morco GB24, PCDB 017213, LPG | LPG | no manual online yet
+- Morco F 11 EL | Manual: https://cdn.boilermanuals.com/morco/morco-f-11-el-installation-servicing-instructions-manual.pdf
+- Morco Feb-20E Ecoplus | Manual: https://cdn.boilermanuals.com/morco/morco-feb-20e-ecoplus-installation-servicing-instructions-manual.pdf
+- Morco Feb-24ED 3 star | Manual: https://cdn.boilermanuals.com/morco/morco-feb-24ed-3-star-installation-servicing-instructions-manual.pdf
+- Morco GB 24 and GB 30 | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-gb-24-and-gb-30-installation-servicing-instructions-manual.pdf
+- Morco GB 24 Erp and GB 30 Erp | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-gb-24-erp-and-gb-30-erp-installation-servicing-instructions-manual.pdf
+- Morco GB 24 and GB 30 series 11 | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-gb-24-and-gb-30-series-11-installation-servicing-instructions-manual.pdf
+- Moroco GB 24 and GB 30 series 111 | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-111-installation-servicing-instructions-manual.pdf
+- Moroco GB 24 and GB 30 series 1V | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-1v-installation-servicing-instructions-manual.pdf
+- Morco IV GB30 NG, ID 236488, PCDB 019114, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-1v-installation-servicing-instructions-manual.pdf
+- Morco IV GB30 PROPANE, ID 236486, PCDB 019112, LPG | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-1v-installation-servicing-instructions-manual.pdf
+- Morco GB24, PCDB 017213, LPG | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-gb-24-and-gb-30-installation-servicing-instructions-manual.pdf
 - Morco GB24-NG, PCDB 017212, Natural Gas | NG | no manual online yet
-- Morco GB30, PCDB 017211, LPG | LPG | no manual online yet
+- Morco GB30, PCDB 017211, LPG | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-gb-24-and-gb-30-installation-servicing-instructions-manual.pdf
 - Morco GB30-NG, PCDB 017214, Natural Gas | NG | no manual online yet
 - Morco IV GB24 NG, ID 236487, PCDB 019113, Natural Gas | NG | no manual online yet
-- Morco IV GB24 PROPANE, ID 236485, PCDB 019111, LPG | LPG | no manual online yet
-- Morco SERIES III GB 24 PROPANE, PCDB 018780, LPG | LPG | no manual online yet
+- Morco IV GB24 PROPANE, ID 236485, PCDB 019111, LPG | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-1v-installation-servicing-instructions-manual.pdf
+- Morco SERIES III GB 24 PROPANE, PCDB 018780, LPG | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-111-installation-servicing-instructions-manual.pdf
 - Morco SERIES III GB 24NG, PCDB 018778, Natural Gas | NG | no manual online yet
-- Morco SERIES III GB 30 PROPANE, PCDB 018781, LPG | LPG | no manual online yet
+- Morco SERIES III GB 30 PROPANE, PCDB 018781, LPG | LPG | Manual: https://cdn.boilermanuals.com/morco/morco-moroco-gb-24-and-gb-30-series-111-installation-servicing-instructions-manual.pdf
 - Morco SERIES III GB 30NG, PCDB 018779, Natural Gas | NG | no manual online yet
 
 ## Motan boilers
@@ -7553,19 +7553,19 @@ Brand page: https://boilermanuals.com/brands/protherm.html
 - Protherm 40 - 50 CI | GC 41-047-53 | NG | no manual online yet
 - Protherm 60 - 80 CI | GC 41-047-66 | NG | no manual online yet
 - Protherm 100 EC | no manual online yet
-- Protherm 23 BTVE | Installation, Servicing & User: https://cdn.boilermanuals.com/protherm/Protherm-23BTVE.pdf
-- Protherm 24 BOV | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
-- Protherm 24 BTV | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
+- Protherm 23 BTVE | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/protherm/Protherm-23BTVE.pdf
+- Protherm 24 BOV | NG/LPG | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
+- Protherm 24 BTV | NG/LPG | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
 - Protherm 80 EC | no manual online yet
 - Protherm 80e | Installation, Servicing & User: https://cdn.boilermanuals.com/protherm/Protherm-80e.pdf
 - Protherm 80E | Installation, Servicing & User: https://cdn.boilermanuals.com/protherm/Protherm-80e.pdf
-- Protherm Leopard | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
+- Protherm Leopard | NG/LPG | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
 - Protherm Panther | no manual online yet
-- Protherm Provitherm 28 KTV | Installation, Servicing & User: https://cdn.boilermanuals.com/protherm/protherm-Provitherm28KTV.pdf
+- Protherm Provitherm 28 KTV | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/protherm/protherm-Provitherm28KTV.pdf
 - Protherm RAY 9-24K | no manual online yet
-- Protherm 20 (30,40,50,60,) KLO | User Instructions: https://cdn.boilermanuals.com/protherm/PROTHERM-2030405060-KLO-bear-version.pdf
-- Protherm Leopard 24 | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
-- Protherm Tiger 24 | https://cdn.boilermanuals.com/protherm/protherm-Tiger-24-12-KTZ-24-12-KOZ.pdf
+- Protherm 20 (30,40,50,60,) KLO | NG | User Instructions: https://cdn.boilermanuals.com/protherm/PROTHERM-2030405060-KLO-bear-version.pdf
+- Protherm Leopard 24 | NG/LPG | Installation & User: https://cdn.boilermanuals.com/protherm/protherm-Leopard-24BTV24BOV.pdf
+- Protherm Tiger 24 | NG/LPG | Manual: https://cdn.boilermanuals.com/protherm/protherm-Tiger-24-12-KTZ-24-12-KOZ.pdf
 - Provitherm 28 KTV | Installation, Servicing & User: https://cdn.boilermanuals.com/protherm/protherm-Provitherm28KTV.pdf
 - Protherm 100EC, GC 47-920-33, Natural Gas | NG | no manual online yet
 - Protherm 80 E, GC 47-920-17, Natural Gas | NG | no manual online yet
@@ -10966,13 +10966,13 @@ Brand page: https://boilermanuals.com/brands/drayton.html
 
 - Drayton LP111 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-112-241-522-722-IMUG.pdf
 - Drayton LP111Si | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-241-522-722-si-IMUG.pdf
-- Drayton LP112 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-112-241-522-722-IMUG.pdf
+- Drayton LP112 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp112-IMUG.pdf
 - Drayton LP241 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-112-241-522-722-IMUG.pdf
-- Drayton LP241Si | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-241-522-722-si-IMUG.pdf
+- Drayton LP241Si | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp241si-IMUG.pdf
 - Drayton LP522 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-112-241-522-722-IMUG.pdf
 - Drayton LP522Si | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-241-522-722-si-IMUG.pdf
 - Drayton LP711 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-112-241-522-722-IMUG.pdf
-- Drayton LP711Si | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-241-522-722-si-IMUG.pdf
+- Drayton LP711Si | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp711si-IMUG.pdf
 - Drayton LP722 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-112-241-522-722-IMUG.pdf
 - Drayton LP722Si | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp-111-711-241-522-722-si-IMUG.pdf
 - Drayton LP811 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-lp811-IMUG.pdf
@@ -10981,7 +10981,7 @@ Brand page: https://boilermanuals.com/brands/drayton.html
 - Drayton Motorised Valves | Technical Data: https://cdn.boilermanuals.com/drayton/drayton-motorised-valve-IG.pdf
 - Drayton TRV4 | Installation & User: https://cdn.boilermanuals.com/drayton/drayton-trv4-IMUG.pdf
 - Drayton TRV Commissioning Guide (D34-11) | https://cdn.boilermanuals.com/drayton/Drayton-TRV-Commissioning-D34-11.pdf
-- Drayton Wiser Adapater Guide | https://cdn.boilermanuals.com/drayton/drayton-wiser-adapter-guide-v2-G.pdf
+- Drayton Wiser Adapter Guide | https://cdn.boilermanuals.com/drayton/drayton-wiser-adapter-guide-v2-G.pdf
 - Drayton Wiser Thermostat Kit 1-2-3 | User Instructions: https://cdn.boilermanuals.com/drayton/drayton-wiser-UG.pdf Installation: https://cdn.boilermanuals.com/drayton/drayton-wiser-thermostat-kit-1-2-3-multizone-kit-1-2-IM.pdf
 - Drayton Wiser Multizone Kit 1-2 | User Instructions: https://cdn.boilermanuals.com/drayton/drayton-wiser-UG.pdf Installation: https://cdn.boilermanuals.com/drayton/drayton-wiser-thermostat-kit-1-2-3-multizone-kit-1-2-IM.pdf
 
