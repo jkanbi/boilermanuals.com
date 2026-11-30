@@ -2507,15 +2507,15 @@ Brand page: https://boilermanuals.com/brands/dimplex.html
 
 - Dimplex 18 OV | GC 41-149-04 | Installation & Servicing: https://cdn.boilermanuals.com/halstead/halstead-751287_Dimplex_OV_installation_manual.pdf
 - Dimplex 32 OV | GC 41-149-03 | Installation & Servicing: https://cdn.boilermanuals.com/halstead/halstead-751287_Dimplex_OV_installation_manual.pdf
-- Dimplex Ascari | no manual online yet
+- Dimplex Ascari | None | no manual online yet
 - Dimplex Combi 24 | GC 47-149-03 | Installation & Servicing: https://cdn.boilermanuals.com/dimplex/Dimplex-combi-24-30-38-ISIM.pdf
 - Dimplex Combi 30 | GC 47-149-02 | Installation & Servicing: https://cdn.boilermanuals.com/dimplex/Dimplex-combi-24-30-38-ISIM.pdf
 - Dimplex Combi 38 | GC 47-149-01 | Installation & Servicing: https://cdn.boilermanuals.com/dimplex/Dimplex-combi-24-30-38-ISIM.pdf
-- Dimplex Electricaire R10 73 Warm Air Unit | no manual online yet
-- Dimplex Electricaire R12 84 Warm Air Unit | no manual online yet
-- Dimplex Electricaire R15 104 Warm Air Unit | no manual online yet
-- Dimplex Electricaire R7 47 Warm Air Unit | no manual online yet
-- Dimplex Electricaire R8 55 Warm Air Unit | no manual online yet
+- Dimplex Electricaire R10 73 Warm Air Unit | None | no manual online yet
+- Dimplex Electricaire R12 84 Warm Air Unit | None | no manual online yet
+- Dimplex Electricaire R15 104 Warm Air Unit | None | no manual online yet
+- Dimplex Electricaire R7 47 Warm Air Unit | None | no manual online yet
+- Dimplex Electricaire R8 55 Warm Air Unit | None | no manual online yet
 - Dimplex System 18 | GC 41-149-02 | Installation & Servicing: https://cdn.boilermanuals.com/halstead/halstead-751262_Dimplex_system_installation_manual.pdf
 - Dimplex System 30 | GC 41-149-01 | Installation & Servicing: https://cdn.boilermanuals.com/halstead/halstead-751262_Dimplex_system_installation_manual.pdf
 - Dimplex OV 18, PCDB 016005, LPG | no manual online yet
@@ -2670,18 +2670,18 @@ Brand page: https://boilermanuals.com/brands/ehs.html
 
 Brand page: https://boilermanuals.com/brands/elco.html
 
-- Elco Thision S Plus | https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
-- Elco Thision L Eco | https://cdn.boilermanuals.com/elco/elco-thision-l-eco-installation-servicing-instructions-manual.pdf
-- Elco Thision L Evo | https://cdn.boilermanuals.com/elco/elco-thision-l-evo-installation-servicing-instructions-manual.pdf
-- Elco Thision Levo cascade | Installation & Servicing: https://cdn.boilermanuals.com/elco/elco-thision-levo-cascade-installation-servicing-instructions-manual.pdf
-- Elco Trigon L plus | https://cdn.boilermanuals.com/elco/elco-trigon-l-plus-installation-servicing-instructions-manual.pdf
-- Elco Trigon XL | https://cdn.boilermanuals.com/elco/elco-trigon-xl-installation-servicing-instructions-manual.pdf
-- Elco Trigon XXL | Installation & Servicing: https://cdn.boilermanuals.com/elco/elco-trigon-xxl-installation-servicing-instructions-manual.pdf
+- Elco Thision S Plus | NG/LPG | Manual: https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
+- Elco Thision L Eco | NG | Manual: https://cdn.boilermanuals.com/elco/elco-thision-l-eco-installation-servicing-instructions-manual.pdf
+- Elco Thision L Evo | NG | Manual: https://cdn.boilermanuals.com/elco/elco-thision-l-evo-installation-servicing-instructions-manual.pdf
+- Elco Thision Levo cascade | NG | Installation & Servicing: https://cdn.boilermanuals.com/elco/elco-thision-levo-cascade-installation-servicing-instructions-manual.pdf
+- Elco Trigon L plus | NG/LPG | Manual: https://cdn.boilermanuals.com/elco/elco-trigon-l-plus-installation-servicing-instructions-manual.pdf
+- Elco Trigon XL | NG | Manual: https://cdn.boilermanuals.com/elco/elco-trigon-xl-installation-servicing-instructions-manual.pdf
+- Elco Trigon XXL | NG | Installation & Servicing: https://cdn.boilermanuals.com/elco/elco-trigon-xxl-installation-servicing-instructions-manual.pdf
 - Elco R3400-R3600 | Installation & Servicing: https://cdn.boilermanuals.com/elco/elco-r3400-r3600-installation-servicing-instructions-manual.pdf
-- Elco Ecocond | https://cdn.boilermanuals.com/elco/elco-ecocond-installation-servicing-instructions-manual.pdf
-- Elco THISION S PLUS 34, PCDB 017951, Natural Gas | NG | https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
-- Elco THISION S PLUS 46, PCDB 017949, Natural Gas | NG | https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
-- Elco THISION S PLUS 54, PCDB 017950, Natural Gas | NG | https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
+- Elco Ecocond | Manual: https://cdn.boilermanuals.com/elco/elco-ecocond-installation-servicing-instructions-manual.pdf
+- Elco THISION S PLUS 34, PCDB 017951, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
+- Elco THISION S PLUS 46, PCDB 017949, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
+- Elco THISION S PLUS 54, PCDB 017950, Natural Gas | NG | Manual: https://cdn.boilermanuals.com/elco/elco-thision-s-plus-installation-servicing-instructions-manual.pdf
 - ELCO Klockner Heiztechnik Ultron 22, PCDB 009891, Natural Gas | NG | no manual online yet
 - Elco Straton 22, PCDB 015014, Oil | Oil | no manual online yet
 - Elco Systron 2-22, PCDB 015015, Oil | Oil | no manual online yet
@@ -2964,21 +2964,21 @@ Brand page: https://boilermanuals.com/brands/ferroli.html
 
 Brand page: https://boilermanuals.com/brands/fiamma-giro.html
 
-- Fiamma Giro Elektra. 6 BP-L | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
-- Fiamma Giro Elektra. 12 BP-L | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
-- Fiamma Giro Elektra. 18 BP-L | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
-- Fiamma Giro Elektra. 24 BP-L | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
+- Fiamma Giro Elektra. 6 BP-L | Electric | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
+- Fiamma Giro Elektra. 12 BP-L | Electric | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
+- Fiamma Giro Elektra. 18 BP-L | Electric | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
+- Fiamma Giro Elektra. 24 BP-L | Electric | Installation & Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-bp-elektra-l-6-12-18-24-installation-servicing-instructions-manual.pdf
 - Fiamma Giro Elektra Easy BP-L 12 kW Silver Touch (2022) - Service Manual | Electric | Servicing: https://cdn.boilermanuals.com/elektra/Elektra-Easy-BP-L-12kW-Silver-Touch-2022-Service-Manual.pdf
-- Fiamma Giro Elektra Compact 6 Kw BP | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
-- Fiamma Giro Elektra Compact 12 Kw BP | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
-- Fiamma Giro Elektra Compact 18 Kw BP | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
-- Fiamma Giro Elektra Compact 24 Kw BP | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
-- Fiamma Giro Elektra Compact 6 Kw BP-L 016 | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
-- Fiamma Giro Elektra Compact 12 Kw BP-L 016 | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
-- Fiamma Giro Elektra Compact 18 Kw BP-L 016 | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
-- Fiamma Giro Elektra Compact 24 Kw BP-L 016 | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
-- Fiamma Elektra compact BP 6-8-9-12-18Kw Silver Touch | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-BP-6-8-9-12-18kW-SILVER-TOUCH.pdf
-- Fiamma Giro Elektra 18 Kw N 016 TROLLEY | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra-n-18kw-trolley.pdf
+- Fiamma Giro Elektra Compact 6 Kw BP | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
+- Fiamma Giro Elektra Compact 12 Kw BP | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
+- Fiamma Giro Elektra Compact 18 Kw BP | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
+- Fiamma Giro Elektra Compact 24 Kw BP | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra_compact_2.pdf
+- Fiamma Giro Elektra Compact 6 Kw BP-L 016 | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
+- Fiamma Giro Elektra Compact 12 Kw BP-L 016 | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
+- Fiamma Giro Elektra Compact 18 Kw BP-L 016 | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
+- Fiamma Giro Elektra Compact 24 Kw BP-L 016 | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-3.pdf
+- Fiamma Elektra compact BP 6-8-9-12-18Kw Silver Touch | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-Elektra-Compact-BP-6-8-9-12-18kW-SILVER-TOUCH.pdf
+- Fiamma Giro Elektra 18 Kw N 016 TROLLEY | Electric | Servicing: https://cdn.boilermanuals.com/fiamma-giro/fiamma-giro-elektra-n-18kw-trolley.pdf
 
 ## Firebird boilers
 
@@ -6281,18 +6281,18 @@ Brand page: https://boilermanuals.com/brands/maxol.html
 
 Brand page: https://boilermanuals.com/brands/merlin.html
 
-- Merlin 100/150 BF, PCDB 008489, Oil | Oil | https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
-- Merlin 100/150 CF, PCDB 008490, Oil | Oil | https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
+- Merlin 100/150 BF, PCDB 008489, Oil | Oil | Installation & Instructions: https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
+- Merlin 100/150 CF, PCDB 008490, Oil | Oil | Installation & Instructions: https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
 - Merlin 2000 40/60 BL, PCDB 009236, Oil | Oil | no manual online yet
 - Merlin 2000 40/60 CF, PCDB 009235, Oil | Oil | no manual online yet
 - Merlin 2000 60/80 BL, PCDB 009234, Oil | Oil | no manual online yet
 - Merlin 2000 60/80 CF, PCDB 009233, Oil | Oil | no manual online yet
 - Merlin 2000 80/100 BL, PCDB 009231, Oil | Oil | no manual online yet
 - Merlin 2000 80/100 CF, PCDB 009232, Oil | Oil | no manual online yet
-- Merlin 45/65 BL, PCDB 008487, Oil | Oil | https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
-- Merlin 45/65 CF, PCDB 008488, Oil | Oil | https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
-- Merlin 65/95 BL, PCDB 008491, Oil | Oil | https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
-- Merlin 65/95 CF, PCDB 008492, Oil | Oil | https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
+- Merlin 45/65 BL, PCDB 008487, Oil | Oil | Installation & Instructions: https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
+- Merlin 45/65 CF, PCDB 008488, Oil | Oil | Installation & Instructions: https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
+- Merlin 65/95 BL, PCDB 008491, Oil | Oil | Installation & Instructions: https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
+- Merlin 65/95 CF, PCDB 008492, Oil | Oil | Installation & Instructions: https://cdn.boilermanuals.com/merlin/Merlin-45-65-65-95-100-150-150-185-Installation-Manual.pdf
 - Merlin Internal Wall Hung 40/65 BL, PCDB 008493, Oil | Oil | no manual online yet
 - Merlin Internal Wall Hung 40/65 CF, PCDB 008494, Oil | Oil | no manual online yet
 - Merlin Internal Wall Hung 40/65 EXT, PCDB 008495, Oil | Oil | no manual online yet
@@ -7539,7 +7539,7 @@ Brand page: https://boilermanuals.com/brands/procombi.html
 - Procombi Exclusive 35 Series 2 | GC 47-348-81 | NG | Installation & Servicing: https://cdn.boilermanuals.com/procombi/Procombi-exclusive-24-30-35-ISIM.pdf
 - PROcombi 85 HE | NG | Installation & Servicing: https://cdn.boilermanuals.com/procombi/procombi-85-100-he-ISIM.pdf
 - PROcombi 100 HE | NG | Installation & Servicing: https://cdn.boilermanuals.com/procombi/procombi-85-100-he-ISIM.pdf
-- Procombi 120 HE | Installation & Servicing: https://cdn.boilermanuals.com/procombi/procombi-120-he-installation-servicing-instructions-manual.pdf
+- Procombi 120 HE | NG | Installation & Servicing: https://cdn.boilermanuals.com/procombi/procombi-120-he-installation-servicing-instructions-manual.pdf
 - Pro-Combi 100HE, GC 47-094-81, Natural Gas | NG | no manual online yet
 - Pro-Combi 120HE, GC 47-094-94, Natural Gas | NG | no manual online yet
 - Pro-Combi 85HE, GC 47-094-82, Natural Gas | NG | no manual online yet
@@ -8012,11 +8012,11 @@ Brand page: https://boilermanuals.com/brands/rotex.html
 
 Brand page: https://boilermanuals.com/brands/sabre.html
 
-- Sabre 25 HE | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-ISIM.pdf | User Instructions: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-User-Instructions.pdf
+- Sabre 25 HE | GC 47-094-70 | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-ISIM.pdf | User: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-User-Instructions.pdf
 - Sabre 29 HE | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-ISIM.pdf | User Instructions: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-User-Instructions.pdf
-- Sabre 35 HE | GC 47-094-72 | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-ISIM.pdf | User Instructions: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-User-Instructions.pdf
+- Sabre 29 HE | GC 47-094-71 | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-ISIM.pdf | User: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-User-Instructions.pdf
 - Sabre 24 | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-24-28-ISIM.pdf
-- Sabre 28 | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-24-28-ISIM.pdf
+- Sabre 35 HE | GC 47-094-72 | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-ISIM.pdf | User: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-User-Instructions.pdf
 - Sabre 25 HE Plus, GC 47-364-08, Natural Gas | no manual online yet
 - Sabre 25HE | GC 47-094-70 | Installation & Servicing: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-ISIM.pdf | User Instructions: https://cdn.boilermanuals.com/sabre/Sabre-HE-25-29-35-User-Instructions.pdf
 - Sabre 25HE Plus, GC 47-094-92, Natural Gas | no manual online yet
@@ -8180,14 +8180,14 @@ Brand page: https://boilermanuals.com/brands/servowarm.html
 
 - Servowarm Malvern 30,40,50 and 70 LPG | LPG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-LPG.pdf
 - Servowarm Malvern 30,40,50 and 70/80 NG | no manual online yet
-- Servowarm Malvern 30 | GC 41-555-02 | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
-- Servowarm Malvern 40 | GC 41-555-03 | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
-- Servowarm Malvern 50 | GC 41-555-01 | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
-- Servowarm Malvern 70 | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
-- Servowarm Malvern Tentwenty | GC 41-555-17 | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-1020-2026.pdf
-- Servowarm Malvern Twentytwentysix | GC 41-555-18 | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-1020-2026.pdf
-- Servowarm Malvern condensing combi Mk1 | GC 47-555-02 | https://cdn.boilermanuals.com/malvern/malvern-condensing-combi-mk1.pdf
-- Servowarm Malvern condensing combi Mk2 | GC 47-555-02 | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-condensing-combi-mk2.pdf
+- Servowarm Malvern 30 | GC 41-555-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
+- Servowarm Malvern 40 | GC 41-555-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
+- Servowarm Malvern 50 | GC 41-555-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
+- Servowarm Malvern 70 | NG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-30-40-50-70-installation-servicing-instructions-manual.pdf
+- Servowarm Malvern Tentwenty | GC 41-555-17 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-1020-2026.pdf
+- Servowarm Malvern Twentytwentysix | GC 41-555-18 | NG/LPG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-1020-2026.pdf
+- Servowarm Malvern condensing combi Mk1 | GC 47-555-02 | NG | Manual: https://cdn.boilermanuals.com/malvern/malvern-condensing-combi-mk1.pdf
+- Servowarm Malvern condensing combi Mk2 | GC 47-555-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/servowarm/servowarm-malvern-condensing-combi-mk2.pdf
 - Servowarm Elite 21, GC 41-555-14, Natural Gas | NG | no manual online yet
 - Servowarm Elite 21 Plus, GC 41-555-13, Natural Gas | NG | no manual online yet
 - Servowarm Elite HE 30, GC 47-555-07, Natural Gas | NG | no manual online yet
@@ -9045,15 +9045,15 @@ Brand page: https://boilermanuals.com/brands/turkington.html
 Brand page: https://boilermanuals.com/brands/us-boiler-company.html
 
 - U.S. Alpine Commercial 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-Alpine-Commercial-IO.pdf
-- U.S. Alpine 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-Alpine-IO-Manual.pdf
-- U.S. Alta 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/U-S-Boiler-Company-Alta-10-ISIM.pdf
+- U.S. Alpine 10 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-Alpine-IO-Manual.pdf
+- U.S. Alta 10 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/U-S-Boiler-Company-Alta-10-ISIM.pdf
 - U.S. Aspen 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-Aspen-IO-Manual.pdf
 - U.S. Aspen Light Commercial 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-Aspen-Light-Commercial-IO-Manual.pdf
 - U.S. ES 2 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-u-s-es-2-10-u-s-independence-10-installation-servicing-instructions-manual.pdf
 - U.S. Independence 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-u-s-es-2-10-u-s-independence-10-installation-servicing-instructions-manual.pdf
 - U.S. Independence PV 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-Independence-PV-IO-Manual.pdf
-- U.S. K 2 WT 10 | https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-u-s-k-2-wt-10-installation-servicing-instructions-manual.pdf
-- U.S. K 2WTC Combi 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-u-s-k-2wtc-combi-10-installation-servicing-instructions-manual.pdf
+- U.S. K 2 WT 10 | Manual: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-u-s-k-2-wt-10-installation-servicing-instructions-manual.pdf
+- U.S. K 2WTC Combi 10 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-u-s-k-2wtc-combi-10-installation-servicing-instructions-manual.pdf
 - U.S. Series 2e 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-Series-2e-IO-Manual.pdf
 - U.S. Series 3 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-u-s-series-3-10-installation-servicing-instructions-manual.pdf
 - U.S. SteamMax 10 | Installation, Servicing & User: https://cdn.boilermanuals.com/us-boiler-company/us-boiler-company-SteamMax-IO-Manual.PDF
