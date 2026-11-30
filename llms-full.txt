@@ -3549,14 +3549,14 @@ Brand page: https://boilermanuals.com/brands/geminox.html
 
 Brand page: https://boilermanuals.com/brands/gerkros.html
 
-- Gerkros Attack KT/KST | Installation & Servicing: https://cdn.boilermanuals.com/gerkros/gerkros-attack-kt-kst-installation-servicing-instructions-manual.pdf
+- Gerkros Attack KT/KST | NG | Installation & Servicing: https://cdn.boilermanuals.com/gerkros/gerkros-attack-kt-kst-installation-servicing-instructions-manual.pdf
 - Gerkros Attack NST/NSK | Installation & Servicing: https://cdn.boilermanuals.com/gerkros/gerkros-attack-nst-nsk-installation-servicing-instructions-manual.pdf
-- Gerkros Termogas Compact | Installation, Servicing & User: https://cdn.boilermanuals.com/gerkros/gerkros-termogas-compact-installation-servicing-instructions-manual.pdf
+- Gerkros Termogas Compact | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/gerkros/gerkros-termogas-compact-installation-servicing-instructions-manual.pdf
 - Gerkros TT/TK | Installation & Servicing: https://cdn.boilermanuals.com/gerkros/gerkros-tt-tk-installation-servicing-instructions-manual.pdf
-- Gerkros Woodpecker 20Kw | https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
-- Gerkros Woodpecker 30Kw | https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
-- Gerkros Woodpecker 40Kw | https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
-- Gerkros Woodpecker 50Kw | https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
+- Gerkros Woodpecker 20Kw | Manual: https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
+- Gerkros Woodpecker 30Kw | Manual: https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
+- Gerkros Woodpecker 40Kw | Manual: https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
+- Gerkros Woodpecker 50Kw | Manual: https://cdn.boilermanuals.com/gerkros/gerkros-woodpecker-20kw-30kw-40kw-50kw-installation-servicing-instructions-manual.pdf
 - Gerkros 14.6 - 20.5 kW Oil Condensing Combi Boiler, PCDB 015714, Oil | Oil | no manual online yet
 - Gerkros 20.5 - 26.4 kW Oil Condensing Combi Boiler, PCDB 015716, Oil | Oil | no manual online yet
 - Gerkros 50 70 Oil Condensing Boiler Boiler House Model, PCDB 015567, Oil | Oil | no manual online yet
@@ -4799,36 +4799,36 @@ Brand page: https://boilermanuals.com/brands/husqvarna.html
 
 Brand page: https://boilermanuals.com/brands/ici-caldaie.html
 
-- ICI Caldaie Solar 80E | GC 47-015-01 | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-80e-solar-120e-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar 120E | GC 47-015-02 | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-80e-solar-120e-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar 120 E | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-120-e-solar-120-se-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar 120 SE | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-120-e-solar-120-se-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar 80E | GC 47-015-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-80e-solar-120e-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar 120E | GC 47-015-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-80e-solar-120e-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar 120 E | GC 47-015-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-80e-solar-120e-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar 120 SE | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-120-e-solar-120-se-installation-servicing-instructions-manual.pdf
 - View ICI Caldaie manual ICI Caldaie manual PDF | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-120-e-solar-120-se-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar 2000 | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-2000-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar C 25 | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar C 31 | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar System C 25 | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar 2000 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-2000-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar C 25 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar C 31 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar System C 25 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
 - View ICI Caldaie manual ICI Caldaie manual PDF | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar System C 31 | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar System C 31 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
 - View ICI Caldaie manual ICI Caldaie manual PDF | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar Micro 24 N | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar Micro 24 F | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar Micro 28 F | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar Micro System 24F | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar Micro System 28F | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar Twin | GC 47-015-03 | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-twin-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Codex 1000-1600 GT | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-codex_gt_series.pdf
+- ICI Caldaie Solar Micro 24 N | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar Micro 24 F | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar Micro 28 F | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar Micro System 24F | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar Micro System 28F | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar Twin | GC 47-015-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-twin-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Codex 1000-1600 GT | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-codex_gt_series.pdf
 - View ICI Caldaie manual ICI Caldaie manual PDF | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-solar-120-e-solar-120-se-installation-servicing-instructions-manual.pdf
 - View ICI Caldaie manual ICI Caldaie manual PDF | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
 - View ICI Caldaie manual ICI Caldaie manual PDF | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
 - ICI Caldaie Solar C25, PCDB 010506, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
 - ICI Caldaie Solar C31, PCDB 010507, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
-- ICI Caldaie Solar Micro 24F, PCDB 009870, Natural Gas | NG | no manual online yet
-- ICI Caldaie Solar Micro 28F, PCDB 009868, Natural Gas | NG | no manual online yet
-- ICI Caldaie Solar System 24F, PCDB 009869, Natural Gas | NG | no manual online yet
-- ICI Caldaie Solar System 28F, PCDB 009866, Natural Gas | NG | no manual online yet
-- ICI Caldaie Solar System C25, PCDB 010509, Natural Gas | NG | no manual online yet
-- ICI Caldaie Solar System C31, PCDB 010508, Natural Gas | NG | no manual online yet
+- ICI Caldaie Solar Micro 24F, PCDB 009870, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar Micro 28F, PCDB 009868, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar System 24F, PCDB 009869, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar System 28F, PCDB 009866, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-micro-solar-24-n-f-28-system-24f-28f-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar System C25, PCDB 010509, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
+- ICI Caldaie Solar System C31, PCDB 010508, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/ici-caldaie/ici-caldaie-c-solar-25-31-system-installation-servicing-instructions-manual.pdf
 
 ## Icon Heating boilers
 
@@ -5793,28 +5793,28 @@ Brand page: https://boilermanuals.com/brands/intergas.html
 - Compact HRE 24 OV | GC 41-291-05 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Compact-HRE-18-24-30-OV-Installation-instructions-88324803.pdf
 - Compact HRE 30 OV | GC 41-291-06 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Compact-HRE-18-24-30-OV-Installation-instructions-88324803.pdf
 - Compact HRE 40 SB | GC 41-291-07 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Compact-HRE-18-24-30-40-SB-Installation-servicing-Instructions-88322804.pdf
-- Combi Compact 24/18 | GC 47-291-01 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-ECO-RF-24-30-36-Installation-manual-88458803.pdf
-- Combi Compact 28/24 | GC 47-291-02 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-ECO-RF-24-30-36-Installation-manual-88458803.pdf
-- Combi Compact 36/30 | GC 47-291-03 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-ECO-RF-24-30-36-Installation-manual-88458803.pdf
-- Combi Compact 36/40 | GC 47-291-04 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-ECO-RF-24-30-36-Installation-manual-88458803.pdf
+- Combi Compact 24/18 | GC 47-291-01 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-HRE-Installation-manual-88287805.pdf
+- Combi Compact 28/24 | GC 47-291-02 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-HRE-Installation-manual-88287805.pdf
+- Combi Compact 36/30 | GC 47-291-03 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-HRE-Installation-manual-88287805.pdf
+- Combi Compact 36/40 | GC 47-291-04 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-HRE-Installation-manual-88287805.pdf
 - Combi Compact ECO RF 24 | GC 47-291-05 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-ECO-RF-24-30-36-Installation-manual-88458803.pdf
 - Combi Compact ECO RF 30 | GC 47-291-06 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-ECO-RF-24-30-36-Installation-manual-88458803.pdf
 - Combi Compact ECO RF 36 | GC 47-291-07 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-ECO-RF-24-30-36-Installation-manual-88458803.pdf
 - Rapid 25 | GC 47-291-08 | NG/LPG | Installation: https://cdn.boilermanuals.com/intergas/Intergas-Rapid-25-32-Installation-manual-88923804.pdf
 - Rapid 32 | GC 47-291-09 | NG/LPG | Installation: https://cdn.boilermanuals.com/intergas/Intergas-Rapid-25-32-Installation-manual-88923804.pdf
-- Intergas Xtreme 24 | GC 47-291-10 | NG/LPG | https://cdn.boilermanuals.com/intergas/Intergas-xtreme-24-30-36-ISIM.pdf
-- Intergas Xtreme 30 | GC 47-291-11 | NG/LPG | https://cdn.boilermanuals.com/intergas/Intergas-xtreme-24-30-36-ISIM.pdf
-- Intergas Xtreme 36 | GC 47-291-12 | NG/LPG | https://cdn.boilermanuals.com/intergas/Intergas-xtreme-24-30-36-ISIM.pdf
-- Intergas Xclusive 24 | GC 47-291-13 | NG/LPG | https://cdn.boilermanuals.com/intergas/Intergas-xclusive-24-30-36-ISIM.pdf
-- Intergas Xclusive 30 | GC 47-291-14 | NG/LPG | https://cdn.boilermanuals.com/intergas/Intergas-xclusive-24-30-36-ISIM.pdf
-- Intergas Xclusive 36 | GC 47-291-15 | NG/LPG | https://cdn.boilermanuals.com/intergas/Intergas-xclusive-24-30-36-ISIM.pdf
-- Intergas SFC Combi boilers | Oil | Installation & User: https://cdn.boilermanuals.com/intergas/intergas-SFC_199_InstManual_EN.pdf
+- Intergas Xtreme 24 | GC 47-291-10 | NG/LPG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-xtreme-24-30-36-ISIM.pdf
+- Intergas Xtreme 30 | GC 47-291-11 | NG/LPG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-xtreme-24-30-36-ISIM.pdf
+- Intergas Xtreme 36 | GC 47-291-12 | NG/LPG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-xtreme-24-30-36-ISIM.pdf
+- Intergas Xclusive 24 | GC 47-291-13 | NG/LPG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-xclusive-24-30-36-ISIM.pdf
+- Intergas Xclusive 30 | GC 47-291-14 | NG/LPG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-xclusive-24-30-36-ISIM.pdf
+- Intergas Xclusive 36 | GC 47-291-15 | NG/LPG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-xclusive-24-30-36-ISIM.pdf
+- Intergas SFC Combi boilers | NG | Installation & User: https://cdn.boilermanuals.com/intergas/intergas-SFC_199_InstManual_EN.pdf
 - Intergas SFT Tankless water heater | Installation & User: https://cdn.boilermanuals.com/intergas/intergas-intergas_sft_199.pdf
 - Intergas Compact HRE - Parameter List (v9, 11 May 2021) | NG/LPG | Fault Finding: https://cdn.boilermanuals.com/intergas/Intergas-HRE-Parameter-List-v9-2021.pdf
-- Intergas HRE / Xtreme - Service Procedure (v13, 17 Feb 2022) | NG/LPG | https://cdn.boilermanuals.com/intergas/Intergas-HRE-Xtreme-Service-Procedure-v13-2022.pdf
-- Intergas Xtreme - Installation Manual (Dutch, 84004402) | NG | https://cdn.boilermanuals.com/intergas/Intergas-Xtreme-Installatievoorschrift-NL-84004402.pdf
-- Intergas Combi Compact HRE 24/18, PCDB 016147, Natural Gas | NG | Fault Finding: https://cdn.boilermanuals.com/intergas/Intergas-HRE-Parameter-List-v9-2021.pdf
-- Intergas Combi Compact HRE 28/24, PCDB 016135, Natural Gas | NG | Fault Finding: https://cdn.boilermanuals.com/intergas/Intergas-HRE-Parameter-List-v9-2021.pdf
+- Intergas HRE / Xtreme - Service Procedure (v13, 17 Feb 2022) | NG/LPG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-HRE-Xtreme-Service-Procedure-v13-2022.pdf
+- Intergas Xtreme - Installation Manual (Dutch, 84004402) | NG | Manual: https://cdn.boilermanuals.com/intergas/Intergas-Xtreme-Installatievoorschrift-NL-84004402.pdf
+- Intergas Combi Compact HRE 24/18, PCDB 016147, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-HRE-Installation-manual-88287805.pdf
+- Intergas Combi Compact HRE 28/24, PCDB 016135, Natural Gas | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/intergas/Intergas-Combi-Compact-HRE-Installation-manual-88287805.pdf
 
 ## iQE boilers
 
@@ -5868,33 +5868,33 @@ Brand page: https://boilermanuals.com/brands/jaguar.html
 
 Brand page: https://boilermanuals.com/brands/johnson-starley.html
 
-- Johnson&amp;starley Reno HE30C | GC 47-416-01 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE37C | GC 47-416-02 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE30CP | GC 47-416-04 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE37CP | GC 47-416-03 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE16S | GC 41-416-05 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE25S | GC 41-416-02 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE31S | GC 41-416-04 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE16SP | GC 41-416-09 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE25SP | GC 41-416-12 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE31SP | GC 41-416-08 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE16H | GC 41-416-07 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE25H | GC 41-416-03 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE31H | GC 41-416-06 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE16HP | GC 41-416-11 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE25HP | GC 41-416-13 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Reno HE31HP | GC 41-416-10 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Renoxtra 30CA | GC 47-416-05 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Renoxtra 37C | GC 47-416-06 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Renoxtra 30CP | GC 47-416-07 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Renoxtra 37CP | GC 47-416-08 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Quantec 24C Erp | GC 47-416-13 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-24c-erp-johnson-and-amp-starley-quantec-30c-erp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Quantec 30C Erp | GC 47-416-12 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-24c-erp-johnson-and-amp-starley-quantec-30c-erp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Quantec 24S Erp | GC 41-416-16 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-24s-erp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Quantec HR28C Erp | GC 47-416-11 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-hr28c-erp-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Quantec 16 RK Erp | GC 41-416-19 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-quantec-rk-starley-16-24-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Quantec 24 RK Erp | GC 41-416-20 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-quantec-rk-starley-16-24-installation-servicing-instructions-manual.pdf
-- Johnson&amp;starley Quantec HR 28 CP Erp | GC 47-416-14 | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-hr-28-cp-erp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE30C | GC 47-416-01 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE37C | GC 47-416-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE30CP | GC 47-416-04 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE37CP | GC 47-416-03 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he30c-he37c-he30cp-he37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE16S | GC 41-416-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE25S | GC 41-416-02 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE31S | GC 41-416-04 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE16SP | GC 41-416-09 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE25SP | GC 41-416-12 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE31SP | GC 41-416-08 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16s-he25s-he31s-he16sp-he25sp-he31sp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE16H | GC 41-416-07 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE25H | GC 41-416-03 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE31H | GC 41-416-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE16HP | GC 41-416-11 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE25HP | GC 41-416-13 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Reno HE31HP | GC 41-416-10 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-reno-starley-he16h-he25h-he31h-he16hp-he25hp-he31hp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Renoxtra 30CA | GC 47-416-05 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Renoxtra 37C | GC 47-416-06 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Renoxtra 30CP | GC 47-416-07 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Renoxtra 37CP | GC 47-416-08 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-renoxtra-starley-30ca-37c-30cp-37cp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Quantec 24C Erp | GC 47-416-13 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-24c-erp-johnson-and-amp-starley-quantec-30c-erp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Quantec 30C Erp | GC 47-416-12 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-24c-erp-johnson-and-amp-starley-quantec-30c-erp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Quantec 24S Erp | GC 41-416-16 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-24s-erp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Quantec HR28C Erp | GC 47-416-11 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-hr28c-erp-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Quantec 16 RK Erp | GC 41-416-19 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-quantec-rk-starley-16-24-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Quantec 24 RK Erp | GC 41-416-20 | NG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-amp-johnson-quantec-rk-starley-16-24-installation-servicing-instructions-manual.pdf
+- Johnson & Starley Quantec HR 28 CP Erp | GC 47-416-14 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/johnson-starley/johnson-starley-johnson-and-amp-starley-quantec-hr-28-cp-erp-installation-servicing-instructions-manual.pdf
 - Johnson & Starley QuanTec 16R, PCDB 017048, Natural Gas | NG | no manual online yet
 - Johnson & Starley QuanTec 24R, PCDB 017049, Natural Gas | NG | no manual online yet
 - Johnson & Starley RenoXtra 30 CP, PCDB 015835, LPG | LPG | no manual online yet
