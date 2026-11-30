@@ -22,15 +22,15 @@ Brand page: https://boilermanuals.com/brands/acv.html
 
 - ACV Alfa F | OIL | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/ACV-Alfa-F-FV-ISIM.pdf
 - ACV Alfa FV | OIL | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/ACV-Alfa-F-FV-ISIM.pdf
-- ACV Alfa Sprint | NG/LPG | https://cdn.boilermanuals.com/acv/NT664Y0200CAlfaSprintFR.pdf
+- ACV Alfa Sprint | NG/LPG | Manual: https://cdn.boilermanuals.com/acv/NT664Y0200CAlfaSprintFR.pdf
 - ACV BNE 1 BNE 2 BNE 3 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-BNE-1-2-3.pdf
 - ACV BNE 2 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-BNE-1-2-3.pdf
 - ACV BNE 3 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-BNE-1-2-3.pdf
 - ACV Compact A 100 - 200 | Oil | Servicing: https://cdn.boilermanuals.com/acv/acv-Compact-A100-150-200.pdf
 - ACV Compact A 250 - 1250 | Oil/Gas | no manual online yet
-- ACV Compact S | Oil | https://cdn.boilermanuals.com/acv/CompactS.pdf
+- ACV Compact S | Oil | Manual: https://cdn.boilermanuals.com/acv/CompactS.pdf
 - ACV Delta Classic | NG/LPG | no manual online yet
-- ACV Delta Performance | None | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-Delta-PerformanceCombi5.pdf
+- ACV Delta Performance | Oil/Gas | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-Delta-PerformanceCombi5.pdf
 - ACV Delta Performance Combi 25 - 35 - 45 - 55 | Without Burner (NG or Oil) | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-delta-performance-combi-F-G-25-35-45-55-ISIM.pdf
 - ACV Delta Performance Combi F25 - 35 - 45 - 55 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-delta-performance-combi-F-G-25-35-45-55-ISIM.pdf
 - ACV Delta Performance Combi G25 - 35 - 45 - 55 | NG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-delta-performance-combi-F-G-25-35-45-55-ISIM.pdf
@@ -41,7 +41,7 @@ Brand page: https://boilermanuals.com/brands/acv.html
 - ACV Delta Performance SV 50 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-Delta-Performance-Ventouses.pdf
 - ACV Delta Performance MV 35 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-Delta-Performance-Ventouses.pdf
 - ACV Delta Performance MV 50 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-Delta-Performance-Ventouses.pdf
-- ACV E tech S Models | Elect | no manual online yet
+- ACV E tech S Models | Elect | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-E-techS.pdf
 - ACV E tech W models | Elect | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/A1007841664Y7800AE-TechWEN.pdf
 - ACV ETS | Elect | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-ETS-09-15-Single.pdf
 - ACV Heatmaster 201 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-he-71.pdf
@@ -50,7 +50,7 @@ Brand page: https://boilermanuals.com/brands/acv.html
 - ACV Heatmaster HM60N - 70N - 100N - 150 Jumbo | Oil/Gas | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-HM-JUMBO.pdf
 - ACV Heatmaster HM71 - HM101 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-HM71.pdf
 - ACV N-Mini N1 N2 N3 | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-N-Mini-N1-N2-N3.pdf
-- ACV Prestige 47 - 65 - 85 | NG/LPG | no manual online yet
+- ACV Prestige 47-64-85 | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-Prestige-47-64-85.pdf
 - ACV Prestige 42 Solo | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/ACV-prestige-solo-excellence-24-32-42-50-75-100-120-ISIM.pdf
 - ACV Prestige 50 Solo | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/ACV-prestige-solo-excellence-24-32-42-50-75-100-120-ISIM.pdf
 - ACV Prestige 75 Solo | NG/LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/ACV-prestige-solo-excellence-24-32-42-50-75-100-120-ISIM.pdf
@@ -95,7 +95,7 @@ Brand page: https://boilermanuals.com/brands/acv.html
 - ACV Smartline 540 | NG/LPG | no manual online yet
 - ACV Smartline 560 | NG/LPG | no manual online yet
 - ACV Smartline 580 | NG/LPG | no manual online yet
-- ACV Smartline 600 | NG/LPG | no manual online yet
+- ACV Smartline 600 | NG/LPG | Servicing: https://cdn.boilermanuals.com/acv/SLMEUK.pdf
 - A.C.V BNE 1 | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-BNE-1-2-3.pdf
 - A.C.V Compact A100 | Servicing: https://cdn.boilermanuals.com/acv/acv-Compact-A100-150-200.pdf
 - A.C.V Compact A150 | Servicing: https://cdn.boilermanuals.com/acv/acv-Compact-A100-150-200.pdf
@@ -148,11 +148,11 @@ Brand page: https://boilermanuals.com/brands/acv.html
 - ACV E-Tech W 28 Tri, 28 (model size), system (wall hung), Electric | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/A1007841664Y7800AE-TechWEN.pdf
 - ACV E-Tech W 36 Tri, 36 (model size), system (wall hung), Electric | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/A1007841664Y7800AE-TechWEN.pdf
 - ACV E-Tech S 380 Tri, 380 (model size), combi (with integrated cylinder), Electric | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-E-techS.pdf
-- ACV HeatMaster 35TC P, ID 03620001, PCDB 010496, LPG | LPG | no manual online yet
+- ACV HeatMaster 35TC P, ID 03620001, PCDB 010496, LPG | LPG | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/NTA1005625-664Y6900EHeatMasterEN0121.pdf
 - ACV Prestige 75 Solo P, ID 03605601, PCDB 010495, LPG | LPG | no manual online yet
-- ACV E-Tech S 160 Mono, 160 (model size), combi (with integrated cylinder), Electric | Electric | no manual online yet
-- ACV E-Tech S 160 Tri, 160 (model size), combi (with integrated cylinder), Electric | Electric | no manual online yet
-- ACV E-Tech S 240 Tri, 240 (model size), combi (with integrated cylinder), Electric | Electric | no manual online yet
+- ACV E-Tech S 160 Mono, 160 (model size), combi (with integrated cylinder), Electric | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-E-techS.pdf
+- ACV E-Tech S 160 Tri, 160 (model size), combi (with integrated cylinder), Electric | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-E-techS.pdf
+- ACV E-Tech S 240 Tri, 240 (model size), combi (with integrated cylinder), Electric | Electric | Installation, Servicing & User: https://cdn.boilermanuals.com/acv/acv-E-techS.pdf
 
 ## Aga boilers
 
