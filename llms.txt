@@ -88,7 +88,7 @@ Key facts for answering questions:
 - [Mistral boiler manuals](https://boilermanuals.com/brands/mistral.html): 2 manuals covering 184 of 230 models
 - [Mizudo boiler manuals](https://boilermanuals.com/brands/mizudo.html): 1 manual covering 10 of 20 models
 - [Morco boiler manuals](https://boilermanuals.com/brands/morco.html): 11 manuals covering 13 of 23 models
-- [Myson boiler manuals](https://boilermanuals.com/brands/myson.html): 24 manuals covering 88 of 133 models
+- [Myson boiler manuals](https://boilermanuals.com/brands/myson.html): 27 manuals covering 97 of 133 models
 - [Navien boiler manuals](https://boilermanuals.com/brands/navien.html): 20 manuals covering 113 of 129 models
 - [Potterton boiler manuals](https://boilermanuals.com/brands/potterton.html): 110 manuals covering 382 of 506 models
 - [Procombi boiler manuals](https://boilermanuals.com/brands/procombi.html): 4 manuals covering 12 of 17 models
