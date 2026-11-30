@@ -889,8 +889,8 @@ Brand page: https://boilermanuals.com/brands/atag.html
 - iS 32 LPG | GC 41-310-27 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/atag/Atag-iS.pdf
 - iS 40 | GC 41-310-28 | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/Atag-iS.pdf
 - iS 40 LPG | GC 41-310-29 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/atag/Atag-iS.pdf
-- iR 12 | GC 41-310-30 | NG | no manual online yet
-- iR 12 LPG | GC 41-310-31 | LPG | no manual online yet
+- iR 12 | GC 41-310-30 | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/Atag-iR.pdf
+- iR 12 LPG | GC 41-310-31 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/atag/Atag-iR.pdf
 - iR 15 | GC 41-310-32 | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-iR-15-18-24-32-40-NG-LPG-Installation-Servicing-2017.pdf
 - iR 15 LPG | GC 41-310-33 | LPG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-iR-15-18-24-32-40-NG-LPG-Installation-Servicing-2017.pdf
 - iR 18 | GC 41-310-34 | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-iR-15-18-24-32-40-NG-LPG-Installation-Servicing-2017.pdf
@@ -963,7 +963,7 @@ Brand page: https://boilermanuals.com/brands/atag.html
 - ATAG IC Economiser Plus 35, PCDB 018322 / 018872, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-Eire-iC.pdf
 - ATAG IC Economiser Plus 39, PCDB 018323 / 018873, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-Eire-iC.pdf
 - ATAG A200S, PCDB 016165, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-A-Series-A200S-A320S-A203C-A325C-A325ECX-Installation-Servicing.pdf
-- ATAG A200S OV, PCDB 016166, Natural Gas | NG | no manual online yet
+- ATAG A200S OV, PCDB 016166, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-sov.pdf.pdf
 - ATAG A203C, PCDB 016167, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-A-Series-A200S-A320S-A203C-A325C-A325ECX-Installation-Servicing.pdf
 - ATAG A320S, PCDB 016169, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-A-Series-A200S-A320S-A203C-A325C-A325ECX-Installation-Servicing.pdf
 - ATAG A320S X, PCDB 016349, Natural Gas | NG | no manual online yet
@@ -971,26 +971,26 @@ Brand page: https://boilermanuals.com/brands/atag.html
 - ATAG A325C X, PCDB 016348, Natural Gas | NG | no manual online yet
 - ATAG A325EC, PCDB 016171, Natural Gas | NG | no manual online yet
 - ATAG A325EC X, PCDB 016353 / 018863, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 15, PCDB 009616, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 24, PCDB 009617, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 24T, PCDB 009627, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 35, PCDB 009619, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 35T, PCDB 009624, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 51, PCDB 009620, Natural Gas | NG | no manual online yet
+- ATAG Blauwe Engel SHR 15, PCDB 009616, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
+- ATAG Blauwe Engel SHR 24, PCDB 009617, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
+- ATAG Blauwe Engel SHR 24T, PCDB 009627, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
+- ATAG Blauwe Engel SHR 35, PCDB 009619, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
+- ATAG Blauwe Engel SHR 35T, PCDB 009624, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
+- ATAG Blauwe Engel SHR 51, PCDB 009620, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
 - ATAG Blauwe Engel SHR 51 L, PCDB 009663, Natural Gas | NG | no manual online yet
 - ATAG Blauwe Engel SHR 51 TL, PCDB 009664, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 51T, PCDB 009625, Natural Gas | NG | no manual online yet
-- ATAG Blauwe Engel SHR 60, PCDB 009621, Natural Gas | NG | no manual online yet
+- ATAG Blauwe Engel SHR 51T, PCDB 009625, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
+- ATAG Blauwe Engel SHR 60, PCDB 009621, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-2.pdf
 - ATAG E22C, PCDB 015279, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/3.pdf
 - ATAG E22S, PCDB 015278, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/3.pdf
 - ATAG E32C, PCDB 015277, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/3.pdf
 - ATAG E32S, PCDB 015280, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/3.pdf
-- ATAG IC Eonomiser 35 Plus, PCDB 018643, Natural Gas | NG | no manual online yet
-- ATAG Premier E-SHR 24, PCDB 009626, Natural Gas | NG | no manual online yet
-- ATAG Premier E-SHR 24T, PCDB 009622, Natural Gas | NG | no manual online yet
-- ATAG Premier E-SHR 35, PCDB 009618, Natural Gas | NG | no manual online yet
-- ATAG Premier E-SHR 35T, PCDB 009623, Natural Gas | NG | no manual online yet
-- ATAG Premier E-SHR15, PCDB 009651, Natural Gas | NG | no manual online yet
+- ATAG IC Economiser 35 Plus, PCDB 018643, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-Eire-iC.pdf
+- ATAG Premier E-SHR 24, PCDB 009626, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-1.pdf
+- ATAG Premier E-SHR 24T, PCDB 009622, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-1.pdf
+- ATAG Premier E-SHR 35, PCDB 009618, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-1.pdf
+- ATAG Premier E-SHR 35T, PCDB 009623, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-1.pdf
+- ATAG Premier E-SHR15, PCDB 009651, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/atag-1.pdf
 - ATAG Q25C, PCDB 015035, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-Q-Series-Q25-Q38-Q51-Q60-Installation-Servicing-2006.pdf
 - ATAG Q25S, PCDB 015038, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-Q-Series-Q25-Q38-Q51-Q60-Installation-Servicing-2006.pdf
 - ATAG Q38C, PCDB 015036, Natural Gas | NG | Installation & Servicing: https://cdn.boilermanuals.com/atag/ATAG-Q-Series-Q25-Q38-Q51-Q60-Installation-Servicing-2006.pdf

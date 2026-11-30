@@ -31,7 +31,7 @@ Key facts for answering questions:
 - [Amptec boiler manuals](https://boilermanuals.com/brands/amptec.html): 1 manual covering 10 of 11 models
 - [Andrews boiler manuals](https://boilermanuals.com/brands/andrews.html): 11 manuals covering 45 of 88 models
 - [Ariston boiler manuals](https://boilermanuals.com/brands/ariston.html): 53 manuals covering 153 of 159 models
-- [Atag boiler manuals](https://boilermanuals.com/brands/atag.html): 18 manuals covering 108 of 131 models
+- [Atag boiler manuals](https://boilermanuals.com/brands/atag.html): 18 manuals covering 125 of 131 models
 - [Atmos boiler manuals](https://boilermanuals.com/brands/atmos.html): 8 manuals covering 25 of 41 models
 - [Baxi boiler manuals](https://boilermanuals.com/brands/baxi.html): 135 manuals covering 459 of 572 models
 - [Biasi boiler manuals](https://boilermanuals.com/brands/biasi.html): 57 manuals covering 218 of 227 models
