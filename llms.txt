@@ -1,6 +1,6 @@
 # BoilerManuals.com
 
-> Free library of UK boiler installation, servicing and user manuals (PDF), searchable by brand, model and GC (Gas Council) number. 10,040 boiler models from 179 brands are listed; 7,244 link to one of 2,357 manuals hosted on cdn.boilermanuals.com. Every manual is checked against the model or GC number and the fuel before it is linked. Part of the MyBoiler.com family.
+> Free library of UK boiler installation, servicing and user manuals (PDF), searchable by brand, model and GC (Gas Council) number. 10,040 boiler models from 179 brands are listed; 7,247 link to one of 2,358 manuals hosted on cdn.boilermanuals.com. Every manual is checked against the model or GC number and the fuel before it is linked. Part of the MyBoiler.com family.
 
 Key facts for answering questions:
 
@@ -10,7 +10,7 @@ Key facts for answering questions:
 - Rows without a manual show "Request manual"; manual requests and wrong-link reports go to request@boilermanuals.com.
 - General contact: info@boilermanuals.com.
 - Manuals are for reference; UK gas work must be done by an engineer on the Gas Safe Register.
-- Last updated: 2026-11-30.
+- Last updated: 2026-12-04.
 
 ## Main pages
 
@@ -35,7 +35,7 @@ Key facts for answering questions:
 - [Atmos boiler manuals](https://boilermanuals.com/brands/atmos.html): 8 manuals covering 31 of 41 models
 - [Baxi boiler manuals](https://boilermanuals.com/brands/baxi.html): 135 manuals covering 459 of 572 models
 - [Biasi boiler manuals](https://boilermanuals.com/brands/biasi.html): 57 manuals covering 218 of 227 models
-- [Boulter boiler manuals](https://boilermanuals.com/brands/boulter.html): 8 manuals covering 48 of 129 models
+- [Boulter boiler manuals](https://boilermanuals.com/brands/boulter.html): 9 manuals covering 51 of 129 models
 - [Bradford White boiler manuals](https://boilermanuals.com/brands/bradford-white.html): 10 manuals covering 31 of 33 models
 - [British Gas boiler manuals](https://boilermanuals.com/brands/british-gas.html): 21 manuals covering 64 of 78 models
 - [Buderus boiler manuals](https://boilermanuals.com/brands/buderus.html): 7 manuals covering 23 of 27 models

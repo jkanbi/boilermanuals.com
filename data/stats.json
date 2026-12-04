@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-04",
  "pcdb": {
   "source": "SAP 10 PCDB (pcdb10.dat): table 105 gas and oil boilers, table 122 solid fuel and biomass boilers, table 131 twin-burner range cooker boilers, table 143 micro-CHP (SAP illustrative placeholder entries excluded)",
   "revision": "602",
@@ -8,11 +8,11 @@
   "records": 7256,
   "other_fuel_records": 0
  },
- "manuals_total": 2357,
+ "manuals_total": 2358,
  "brands_listed": 179,
  "models": {
   "listed": 10040,
-  "with_manual": 7244,
+  "with_manual": 7247,
   "pct": 72.2
  },
  "fuels": {
@@ -31,8 +31,8 @@
   "oil": {
    "label": "Oil",
    "pcdb_total": 1680,
-   "with_manual": 1022,
-   "pct": 60.8
+   "with_manual": 1025,
+   "pct": 61.0
   },
   "hvo": {
    "label": "HVO",
@@ -101,13 +101,13 @@
  ],
  "pcdb_overall": {
   "records": 7473,
-  "with_manual": 4409,
+  "with_manual": 4412,
   "pct": 59.0,
   "denominator": "all PCDB boiler records: table 105 gas/oil + table 122 solid fuel and biomass + table 131 range cooker boilers + table 143 micro-CHP"
  },
  "pcdb_gas_oil": {
   "records": 7256,
-  "with_manual": 4358,
+  "with_manual": 4361,
   "pct": 60.1,
   "note": "table 105 only (the figure published before solid fuel, cooker boilers and micro-CHP were added)"
  },
