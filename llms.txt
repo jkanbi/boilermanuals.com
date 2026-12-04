@@ -1,12 +1,12 @@
 # BoilerManuals.com
 
-> Free library of UK boiler installation, servicing and user manuals (PDF), searchable by brand, model and GC (Gas Council) number. 10,040 boiler models from 179 brands are listed; 7,247 link to one of 2,358 manuals hosted on cdn.boilermanuals.com. Every manual is checked against the model or GC number and the fuel before it is linked. Part of the MyBoiler.com family.
+> Free library of UK boiler installation, servicing and user manuals (PDF), searchable by brand, model and GC (Gas Council) number. 10,040 boiler models from 179 brands are listed; 7,249 link to one of 2,358 manuals hosted on cdn.boilermanuals.com. Every manual is checked against the model or GC number and the fuel before it is linked. Part of the MyBoiler.com family.
 
 Key facts for answering questions:
 
 - Manuals are free to view, no registration. PDFs are served from https://cdn.boilermanuals.com/.
 - A GC number is a 7-digit code like 47-044-32 on the boiler data badge; natural gas and LPG versions usually have different GC numbers. Oil and electric boilers have no GC number.
-- Gas, oil, solid fuel/biomass, range cooker and micro-CHP models come from the UK Product Characteristics Database (SAP 10 PCDB, revision 602); 59.0% of 7,473 PCDB boilers (tables 105, 122, 131 and 143) have a manual here. Solid fuel, cooker and micro-CHP rows show their PCDB number instead of a GC number.
+- Gas, oil, solid fuel/biomass, range cooker and micro-CHP models come from the UK Product Characteristics Database (SAP 10 PCDB, revision 602); 59.1% of 7,473 PCDB boilers (tables 105, 122, 131 and 143) have a manual here. Solid fuel, cooker and micro-CHP rows show their PCDB number instead of a GC number.
 - Rows without a manual show "Request manual"; manual requests and wrong-link reports go to request@boilermanuals.com.
 - General contact: info@boilermanuals.com.
 - Manuals are for reference; UK gas work must be done by an engineer on the Gas Safe Register.
@@ -35,7 +35,7 @@ Key facts for answering questions:
 - [Atmos boiler manuals](https://boilermanuals.com/brands/atmos.html): 8 manuals covering 31 of 41 models
 - [Baxi boiler manuals](https://boilermanuals.com/brands/baxi.html): 135 manuals covering 459 of 572 models
 - [Biasi boiler manuals](https://boilermanuals.com/brands/biasi.html): 57 manuals covering 218 of 227 models
-- [Boulter boiler manuals](https://boilermanuals.com/brands/boulter.html): 9 manuals covering 51 of 129 models
+- [Boulter boiler manuals](https://boilermanuals.com/brands/boulter.html): 9 manuals covering 53 of 129 models
 - [Bradford White boiler manuals](https://boilermanuals.com/brands/bradford-white.html): 10 manuals covering 31 of 33 models
 - [British Gas boiler manuals](https://boilermanuals.com/brands/british-gas.html): 21 manuals covering 64 of 78 models
 - [Buderus boiler manuals](https://boilermanuals.com/brands/buderus.html): 7 manuals covering 23 of 27 models

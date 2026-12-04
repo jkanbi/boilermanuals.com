@@ -12,7 +12,7 @@
  "brands_listed": 179,
  "models": {
   "listed": 10040,
-  "with_manual": 7247,
+  "with_manual": 7249,
   "pct": 72.2
  },
  "fuels": {
@@ -31,8 +31,8 @@
   "oil": {
    "label": "Oil",
    "pcdb_total": 1680,
-   "with_manual": 1025,
-   "pct": 61.0
+   "with_manual": 1027,
+   "pct": 61.1
   },
   "hvo": {
    "label": "HVO",
@@ -101,13 +101,13 @@
  ],
  "pcdb_overall": {
   "records": 7473,
-  "with_manual": 4412,
-  "pct": 59.0,
+  "with_manual": 4414,
+  "pct": 59.1,
   "denominator": "all PCDB boiler records: table 105 gas/oil + table 122 solid fuel and biomass + table 131 range cooker boilers + table 143 micro-CHP"
  },
  "pcdb_gas_oil": {
   "records": 7256,
-  "with_manual": 4361,
+  "with_manual": 4363,
   "pct": 60.1,
   "note": "table 105 only (the figure published before solid fuel, cooker boilers and micro-CHP were added)"
  },

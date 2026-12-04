@@ -2010,10 +2010,10 @@ Brand page: https://boilermanuals.com/brands/boulter.html
 - Boulter Centurion 2.5 / Boulter Centurion 3.5, GC 47-130-03, Natural Gas | NG | no manual online yet
 - Boulter Classic 135/165, ID 0001039949, PCDB 004155, Oil | Oil | no manual online yet
 - Boulter Classic 135/165A, PCDB 008972, Oil | Oil | no manual online yet
-- Boulter Classic 50/70, ID 0001039946, PCDB 004152, Oil | Oil | no manual online yet
+- Boulter Classic 50/70, ID 0001039946, PCDB 004152, Oil | Oil | nearest match, Installation, Servicing & User: https://cdn.boilermanuals.com/boulter/Boulter-Classic-50-70A-70-90A-95-130-120-150A-PL51000-Oil-Install.pdf
 - Boulter Classic 50/70 A, PCDB 008431, Oil | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/boulter/Boulter-Classic-50-70A-70-90A-95-130-120-150A-PL51000-Oil-Install.pdf
 - Boulter Classic 50/70 A System, PCDB 008429, Oil | Oil | no manual online yet
-- Boulter Classic 70/90, ID 0001039947, PCDB 004153, Oil | Oil | no manual online yet
+- Boulter Classic 70/90, ID 0001039947, PCDB 004153, Oil | Oil | nearest match, Installation, Servicing & User: https://cdn.boilermanuals.com/boulter/Boulter-Classic-50-70A-70-90A-95-130-120-150A-PL51000-Oil-Install.pdf
 - Boulter Classic 70/90A, PCDB 008455, Oil | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/boulter/Boulter-Classic-50-70A-70-90A-95-130-120-150A-PL51000-Oil-Install.pdf
 - Boulter Classic 70/90A System, PCDB 008457, Oil | Oil | no manual online yet
 - Boulter Classic 95/130, ID 0001039948, PCDB 004154, Oil | Oil | Installation, Servicing & User: https://cdn.boilermanuals.com/boulter/Boulter-Classic-50-70A-70-90A-95-130-120-150A-PL51000-Oil-Install.pdf
